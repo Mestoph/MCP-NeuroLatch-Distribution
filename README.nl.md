@@ -22,6 +22,8 @@ Een lokale MCP-gateway in Rust die AI-assistenten met een gecontroleerde werkrui
 
 [**⬇ Download voor Windows x64**](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v0.1.43-build.44/MCP-NeuroLatch-0.1.43%2Bbuild.44-windows-x64-portable.zip) &nbsp; · &nbsp; [Releaseopmerkingen en controlesommen](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/tag/v0.1.43-build.44)
 
+<a href="https://ko-fi.com/mestoph"><img src="assets/kofi-nl.png" width="220" alt="Steun via Ko-fi"></a>
+
 </div>
 
 ---
@@ -43,8 +45,50 @@ AI-assistenten zijn krachtig, maar toegang tot lokale bestanden mag niet beteken
 </table>
 
 
+### Voor dagelijks gebruik
 
-## Beschikbare functies
+Lees tekstbestanden, bereid wijzigingen voor, bekijk een toegestane werkruimte en diagnoseer MCP-verbindingen zonder verplichte gehoste gateway.
+
+## Architectuur
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/architecture/architecture-nl-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="assets/architecture/architecture-nl-light.png">
+  <img src="assets/architecture/architecture-nl-light.png" alt="MCP NeuroLatch architecture" width="100%">
+</picture>
+
+*Conceptueel schema — geen certificering van alle getoonde clients of platforms.*
+
+## Beheerinterface
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/previews/overview-nl-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="assets/previews/overview-nl-light.png">
+  <img alt="Beheerinterface" src="assets/previews/overview-nl-light.png" width="100%">
+</picture>
+
+<details>
+<summary>Licht thema / Donker thema</summary>
+
+
+| Licht thema | Donker thema |
+| --- | --- |
+| ![Licht thema](assets/previews/connections-nl-light.png) | ![Donker thema](assets/previews/connections-nl-dark.png) |
+| ![Licht thema](assets/previews/settings-nl-light.png) | ![Donker thema](assets/previews/settings-nl-dark.png) |
+| ![Licht thema](assets/previews/logs-nl-light.png) | ![Donker thema](assets/previews/logs-nl-dark.png) |
+
+</details>
+
+## Huidige functies
+
+| MCP NeuroLatch | Status |
+| --- | --- |
+| STDIO en lokale HTTP | Lokaal beschikbaar |
+| Afgeschermde tekstbestanden | Lokaal beschikbaar |
+| Draagbaar Windows x64 | Lokaal beschikbaar |
+| OAuth | Experimenteel |
+| Privé OpenAI-tunnel (STDIO) | 21 tools gevalideerd in Build 42; nieuwe limieten nog extern testen |
+
 
 <table>
 <tr><td width="25%"><strong>Rust</strong><br>STDIO / HTTP</td><td width="25%"><strong>512 MiB</strong><br>Maximale bestandsgrootte · SHA-256</td><td width="25%"><strong>33</strong><br>Maximum met toestemming · STDIO</td><td width="25%"><strong>9</strong><br>Interfacetalen</td></tr>
@@ -61,32 +105,64 @@ AI-assistenten zijn krachtig, maar toegang tot lokale bestanden mag niet beteken
 
 [↗ MCP-tools / JSON-RPC](https://mcp.mestoph.net/docs/mcp-tools.php?lang=nl) · [↗ Roadmap](https://mcp.mestoph.net/docs/roadmap.php?lang=nl)
 
-## Architectuur
+### MCP-opdrachten en tools
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/architecture/architecture-nl-dark.png">
-  <source media="(prefers-color-scheme: light)" srcset="assets/architecture/architecture-nl-light.png">
-  <img src="assets/architecture/architecture-nl-light.png" alt="MCP NeuroLatch architecture" width="100%">
-</picture>
+Build 44: maximaal 33 Windows- en 32 Linux-tools via STDIO, tegenover 28/27 via HTTP. De catalogus volgt de werkelijke rechten. Bestanden vereisen een toegestane werkruimte en expliciete toestemming; schrijven vereist een passend profiel. Systeem- en procesdiagnostiek vereisen afzonderlijke STDIO-toestemming. Windows x64-binaries zijn beschikbaar in de afzonderlijke distributierepository.
 
-*Conceptueel schema — geen certificering van alle getoonde clients of platforms.*
+Enginelimieten: tekst 4 MiB, binaire leesblokken 16 MiB, JSON-RPC 64 MiB, archieven 64 MiB (32 MiB per lid), zoeken 128 MiB. Clients kunnen lagere limieten hanteren.
 
-## Beheervoorbeeld
+| Tool | Functie en rechten |
+| --- | --- |
+| `neurolatch_ping` | Diagnostiek — Build 29+. Geeft engineversie en build. |
+| `neurolatch_capabilities` | Diagnostiek — Build 29+. Geeft actieve mogelijkheden en transporten. |
+| `neurolatch_process_check` | Experimentele MCP-diagnose neurolatch_process_check toegevoegd, uitsluitend via STDIO. Vereist expliciet lokaal starten met --internal-process-check, Full Control, geldige werkruimte en Machine-netwerkbereik. Toestemming geldt voor die verbinding; HTTP, OAuth en individuele sleutels krijgen die niet. |
+| `neurolatch_system_info` | OS-familie, enginearchitectuur, pointerbreedte. |
+| `neurolatch_cpu_info` | Beschikbaar parallelisme, geen CPU-belasting of fysieke kernen. |
+| `neurolatch_memory_info` | Geheugentellers in bytes; geen cgroup-quotum; beschikbaar kan null zijn. |
+| `neurolatch_uptime_info` | Seconden sinds start, alleen Windows/Linux. |
+| `neurolatch_list_files` | Lezen — Build 29+. Toont een map; leeg pad = hoofdmap. |
+| `neurolatch_read_file` | Lezen — Build 29+. Leest tekst (max 4 MiB), codering en SHA-256. encoding optioneel. |
+| `neurolatch_inspect_zip` | Twee tools voegen ZIP toe: neurolatch_inspect_zip en neurolatch_extract_zip_member. De engine gebruikt zip-rs 9.9.0, alleen Stored en Deflate. Lokale en centrale headers moeten overeenkomen; items aaneengesloten zonder overlap. Archief en totaal uitgepakt maximaal 64 MiB, 32 MiB per item en 256 items. Beperkingen read_file/read_file_range gelden; inspect_zip en create_file kunnen extractie blokkeren. Individuele sleutels vereisen expliciete selectie. |
+| `neurolatch_extract_zip_member` | Engine controleert CRC's en archief-SHA-256 voor extractie van één bestand naar expliciete relatieve bestemming. Geen overschrijven, links of metadataherstel. Alleen veilige ASCII-namen; ZIP64, encryptie, opmerkingen, extra velden, descriptors, meerdere volumes en andere methodes geweigerd. I/O-fout kan deelbestand achterlaten. ZIP-creatie en volledige extractie ontbreken. Beperkingen read_file/read_file_range gelden; inspect_zip en create_file kunnen extractie blokkeren. Individuele sleutels vereisen expliciete selectie. |
+| `neurolatch_inspect_tar` | De archiefmodule voegt neurolatch_inspect_tar en neurolatch_extract_tar_member toe. Inspectie ondersteunt een strikte ongecomprimeerde USTAR-subset: maximaal 64 MiB per archief, 32 MiB per onderdeel, 256 items, veilige relatieve ASCII-namen, gewone bestanden en mappen. Inventaris geeft namen, typen, groottes en SHA-256 van alle archiefbytes. Eigenaarbeperkingen voor read_file en read_file_range blijven gelden; inspect_tar of create_file uitschakelen blokkeert extractie. Individuele sleutels vereisen expliciete selectie en extractie een schrijfprofiel. |
+| `neurolatch_extract_tar_member` | Extractie valideert het hele archief en de verwachte hash, maakt één bestand op een expliciete relatieve bestemming, zonder overschrijven of metadataherstel. Links, speciale items, hoofdletterongevoelige duplicaten, padconflicten en extensies geweigerd. I/O-fout kan een nieuw gedeeltelijk bestand achterlaten. Geen externe afhankelijkheid toegevoegd. Eigenaarbeperkingen voor read_file en read_file_range blijven gelden; inspect_tar of create_file uitschakelen blokkeert extractie. Individuele sleutels vereisen expliciete selectie en extractie een schrijfprofiel. |
+| `neurolatch_read_file_range` | Twee leestools: neurolatch_read_file_range leest binaire blokken van 1 tot 16.777.216 bytes op een byte-offset. Base64 bewaart alle bytes, ook bij grote of niet-tekstbestanden. SHA-256 betreft alleen het blok; resultaat bevat bestandsgrootte, EOF en volgende offset. Uitschakelen van read_file blokkeert ook read_file_range; list_files blokkeert list_directory_page. Individuele sleutels selecteren elk tool expliciet. |
+| `neurolatch_list_directory_page` | neurolatch_list_directory_page sorteert zichtbare namen/types, maximaal 64 per pagina. Inventaris maximaal 4.096 onderzochte items en 1 MiB namen; overschrijding geeft een fout. Volgende pagina’s vereisen snapshotSha256 als expected_snapshot_sha256; wijziging van namen/types vereist herstart. Werkruimte-, sleutel- en bovenliggende toolbeperkingen blijven gelden. Geen onveranderlijke inhoudssnapshot. Uitschakelen van read_file blokkeert ook read_file_range; list_files blokkeert list_directory_page. Individuele sleutels selecteren elk tool expliciet. |
+| `neurolatch_create_file` | Schrijven — Build 29+. Maakt UTF-8-tekst zonder BOM (max 4 MiB), zonder overschrijven. |
+| `neurolatch_create_directory` | Schrijven — Build 29+. Maakt een map; bovenliggende map moet bestaan. |
+| `neurolatch_replace_file` | Schrijven — Build 29+. Vervangt alle tekst of een uniek exact fragment (old_text), met SHA-256; behoudt codering en BOM. |
+| `neurolatch_delete_file` | Schrijven — Build 29+. Verwijdert een tekstbestand definitief na SHA-256-controle; geen mappen. |
+| `neurolatch_move_file` | Schrijven — Build 29+. Alleen Windows. Verplaatst of hernoemt tekst zonder overschrijven, na SHA-256-controle. |
+| `neurolatch_file_info` | Lezen — Build 30+. Geeft relatief pad en grootte in bytes van een gewoon bestand. |
+| `neurolatch_directory_info` | Lezen - Build 35+. Telt zichtbare directe bestanden en mappen (maximaal 256 items onderzocht). Leeg path is de hoofdmap; truncated meldt gedeeltelijke tellingen. |
+| `neurolatch_directory_tree` | Lezen - Build 35+. Relatieve mappenboom en bestandsgrootten zonder inhoud te lezen. depth: 1–8, standaard 3. Maximaal 1024 onderzochte items, 256 resultaten en 64 KiB paden. truncated meldt limieten, incomplete fouten. |
+| `neurolatch_search_files` | Lezen — Build 30+. Recursief letterlijk zoeken op bestandsnaam, hoofdletterongevoelig. Limieten: 2048 items, 128 resultaten, diepte 8, zoekterm 256 bytes. |
+| `neurolatch_search_content` | Lezen — Build 30+. Hoofdlettergevoelige letterlijke zoekactie in ondersteunde Unicode-tekst (4 MiB/bestand). Budget 128 MiB, dezelfde limieten; truncated meldt afgebroken scan. |
+| `neurolatch_copy_file` | Schrijven — Build 30+. Kopieert exacte tekstbytes na SHA-256-controle, zonder conversie of overschrijven. |
+| `neurolatch_transfer_info` | Overdrachtsbeheer  — Build 44 — Grootte en volledige SHA-256. |
+| `neurolatch_transfer_read` | Overdrachtsbeheer  — Build 44 — Base64-lezen en blokhash. |
+| `neurolatch_transfer_write` | Overdrachtsbeheer  — Build 44 — Gecontroleerd blok schrijven. |
+| `neurolatch_transfer_status` | Overdrachtsbeheer  — Build 44 — Hervatpositie op schijf. |
+| `neurolatch_transfer_finish` | Overdrachtsbeheer  — Build 44 — Controle en exclusieve publicatie. |
+| `neurolatch_transfer_abort` | Overdrachtsbeheer  — Build 44 — Tijdelijk bestand verwijderen. |
+| `neurolatch_transfer_benchmark` | Overdrachtsbeheer  — Build 44 — Synthetische test en blokadvies. |
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/previews/overview-nl-dark.png">
-  <img src="assets/previews/overview-nl-light.png" alt="Beheervoorbeeld" width="100%">
-</picture>
+Lokale engine: bestanden tot 512 MiB, beginblok 64 KiB, maximaal 1 MiB per blok, aanpassing door de client, hervatten op schijf en verplichte SHA-256. Alle zeven tools zijn opgenomen in lokale Windows Build 44. Windows HTTP/STDIO: 512 MiB volledig in beide richtingen per transport, herstart bij 256 MiB en correcte SHA-256; 151,17 s STDIO en 167,38 s HTTP (Debug). Build 44 Release (Windows x64): 512 MiB geschreven en teruggelezen, hervat bij 256 MiB, SHA-256 correct, 37,94 s STDIO en 56,08 s HTTP. ChatGPT (privé-Build 42): 256 KiB tekst en 64 KiB binaire blokken getest, geen universeel maximum. Claude, Codex, Gemini, Cursor en Copilot: praktijktests volgen. Gedeeld tijdelijk quotum: 1 GiB en 64 overdrachten per werkruimte.
 
-<details>
-<summary>Toolbeheer</summary>
+**OpenAI-tunnellimieten**
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/previews/tools-nl-dark.png">
-  <img src="assets/previews/tools-nl-light.png" alt="Toolbeheer" width="100%">
-</picture>
+Secure MCP Tunnel: 10 MiB per geserialiseerde aanvraag of respons, 600 aanvragen/minuut per tunnel en app (10/s continu), absolute deadline 120 s, 1.000 wachtende aanvragen. Metadata verkleinen de nuttige lading. NeuroLatch-blokken van 1 MiB (circa 1,33 MiB Base64) blijven onder de transportlimiet; AI-clients kunnen lagere grenzen hebben. Voor 512 MiB zijn 512 data-aanroepen van 1 MiB of 8.192 van 64 KiB nodig, zonder controle en afronding. Geen gegarandeerde snelheid. Tunneltest Build 44 volgt. [OpenAI](https://developers.openai.com/api/docs/guides/secure-mcp-tunnels#limits).
 
-</details>
+initialize onderhandelt de versie; notifications/initialized heeft geen antwoord; ping controleert de verbinding; tools/list geeft actieve tools; tools/call roept een toegestane tool aan. Versies: 2025-11-25, 2025-06-18, 2025-03-26.
+
+[MCP-opdrachten en tools — JSON-RPC](https://mcp.mestoph.net/docs/mcp-tools.php?lang=nl)
+
+## Platformondersteuning
+
+| Platform | Status |
+| --- | --- |
+| Windows x64 | Windows x64 portable — gepubliceerd en lokaal getest |
+| Linux / ARM64 | Linux en ARM64 — geen binaries in deze release |
 
 ## Snel starten
 
@@ -99,19 +175,18 @@ MCP:   http://127.0.0.1:8877/mcp
 Admin: http://127.0.0.1:8878
 ```
 
-## Beschikbaarheid per platform
+## Toekomstplannen
 
-| Platform | Status |
-| --- | --- |
-| Windows x64 | Windows x64 portable — gepubliceerd en lokaal getest |
-| Linux / ARM64 | Linux en ARM64 — geen binaries in deze release |
+NeuroLatch-visie: een universele, modulaire, veilige MCP-gateway voor meerdere platforms. Ontdek doelen, AI-clients en ontwikkelstappen.
 
-## Compatibiliteit met AI-clients
+### Universele doelarchitectuur
 
-[↗ Compatibiliteit met AI-clients](https://mcp.mestoph.net/docs/mcp-clients.php?lang=nl#client-matrix)
+Eén aanbiederonafhankelijke Rust-engine. Dynamische catalogus, STDIO, Streamable HTTP en SSE waar nodig, authenticatie, toestemming, isolatie en audit; onafhankelijke modules en Windows-, Linux--adapters (x64 en ARM64). Veilige externe toegang en nieuwe transporten moeten nog worden getest.
 
-<details>
-<summary>Compatibiliteit met AI-clients — 26</summary>
+### Beoogde AI-clients
+
+Kwalificatiedoelen, geen gecertificeerde clients. Integratie hangt af van clientversie, MCP-transporten, mogelijkheden, account en rechten. Lokale modellen kunnen een MCP-host vereisen.
+
 
 | Aanbieder | Client | Gedocumenteerd transport | NeuroLatch-status | Huidige dekking |
 | --- | --- | --- | --- | --- |
@@ -144,20 +219,72 @@ Admin: http://127.0.0.1:8878
 
 De transporten komen uit clientdocumentatie en garanderen geen NeuroLatch-compatibiliteit of certificering. Windows x64 Build 44 lokaal getest via STDIO en HTTP: 28 standaardtools, 33 met extra STDIO-toestemming; 512 MiB lezen en schrijven, hervatten en SHA-256 getest. Clientlimieten moeten nog worden gemeten.
 
-</details>
 
-## Beveiliging en privacy
+### Beoogde modulecatalogus
 
-De broncode blijft privé. Stel de beheerpoort nooit bloot. Deze release bevat geen native bijlage-import of Build 45-ontwikkelfuncties. Compatibiliteit is geen leverancierscertificering.
+18 modules en circa 465 mogelijke tools: schatting, geen leveringsbelofte of gecertificeerde lijst. Prioriteit aan nuttige functies zonder doublures. Bestaande tools staan in de MCP-referentie.
 
-[Privacy](https://mcp.mestoph.net/docs/privacy.php?lang=nl) · [Rechten en vermeldingen van derden](RIGHTS.md) · [FAQ](https://mcp.mestoph.net/docs/faq.php?lang=nl)
+| Beoogde module | Schatting | Beoogde module | Schatting |
+| --- | ---: | --- | ---: |
+| Bestanden | 30 | Mappen | 20 |
+| Zoeken en indexeren | 20 | Terminal en processen | 25 |
+| Systeeminformatie | 30 | Vensterbeheer | 20 |
+| Muis en toetsenbord | 20 | Geïsoleerde browser | 35 |
+| Afbeeldingen en media | 25 | PDF- / Word-documenten | 25 |
+| Spreadsheets en presentaties | 30 | Git en ontwikkeling | 40 |
+| Netwerk, SSH en SFTP | 30 | Archieven en overdracht | 20 |
+| Databases | 25 | Beheer en beveiliging | 30 |
+| Automatisering | 20 | AI- en externe MCP-gateway | 20 |
 
----
+### Toolbeheer
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/previews/tools-nl-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="assets/previews/tools-nl-light.png">
+  <img alt="MCP NeuroLatch Tools Manager - Build 44" src="assets/previews/tools-nl-light.png" width="100%">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/previews/clients-nl-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="assets/previews/clients-nl-light.png">
+  <img alt="MCP NeuroLatch Individual client keys - Build 44" src="assets/previews/clients-nl-light.png" width="100%">
+</picture>
+
+**[Open de interactieve demo](https://mcp.mestoph.net/docs/tools-manager.php?lang=nl)**
+
+### Protocolontwikkeling
+
+Behoud ondersteunde versies en beoordeel nieuwe specificaties. Onderzoek resources, prompts, logging, completion, roots, sampling, elicitation, tasks, MCP Apps, OAuth en externe servers. Mogelijkheden hangen af van versies en clients; OpenAI search en fetch zijn andere doelen dan lokaal zoeken.
+
+### Ontwikkelvolgorde
+
+1. Build 44 stabiliseren
+2. modulaire catalogus en rechten
+3. protocol
+4. bestanden en zoeken
+5. terminal, processen en systeem
+6. overdracht, archieven en netwerk
+7. desktop en geïsoleerde browser
+8. documenten en media
+9. Git en databases
+10. externe MCP-gateway
+11. clientkwalificatie
+12. multiplatforminstallatie.
+
+Volgorde aanpasbaar, geen datum.
+
+## Steun onafhankelijke ontwikkeling
+
+Ik ontwikkel dit project in mijn vrije tijd. Een vrijwillige donatie helpt mij meer tijd te besteden aan ontwikkeling, tests, documentatie en platformcompatibiliteit. Elke bijdrage is welkom; donaties zijn nooit verplicht.
 
 <div align="center">
 
-**MCP NeuroLatch · Mestoph**
-
-[Website](https://mcp.mestoph.net/?lang=nl) · [GitHub Releases](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/tag/v0.1.43-build.44) · [Ko-fi](https://ko-fi.com/mestoph)
+<a href="https://ko-fi.com/mestoph"><img src="assets/kofi-nl.png" width="360" alt="Steun via Ko-fi"></a>
 
 </div>
+
+## Beveiliging en privacy
+
+Stel de beheerpoort nooit bloot. Deze release bevat geen native bijlage-import of Build 45-ontwikkelfuncties. Compatibiliteit is geen leverancierscertificering.
+
+[Privacy](https://mcp.mestoph.net/docs/privacy.php?lang=nl) · [Rechten en vermeldingen van derden](RIGHTS.md) · [FAQ](https://mcp.mestoph.net/docs/faq.php?lang=nl)

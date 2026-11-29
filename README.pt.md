@@ -22,6 +22,8 @@ Uma gateway MCP local em Rust para ligar assistentes de IA a um espaço de traba
 
 [**⬇ Descarregar para Windows x64**](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v0.1.43-build.44/MCP-NeuroLatch-0.1.43%2Bbuild.44-windows-x64-portable.zip) &nbsp; · &nbsp; [Notas da versão e somas de verificação](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/tag/v0.1.43-build.44)
 
+<a href="https://ko-fi.com/mestoph"><img src="assets/kofi-pt.png" width="220" alt="Apoiar no Ko-fi"></a>
+
 </div>
 
 ---
@@ -43,8 +45,50 @@ Os assistentes de IA são poderosos, mas ligá-los a ficheiros locais não deve 
 </table>
 
 
+### Para o dia a dia
 
-## Funcionalidades disponíveis
+Consulta ficheiros de texto, prepara alterações, inspeciona um espaço autorizado e diagnostica ligações MCP sem uma gateway alojada obrigatória.
+
+## Arquitetura
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/architecture/architecture-pt-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="assets/architecture/architecture-pt-light.png">
+  <img src="assets/architecture/architecture-pt-light.png" alt="MCP NeuroLatch architecture" width="100%">
+</picture>
+
+*Esquema conceptual — não certifica todos os clientes ou plataformas apresentados.*
+
+## Interface de administração
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/previews/overview-pt-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="assets/previews/overview-pt-light.png">
+  <img alt="Interface de administração" src="assets/previews/overview-pt-light.png" width="100%">
+</picture>
+
+<details>
+<summary>Tema claro / Tema escuro</summary>
+
+
+| Tema claro | Tema escuro |
+| --- | --- |
+| ![Tema claro](assets/previews/connections-pt-light.png) | ![Tema escuro](assets/previews/connections-pt-dark.png) |
+| ![Tema claro](assets/previews/settings-pt-light.png) | ![Tema escuro](assets/previews/settings-pt-dark.png) |
+| ![Tema claro](assets/previews/logs-pt-light.png) | ![Tema escuro](assets/previews/logs-pt-dark.png) |
+
+</details>
+
+## Funcionalidades atuais
+
+| MCP NeuroLatch | Estado |
+| --- | --- |
+| STDIO e HTTP local | Disponível localmente |
+| Ferramentas de texto confinadas | Disponível localmente |
+| Windows x64 portátil | Disponível localmente |
+| OAuth | Experimental |
+| Túnel privado OpenAI (STDIO) | 21 ferramentas validadas no Build 42; novos limites por testar |
+
 
 <table>
 <tr><td width="25%"><strong>Rust</strong><br>STDIO / HTTP</td><td width="25%"><strong>512 MiB</strong><br>Tamanho máximo por ficheiro · SHA-256</td><td width="25%"><strong>33</strong><br>Máximo com consentimento · STDIO</td><td width="25%"><strong>9</strong><br>Idiomas da interface</td></tr>
@@ -61,32 +105,64 @@ Os assistentes de IA são poderosos, mas ligá-los a ficheiros locais não deve 
 
 [↗ Ferramentas MCP / JSON-RPC](https://mcp.mestoph.net/docs/mcp-tools.php?lang=pt) · [↗ Roteiro](https://mcp.mestoph.net/docs/roadmap.php?lang=pt)
 
-## Arquitetura
+### Comandos e ferramentas MCP
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/architecture/architecture-pt-dark.png">
-  <source media="(prefers-color-scheme: light)" srcset="assets/architecture/architecture-pt-light.png">
-  <img src="assets/architecture/architecture-pt-light.png" alt="MCP NeuroLatch architecture" width="100%">
-</picture>
+Build 44: até 33 ferramentas Windows e 32 Linux via STDIO, contra 28/27 via HTTP. O catálogo reflete permissões efetivas. Ficheiros exigem área autorizada e consentimento explícito; escrita exige perfil adequado. Diagnósticos de sistema e processos internos exigem consentimentos STDIO separados. Os binários Windows x64 estão disponíveis no repositório de distribuição separado.
 
-*Esquema conceptual — não certifica todos os clientes ou plataformas apresentados.*
+Limites do motor: texto 4 MiB, leitura binária 16 MiB, JSON-RPC 64 MiB, arquivos 64 MiB (32 MiB por membro), pesquisa 128 MiB. Os clientes podem impor limites inferiores.
 
-## Pré-visualização da administração
+| Ferramenta | Função e permissões |
+| --- | --- |
+| `neurolatch_ping` | Diagnóstico — Build 29+. Devolve versão e build do motor. |
+| `neurolatch_capabilities` | Diagnóstico — Build 29+. Devolve capacidades e transportes ativos. |
+| `neurolatch_process_check` | Diagnóstico MCP experimental neurolatch_process_check apenas por STDIO. Exige arranque local explícito com --internal-process-check, Full Control, área válida e âmbitos Machine. O consentimento pertence à ligação; HTTP, OAuth e chaves individuais não o obtêm. |
+| `neurolatch_system_info` | Família SO, arquitetura do motor, largura do ponteiro. |
+| `neurolatch_cpu_info` | Paralelismo disponível, não carga nem núcleos físicos. |
+| `neurolatch_memory_info` | Contadores de memória em bytes; não quota cgroup; disponível pode ser null. |
+| `neurolatch_uptime_info` | Segundos desde arranque, apenas Windows/Linux. |
+| `neurolatch_list_files` | Leitura — Build 29+. Lista uma pasta; caminho vazio = raiz. |
+| `neurolatch_read_file` | Leitura — Build 29+. Lê texto (máx. 4 MiB), codificação e SHA-256. encoding opcional. |
+| `neurolatch_inspect_zip` | Duas ferramentas acrescentam ZIP: neurolatch_inspect_zip e neurolatch_extract_zip_member. O motor usa zip-rs 9.9.0, apenas Stored e Deflate. Cabeçalhos locais e centrais devem coincidir; entradas contíguas sem sobreposição. Arquivo e total descomprimido até 64 MiB, 32 MiB por membro e 256 entradas. Restrições read_file/read_file_range herdadas; inspect_zip e create_file podem bloquear extração. Chaves individuais exigem seleção explícita. |
+| `neurolatch_extract_zip_member` | O motor verifica CRC e SHA-256 do arquivo antes de extrair um ficheiro para destino relativo explícito. Sem sobrescrita, ligações ou restauração de metadados. Apenas nomes ASCII seguros; ZIP64, cifra, comentários, campos extra, descritores, volumes múltiplos e outros métodos recusados. Erro E/S pode deixar ficheiro parcial. Criação ZIP e extração global pendentes. Restrições read_file/read_file_range herdadas; inspect_zip e create_file podem bloquear extração. Chaves individuais exigem seleção explícita. |
+| `neurolatch_inspect_tar` | O módulo de arquivos acrescenta neurolatch_inspect_tar e neurolatch_extract_tar_member. Inspeção de um subconjunto USTAR estrito não comprimido: até 64 MiB por arquivo, 32 MiB por membro, 256 entradas, nomes ASCII relativos seguros, ficheiros normais e diretórios. Inventário com nomes, tipos, tamanhos e SHA-256 de todos os bytes. Mantêm-se restrições do proprietário para read_file e read_file_range; desativar inspect_tar ou create_file bloqueia extração. Chaves individuais exigem seleção explícita e extração perfil de escrita. |
+| `neurolatch_extract_tar_member` | A extração valida todo o arquivo e hash esperado, cria um ficheiro num destino relativo explícito, sem sobrescrever nem restaurar metadados. Rejeita ligações, entradas especiais, duplicados sem distinção de maiúsculas, conflitos de caminhos e extensões. Erro de E/S pode deixar ficheiro novo parcial. Sem nova dependência externa. Mantêm-se restrições do proprietário para read_file e read_file_range; desativar inspect_tar ou create_file bloqueia extração. Chaves individuais exigem seleção explícita e extração perfil de escrita. |
+| `neurolatch_read_file_range` | Duas ferramentas de leitura: neurolatch_read_file_range lê blocos binários de 1 a 16.777.216 bytes num deslocamento em bytes. Base64 preserva todos os bytes, mesmo em ficheiros grandes ou não textuais. SHA-256 cobre apenas o bloco; devolve tamanho, fim de ficheiro e próximo deslocamento. Desativar read_file bloqueia read_file_range; list_files bloqueia list_directory_page. Cada chave individual seleciona explicitamente cada ferramenta. |
+| `neurolatch_list_directory_page` | neurolatch_list_directory_page ordena nomes/tipos visíveis, até 64 por página. Inventário limitado a 4.096 entradas examinadas e 1 MiB de nomes; excesso devolve erro. Páginas seguintes exigem snapshotSha256 como expected_snapshot_sha256; alteração de nomes/tipos exige reinício. Restrições de área, chaves e ferramentas pai mantidas. Sem instantâneo imutável de conteúdo. Desativar read_file bloqueia read_file_range; list_files bloqueia list_directory_page. Cada chave individual seleciona explicitamente cada ferramenta. |
+| `neurolatch_create_file` | Escrita — Build 29+. Cria texto UTF-8 sem BOM (máx. 4 MiB), sem sobrescrever. |
+| `neurolatch_create_directory` | Escrita — Build 29+. Cria uma pasta; a pasta pai deve existir. |
+| `neurolatch_replace_file` | Escrita — Build 29+. Substitui texto completo ou fragmento exato único (old_text), com SHA-256; preserva codificação e BOM. |
+| `neurolatch_delete_file` | Escrita — Build 29+. Elimina definitivamente um ficheiro de texto após verificar SHA-256; sem pastas. |
+| `neurolatch_move_file` | Escrita — Build 29+. Apenas Windows. Move ou renomeia texto sem sobrescrever, após verificar SHA-256. |
+| `neurolatch_file_info` | Leitura — Build 30+. Devolve caminho relativo e tamanho em bytes de um ficheiro normal. |
+| `neurolatch_directory_info` | Leitura - Build 35+. Conta ficheiros e diretórios visíveis imediatos (até 256 entradas examinadas). path vazio indica a raiz; truncated assinala contagens parciais. |
+| `neurolatch_directory_tree` | Leitura - Build 35+. Árvore relativa e tamanhos sem ler conteúdo. depth: 1–8, padrão 3. Até 1024 entradas examinadas, 256 resultados e 64 KiB de caminhos. truncated indica limites, incomplete erros de percurso. |
+| `neurolatch_search_files` | Leitura — Build 30+. Pesquisa literal recursiva de nomes sem distinguir maiúsculas. Limites: 2048 entradas, 128 resultados, profundidade 8, consulta 256 bytes. |
+| `neurolatch_search_content` | Leitura — Build 30+. Pesquisa literal sensível a maiúsculas em texto Unicode suportado (4 MiB/ficheiro). Limite 128 MiB, mesmas restrições; truncated indica pesquisa interrompida. |
+| `neurolatch_copy_file` | Escrita — Build 30+. Copia os bytes exatos do texto após verificar SHA-256, sem conversão ou sobrescrita. |
+| `neurolatch_transfer_info` | Gestor de transferências  — Build 44 — Tamanho e SHA-256 integral. |
+| `neurolatch_transfer_read` | Gestor de transferências  — Build 44 — Leitura Base64 e hash do bloco. |
+| `neurolatch_transfer_write` | Gestor de transferências  — Build 44 — Escrita de bloco verificado. |
+| `neurolatch_transfer_status` | Gestor de transferências  — Build 44 — Posição de retoma no disco. |
+| `neurolatch_transfer_finish` | Gestor de transferências  — Build 44 — Verificação e publicação exclusiva. |
+| `neurolatch_transfer_abort` | Gestor de transferências  — Build 44 — Eliminar ficheiro temporário. |
+| `neurolatch_transfer_benchmark` | Gestor de transferências  — Build 44 — Sonda sintética e sugestão de bloco. |
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/previews/overview-pt-dark.png">
-  <img src="assets/previews/overview-pt-light.png" alt="Pré-visualização da administração" width="100%">
-</picture>
+Motor local: ficheiros até 512 MiB, bloco inicial de 64 KiB, máximo de 1 MiB por bloco, adaptação pelo cliente, retoma em disco e SHA-256 obrigatório. As sete ferramentas estão incluídas no Build 44 local para Windows. Windows HTTP/STDIO: 512 MiB completos em cada direção por transporte, reinício aos 256 MiB e SHA-256 correto; 151,17 s STDIO e 167,38 s HTTP (Debug). Build 44 Release (Windows x64): 512 MiB escritos e relidos, retoma aos 256 MiB e SHA-256 correto, 37,94 s STDIO e 56,08 s HTTP. ChatGPT (Build 42 privado): 256 KiB de texto e 64 KiB binários verificados, não um máximo universal. Claude, Codex, Gemini, Cursor e Copilot: testes reais pendentes. Quota temporária partilhada: 1 GiB e 64 transferências por espaço de trabalho.
 
-<details>
-<summary>Gestor de ferramentas</summary>
+**Limites do túnel OpenAI**
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/previews/tools-pt-dark.png">
-  <img src="assets/previews/tools-pt-light.png" alt="Gestor de ferramentas" width="100%">
-</picture>
+Secure MCP Tunnel: 10 MiB por pedido ou resposta serializada, 600 pedidos/minuto por túnel e aplicação (10/s sustentados), prazo absoluto de 120 s, 1.000 pedidos pendentes. Os metadados reduzem a carga útil. Blocos NeuroLatch de 1 MiB (cerca de 1,33 MiB Base64) ficam abaixo do limite de transporte; clientes IA podem impor limites inferiores. Para 512 MiB são necessárias 512 chamadas de dados de 1 MiB ou 8.192 de 64 KiB, sem controlo e finalização. Sem débito garantido. Teste do túnel Build 44 pendente. [OpenAI](https://developers.openai.com/api/docs/guides/secure-mcp-tunnels#limits).
 
-</details>
+initialize negoceia a versão; notifications/initialized não recebe resposta; ping verifica ligação; tools/list devolve catálogo ativo; tools/call invoca ferramenta autorizada. Versões: 2025-11-25, 2025-06-18, 2025-03-26.
+
+[Comandos e ferramentas MCP — JSON-RPC](https://mcp.mestoph.net/docs/mcp-tools.php?lang=pt)
+
+## Compatibilidade
+
+| Platform | Status |
+| --- | --- |
+| Windows x64 | Windows x64 portátil — publicado e testado localmente |
+| Linux / ARM64 | Linux e ARM64 — sem binários nesta versão |
 
 ## Início rápido
 
@@ -99,19 +175,18 @@ MCP:   http://127.0.0.1:8877/mcp
 Admin: http://127.0.0.1:8878
 ```
 
-## Disponibilidade por plataforma
+## Próximos objetivos
 
-| Platform | Status |
-| --- | --- |
-| Windows x64 | Windows x64 portátil — publicado e testado localmente |
-| Linux / ARM64 | Linux e ARM64 — sem binários nesta versão |
+Visão NeuroLatch: uma gateway MCP universal, modular, segura e multiplataforma. Conheça objetivos, clientes IA e etapas de desenvolvimento.
 
-## Compatibilidade de clientes IA
+### Arquitetura universal alvo
 
-[↗ Compatibilidade de clientes IA](https://mcp.mestoph.net/docs/mcp-clients.php?lang=pt#client-matrix)
+Um motor Rust independente do fornecedor. Catálogo dinâmico, STDIO, Streamable HTTP e SSE conforme o cliente, autenticação, consentimento, isolamento e auditoria; módulos e adaptadores Windows, Linux (x64 e ARM64). Acesso remoto seguro e novos transportes por qualificar.
 
-<details>
-<summary>Compatibilidade de clientes IA — 26</summary>
+### Clientes IA alvo
+
+Objetivos de qualificação, não clientes certificados. A integração depende da versão, transportes MCP, capacidades, conta e permissões. Modelos locais podem exigir um host MCP.
+
 
 | Fornecedor | Cliente | Transporte documentado | Estado NeuroLatch | Cobertura atual |
 | --- | --- | --- | --- | --- |
@@ -144,20 +219,72 @@ Admin: http://127.0.0.1:8878
 
 Os transportes provêm da documentação dos clientes e não garantem compatibilidade nem certificação NeuroLatch. Windows x64 Build 44 testado localmente via STDIO e HTTP: 28 ferramentas padrão, 33 com consentimentos STDIO adicionais; leitura e escrita de 512 MiB, retoma e SHA-256 verificados. Falta medir os limites por cliente.
 
-</details>
 
-## Segurança e privacidade
+### Catálogo alvo de módulos
 
-O código-fonte permanece privado. Nunca exponhas a porta de administração. Esta versão não inclui importação nativa de anexos nem funções do Build 45. A compatibilidade não é certificação do fornecedor.
+18 módulos e cerca de 465 ferramentas potenciais: estimativa, não compromisso nem lista certificada. Prioridade a operações úteis sem duplicação. Ferramentas atuais na referência MCP.
 
-[Privacidade](https://mcp.mestoph.net/docs/privacy.php?lang=pt) · [Direitos e avisos de terceiros](RIGHTS.md) · [FAQ](https://mcp.mestoph.net/docs/faq.php?lang=pt)
+| Módulo previsto | Estimativa | Módulo previsto | Estimativa |
+| --- | ---: | --- | ---: |
+| Ficheiros | 30 | Diretórios | 20 |
+| Pesquisa e indexação | 20 | Terminal e processos | 25 |
+| Informação do sistema | 30 | Gestão de janelas | 20 |
+| Rato e teclado | 20 | Navegador isolado | 35 |
+| Imagens e multimédia | 25 | Documentos PDF / Word | 25 |
+| Folhas de cálculo e apresentações | 30 | Git e desenvolvimento | 40 |
+| Rede, SSH e SFTP | 30 | Arquivos e transferências | 20 |
+| Bases de dados | 25 | Administração e segurança | 30 |
+| Automação | 20 | Gateway IA e MCP externa | 20 |
 
----
+### Gestor de ferramentas
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/previews/tools-pt-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="assets/previews/tools-pt-light.png">
+  <img alt="MCP NeuroLatch Tools Manager - Build 44" src="assets/previews/tools-pt-light.png" width="100%">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/previews/clients-pt-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="assets/previews/clients-pt-light.png">
+  <img alt="MCP NeuroLatch Individual client keys - Build 44" src="assets/previews/clients-pt-light.png" width="100%">
+</picture>
+
+**[Abrir a demonstração interativa](https://mcp.mestoph.net/docs/tools-manager.php?lang=pt)**
+
+### Evolução do protocolo
+
+Preservar versões suportadas e avaliar novas especificações. Estudar resources, prompts, logging, completion, roots, sampling, elicitation, tasks, MCP Apps, OAuth e servidores externos. Capacidades dependem de versões e clientes; search e fetch OpenAI são objetivos distintos da pesquisa local.
+
+### Ordem de desenvolvimento
+
+1. Estabilizar Build 44
+2. catálogo modular e permissões
+3. protocolo
+4. ficheiros e pesquisa
+5. terminal, processos e sistema
+6. transferências, arquivos e rede
+7. ambiente de trabalho e navegador isolado
+8. documentos e multimédia
+9. Git e bases de dados
+10. gateway MCP externa
+11. qualificação de clientes
+12. instaladores multiplataforma.
+
+Ordem ajustável, sem data.
+
+## Apoia o desenvolvimento independente
+
+Desenvolvo este projeto no meu tempo livre. Um donativo voluntário ajuda-me a dedicar mais tempo ao desenvolvimento, testes, documentação e compatibilidade. Cada contribuição é bem-vinda; os donativos nunca são obrigatórios.
 
 <div align="center">
 
-**MCP NeuroLatch · Mestoph**
-
-[Site](https://mcp.mestoph.net/?lang=pt) · [GitHub Releases](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/tag/v0.1.43-build.44) · [Ko-fi](https://ko-fi.com/mestoph)
+<a href="https://ko-fi.com/mestoph"><img src="assets/kofi-pt.png" width="360" alt="Apoiar no Ko-fi"></a>
 
 </div>
+
+## Segurança e privacidade
+
+Nunca exponhas a porta de administração. Esta versão não inclui importação nativa de anexos nem funções do Build 45. A compatibilidade não é certificação do fornecedor.
+
+[Privacidade](https://mcp.mestoph.net/docs/privacy.php?lang=pt) · [Direitos e avisos de terceiros](RIGHTS.md) · [FAQ](https://mcp.mestoph.net/docs/faq.php?lang=pt)
