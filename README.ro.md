@@ -63,13 +63,13 @@ Asistenții IA sunt puternici, dar accesul la fișierele locale nu ar trebui să
 
 ## Arhitectură
 
-```text
-AI client  <->  STDIO / HTTP  <->  MCP NeuroLatch  <->  Workspace
-                                      |
-                                 Tool Manager
-                                      |
-                              Permissions / SHA-256
-```
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/architecture/architecture-ro-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="assets/architecture/architecture-ro-light.png">
+  <img src="assets/architecture/architecture-ro-light.png" alt="MCP NeuroLatch architecture" width="100%">
+</picture>
+
+*Schemă conceptuală — nu certifică fiecare client sau platformă reprezentată.*
 
 ## Previzualizare administrare
 

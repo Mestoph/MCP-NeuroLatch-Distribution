@@ -63,13 +63,13 @@ Les assistants IA sont puissants, mais les connecter aux fichiers locaux ne devr
 
 ## Architecture
 
-```text
-AI client  <->  STDIO / HTTP  <->  MCP NeuroLatch  <->  Workspace
-                                      |
-                                 Tool Manager
-                                      |
-                              Permissions / SHA-256
-```
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/architecture/architecture-fr-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="assets/architecture/architecture-fr-light.png">
+  <img src="assets/architecture/architecture-fr-light.png" alt="MCP NeuroLatch architecture" width="100%">
+</picture>
+
+*Schéma de principe — ne constitue pas une certification de chaque client ou plateforme représentés.*
 
 ## Aperçu de l’administration
 

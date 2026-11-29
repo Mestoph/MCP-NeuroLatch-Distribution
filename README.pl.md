@@ -63,13 +63,13 @@ Asystenci AI są potężni, ale dostęp do lokalnych plików nie powinien oznacz
 
 ## Architektura
 
-```text
-AI client  <->  STDIO / HTTP  <->  MCP NeuroLatch  <->  Workspace
-                                      |
-                                 Tool Manager
-                                      |
-                              Permissions / SHA-256
-```
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/architecture/architecture-pl-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="assets/architecture/architecture-pl-light.png">
+  <img src="assets/architecture/architecture-pl-light.png" alt="MCP NeuroLatch architecture" width="100%">
+</picture>
+
+*Schemat poglądowy — nie stanowi certyfikacji wszystkich pokazanych klientów ani platform.*
 
 ## Podgląd administracji
 

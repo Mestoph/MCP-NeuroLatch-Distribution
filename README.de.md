@@ -63,13 +63,13 @@ KI-Assistenten sind leistungsfähig, doch der Zugriff auf lokale Dateien sollte 
 
 ## Architektur
 
-```text
-AI client  <->  STDIO / HTTP  <->  MCP NeuroLatch  <->  Workspace
-                                      |
-                                 Tool Manager
-                                      |
-                              Permissions / SHA-256
-```
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/architecture/architecture-de-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="assets/architecture/architecture-de-light.png">
+  <img src="assets/architecture/architecture-de-light.png" alt="MCP NeuroLatch architecture" width="100%">
+</picture>
+
+*Schematische Darstellung — keine Zertifizierung aller dargestellten Clients oder Plattformen.*
 
 ## Verwaltungsvorschau
 
