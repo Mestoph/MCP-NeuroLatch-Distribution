@@ -22,6 +22,8 @@ Un gateway MCP local în Rust, pentru conectarea asistenților IA la un spațiu 
 
 [**⬇ Descarcă pentru Windows x64**](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v0.1.43-build.44/MCP-NeuroLatch-0.1.43%2Bbuild.44-windows-x64-portable.zip) &nbsp; · &nbsp; [Note de versiune și sume de control](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/tag/v0.1.43-build.44)
 
+<a href="https://ko-fi.com/mestoph"><img src="assets/kofi-ro.png" width="220" alt="Susține pe Ko-fi"></a>
+
 </div>
 
 ---
@@ -43,8 +45,50 @@ Asistenții IA sunt puternici, dar accesul la fișierele locale nu ar trebui să
 </table>
 
 
+### Pentru activitatea zilnică
 
-## Funcții disponibile
+Consultă fișiere text, pregătește modificări, inspectează un spațiu autorizat și diagnostichează conexiunile MCP fără găzduire obligatorie.
+
+## Arhitectură
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/architecture/architecture-ro-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="assets/architecture/architecture-ro-light.png">
+  <img src="assets/architecture/architecture-ro-light.png" alt="MCP NeuroLatch architecture" width="100%">
+</picture>
+
+*Schemă conceptuală — nu certifică fiecare client sau platformă reprezentată.*
+
+## Interfața de administrare
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/previews/overview-ro-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="assets/previews/overview-ro-light.png">
+  <img alt="Interfața de administrare" src="assets/previews/overview-ro-light.png" width="100%">
+</picture>
+
+<details>
+<summary>Temă luminoasă / Temă întunecată</summary>
+
+
+| Temă luminoasă | Temă întunecată |
+| --- | --- |
+| ![Temă luminoasă](assets/previews/connections-ro-light.png) | ![Temă întunecată](assets/previews/connections-ro-dark.png) |
+| ![Temă luminoasă](assets/previews/settings-ro-light.png) | ![Temă întunecată](assets/previews/settings-ro-dark.png) |
+| ![Temă luminoasă](assets/previews/logs-ro-light.png) | ![Temă întunecată](assets/previews/logs-ro-dark.png) |
+
+</details>
+
+## Funcții actuale
+
+| MCP NeuroLatch | Stare |
+| --- | --- |
+| STDIO și HTTP local | Disponibil local |
+| Instrumente text limitate la spațiul de lucru | Disponibil local |
+| Windows x64 portabil | Disponibil local |
+| OAuth | Experimental |
+| Tunel privat OpenAI (STDIO) | 21 instrumente validate în Build 42; noile limite de testat |
+
 
 <table>
 <tr><td width="25%"><strong>Rust</strong><br>STDIO / HTTP</td><td width="25%"><strong>512 MiB</strong><br>Dimensiune maximă per fișier · SHA-256</td><td width="25%"><strong>33</strong><br>Maxim cu acord · STDIO</td><td width="25%"><strong>9</strong><br>Limbi ale interfeței</td></tr>
@@ -61,32 +105,64 @@ Asistenții IA sunt puternici, dar accesul la fișierele locale nu ar trebui să
 
 [↗ Instrumente MCP / JSON-RPC](https://mcp.mestoph.net/docs/mcp-tools.php?lang=ro) · [↗ Foaie de parcurs](https://mcp.mestoph.net/docs/roadmap.php?lang=ro)
 
-## Arhitectură
+### Comenzi și instrumente MCP
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/architecture/architecture-ro-dark.png">
-  <source media="(prefers-color-scheme: light)" srcset="assets/architecture/architecture-ro-light.png">
-  <img src="assets/architecture/architecture-ro-light.png" alt="MCP NeuroLatch architecture" width="100%">
-</picture>
+Build 44: până la 33 instrumente Windows și 32 Linux prin STDIO, față de 28/27 prin HTTP. Catalogul reflectă permisiunile efective. Fișierele necesită spațiu autorizat și consimțământ explicit; scrierea necesită profil adecvat. Diagnosticele de sistem și procese interne necesită consimțăminte STDIO separate. Binarele Windows x64 sunt disponibile în depozitul de distribuție separat.
 
-*Schemă conceptuală — nu certifică fiecare client sau platformă reprezentată.*
+Limitele motorului: text 4 MiB, citire binară 16 MiB, JSON-RPC 64 MiB, arhive 64 MiB (32 MiB per membru), căutare 128 MiB. Clienții pot impune limite mai mici.
 
-## Previzualizare administrare
+| Instrument | Funcție și permisiuni |
+| --- | --- |
+| `neurolatch_ping` | Diagnosticare — Build 29+. Returnează versiunea și buildul motorului. |
+| `neurolatch_capabilities` | Diagnosticare — Build 29+. Returnează capabilitățile și transporturile active. |
+| `neurolatch_process_check` | Diagnostic MCP experimental neurolatch_process_check exclusiv prin STDIO. Necesită pornire locală explicită cu --internal-process-check, Full Control, spațiu valid și domenii Machine. Consimțământul aparține conexiunii; HTTP, OAuth și cheile individuale nu îl pot obține. |
+| `neurolatch_system_info` | Familia OS, arhitectura motorului, lățimea pointerilor. |
+| `neurolatch_cpu_info` | Paralelism disponibil, nu încărcare sau nuclee fizice. |
+| `neurolatch_memory_info` | Contoare memorie în octeți; nu cotă cgroup; disponibilă poate fi null. |
+| `neurolatch_uptime_info` | Secunde de la pornire, doar Windows/Linux. |
+| `neurolatch_list_files` | Citire — Build 29+. Listează un director; cale goală = rădăcină. |
+| `neurolatch_read_file` | Citire — Build 29+. Citește text (max. 4 MiB), codificare și SHA-256. encoding opțional. |
+| `neurolatch_inspect_zip` | Două instrumente adaugă ZIP: neurolatch_inspect_zip și neurolatch_extract_zip_member. Motorul folosește zip-rs 9.9.0, doar Stored și Deflate. Antetele locale și centrale trebuie să coincidă; intrări contigue fără suprapuneri. Arhiva și totalul decomprimat maximum 64 MiB, 32 MiB per membru și 256 intrări. Restricțiile read_file/read_file_range sunt moștenite; inspect_zip și create_file pot bloca extragerea. Cheile individuale necesită selecție explicită. |
+| `neurolatch_extract_zip_member` | Motorul verifică CRC și SHA-256 al arhivei înainte de extragerea unui fișier la destinație relativă explicită. Fără suprascriere, legături sau restaurare de metadate. Doar nume ASCII sigure; ZIP64, criptare, comentarii, câmpuri extra, descriptori, volume multiple și alte metode respinse. Eroarea I/O poate lăsa fișier parțial. Crearea ZIP și extragerea globală rămân. Restricțiile read_file/read_file_range sunt moștenite; inspect_zip și create_file pot bloca extragerea. Cheile individuale necesită selecție explicită. |
+| `neurolatch_inspect_tar` | Modulul de arhive adaugă neurolatch_inspect_tar și neurolatch_extract_tar_member. Inspecție a unui subset USTAR strict necomprimat: maximum 64 MiB per arhivă, 32 MiB per membru, 256 intrări, nume ASCII relative sigure, fișiere obișnuite și directoare. Inventarul returnează nume, tipuri, dimensiuni și SHA-256 al tuturor octeților. Restricțiile proprietarului read_file și read_file_range se păstrează; dezactivarea inspect_tar sau create_file blochează extragerea. Cheile individuale cer selecție explicită, extragerea cere profil de scriere. |
+| `neurolatch_extract_tar_member` | Extragerea validează întreaga arhivă și hash-ul așteptat, creează un fișier la o destinație relativă explicită, fără suprascriere sau restaurare de metadate. Respinge legături, intrări speciale, duplicate fără diferențierea literelor, conflicte de căi și extensii. O eroare I/O poate lăsa un fișier nou parțial. Nicio dependență externă nouă. Restricțiile proprietarului read_file și read_file_range se păstrează; dezactivarea inspect_tar sau create_file blochează extragerea. Cheile individuale cer selecție explicită, extragerea cere profil de scriere. |
+| `neurolatch_read_file_range` | Două instrumente de citire: neurolatch_read_file_range citește blocuri binare de 1–16.777.216 octeți la un offset în octeți. Base64 păstrează toți octeții, inclusiv fișiere mari sau netextuale. SHA-256 acoperă doar blocul; rezultatul indică dimensiunea, sfârșitul și offsetul următor. Dezactivarea read_file blochează read_file_range; list_files blochează list_directory_page. Cheia individuală selectează explicit fiecare instrument. |
+| `neurolatch_list_directory_page` | neurolatch_list_directory_page sortează nume/tipuri vizibile, maximum 64 pe pagină. Inventar limitat la 4.096 intrări examinate și 1 MiB de nume; depășirea produce eroare. Paginile următoare cer snapshotSha256 ca expected_snapshot_sha256; schimbarea detectată de nume/tipuri impune reluarea. Restricțiile spațiului, cheilor și instrumentelor părinte rămân. Fără instantaneu imuabil al conținutului. Dezactivarea read_file blochează read_file_range; list_files blochează list_directory_page. Cheia individuală selectează explicit fiecare instrument. |
+| `neurolatch_create_file` | Scriere — Build 29+. Creează text UTF-8 fără BOM (max. 4 MiB), fără suprascriere. |
+| `neurolatch_create_directory` | Scriere — Build 29+. Creează un director; părintele trebuie să existe. |
+| `neurolatch_replace_file` | Scriere — Build 29+. Înlocuiește textul integral sau un fragment exact unic (old_text), cu SHA-256; păstrează codificarea și BOM. |
+| `neurolatch_delete_file` | Scriere — Build 29+. Șterge definitiv un fișier text după verificarea SHA-256; fără directoare. |
+| `neurolatch_move_file` | Scriere — Build 29+. Doar Windows. Mută sau redenumește text fără suprascriere, după verificarea SHA-256. |
+| `neurolatch_file_info` | Citire — Build 30+. Returnează calea relativă și dimensiunea în octeți a unui fișier obișnuit. |
+| `neurolatch_directory_info` | Citire - Build 35+. Numără fișierele și directoarele vizibile imediate (maximum 256 intrări examinate). path gol indică rădăcina; truncated marchează numărători parțiale. |
+| `neurolatch_directory_tree` | Citire - Build 35+. Arbore relativ și dimensiuni fără citirea conținutului. depth: 1–8, implicit 3. Maximum 1024 intrări examinate, 256 rezultate și 64 KiB de căi. truncated indică limite, incomplete erori de parcurgere. |
+| `neurolatch_search_files` | Citire — Build 30+. Căutare literală recursivă după nume, fără diferențierea majusculelor. Limite: 2048 intrări, 128 rezultate, adâncime 8, interogare 256 octeți. |
+| `neurolatch_search_content` | Citire — Build 30+. Căutare literală sensibilă la majuscule în text Unicode acceptat (4 MiB/fișier). Buget 128 MiB, aceleași limite; truncated indică scanare întreruptă. |
+| `neurolatch_copy_file` | Scriere — Build 30+. Copiază octeții exacți ai textului după verificarea SHA-256, fără conversie sau suprascriere. |
+| `neurolatch_transfer_info` | Manager de transferuri  — Build 44 — Dimensiune și SHA-256 complet. |
+| `neurolatch_transfer_read` | Manager de transferuri  — Build 44 — Citire Base64 și hash per bloc. |
+| `neurolatch_transfer_write` | Manager de transferuri  — Build 44 — Scriere bloc verificat. |
+| `neurolatch_transfer_status` | Manager de transferuri  — Build 44 — Poziția de reluare pe disc. |
+| `neurolatch_transfer_finish` | Manager de transferuri  — Build 44 — Verificare și publicare exclusivă. |
+| `neurolatch_transfer_abort` | Manager de transferuri  — Build 44 — Eliminare fișier temporar. |
+| `neurolatch_transfer_benchmark` | Manager de transferuri  — Build 44 — Test sintetic și sugestie de bloc. |
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/previews/overview-ro-dark.png">
-  <img src="assets/previews/overview-ro-light.png" alt="Previzualizare administrare" width="100%">
-</picture>
+Motor local: fișiere până la 512 MiB, bloc inițial de 64 KiB, maximum 1 MiB per bloc, adaptare la client, reluare de pe disc și SHA-256 obligatoriu. Cele șapte instrumente sunt incluse în Build 44 local pentru Windows. Windows HTTP/STDIO: 512 MiB integral în ambele direcții pentru fiecare transport, repornire la 256 MiB și SHA-256 corect; 151,17 s STDIO și 167,38 s HTTP (Debug). Build 44 Release (Windows x64): 512 MiB scriși și recitiți, reluare la 256 MiB și SHA-256 corect, 37,94 s STDIO și 56,08 s HTTP. ChatGPT (Build 42 privat): 256 KiB text și 64 KiB binar verificate, nu maxim universal. Claude, Codex, Gemini, Cursor și Copilot: teste reale în așteptare. Cotă temporară comună: 1 GiB și 64 de transferuri per spațiu de lucru.
 
-<details>
-<summary>Manager de instrumente</summary>
+**Limitele tunelului OpenAI**
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/previews/tools-ro-dark.png">
-  <img src="assets/previews/tools-ro-light.png" alt="Manager de instrumente" width="100%">
-</picture>
+Secure MCP Tunnel: 10 MiB per cerere sau răspuns serializat, 600 cereri/minută per tunel și aplicație (10/s susținut), termen absolut 120 s, 1.000 cereri în așteptare. Metadatele reduc sarcina utilă. Blocurile NeuroLatch de 1 MiB (aprox. 1,33 MiB Base64) sunt sub limita de transport; clienții AI pot impune limite mai mici. Pentru 512 MiB sunt necesare 512 apeluri de date de 1 MiB sau 8.192 de 64 KiB, fără control și finalizare. Fără debit garantat. Testul tunelului Build 44 rămâne de efectuat. [OpenAI](https://developers.openai.com/api/docs/guides/secure-mcp-tunnels#limits).
 
-</details>
+initialize negociază versiunea; notifications/initialized nu primește răspuns; ping verifică legătura; tools/list returnează catalogul activ; tools/call invocă instrumentul autorizat. Versiuni: 2025-11-25, 2025-06-18, 2025-03-26.
+
+[Comenzi și instrumente MCP — JSON-RPC](https://mcp.mestoph.net/docs/mcp-tools.php?lang=ro)
+
+## Compatibilitate
+
+| Platform | Status |
+| --- | --- |
+| Windows x64 | Windows x64 portabil — publicat și testat local |
+| Linux / macOS / ARM64 | Linux, macOS și ARM64 — fără binare în această versiune |
 
 ## Pornire rapidă
 
@@ -99,19 +175,18 @@ MCP:   http://127.0.0.1:8877/mcp
 Admin: http://127.0.0.1:8878
 ```
 
-## Disponibilitate pe platforme
+## Obiective viitoare
 
-| Platform | Status |
-| --- | --- |
-| Windows x64 | Windows x64 portabil — publicat și testat local |
-| Linux / macOS / ARM64 | Linux, macOS și ARM64 — fără binare în această versiune |
+Viziunea NeuroLatch: gateway MCP universal, modular, sigur și multiplatformă. Descoperiți obiectivele, clienții AI și etapele dezvoltării.
 
-## Compatibilitate clienți IA
+### Arhitectură universală țintă
 
-[↗ Compatibilitate clienți IA](https://mcp.mestoph.net/docs/mcp-clients.php?lang=ro#client-matrix)
+Un motor Rust independent de furnizor. Catalog dinamic, STDIO, Streamable HTTP și SSE conform clientului, autentificare, consimțământ, izolare și audit; module și adaptoare Windows, Linux și macOS (x64 și ARM64). Accesul la distanță sigur și transporturile noi rămân de calificat.
 
-<details>
-<summary>Compatibilitate clienți IA — 26</summary>
+### Clienți AI vizați
+
+Obiective de calificare, nu clienți certificați. Integrarea depinde de versiune, transporturi MCP, capabilități, cont și permisiuni. Modelele locale pot necesita o gazdă MCP.
+
 
 | Furnizor | Client | Transport documentat | Stare NeuroLatch | Acoperire actuală |
 | --- | --- | --- | --- | --- |
@@ -144,20 +219,72 @@ Admin: http://127.0.0.1:8878
 
 Transporturile provin din documentația clienților și nu garantează compatibilitatea sau certificarea NeuroLatch. Windows x64 Build 44 testat local prin STDIO și HTTP: 28 instrumente standard, 33 cu acorduri STDIO suplimentare; citire și scriere de 512 MiB, reluare și SHA-256 verificate. Limitele clienților trebuie măsurate.
 
-</details>
 
-## Securitate și confidențialitate
+### Catalog de module vizat
 
-Codul sursă rămâne privat. Nu expune portul de administrare. Versiunea nu include import nativ de atașamente sau funcții Build 45. Compatibilitatea nu reprezintă certificarea furnizorului.
+18 module și aproximativ 465 instrumente potențiale: estimare, nu angajament sau listă certificată. Prioritate operațiunilor utile fără duplicate. Instrumentele existente sunt în referința MCP.
 
-[Confidențialitate](https://mcp.mestoph.net/docs/privacy.php?lang=ro) · [Drepturi și notificări ale terților](RIGHTS.md) · [FAQ](https://mcp.mestoph.net/docs/faq.php?lang=ro)
+| Modul vizat | Estimare | Modul vizat | Estimare |
+| --- | ---: | --- | ---: |
+| Fișiere | 30 | Directoare | 20 |
+| Căutare și indexare | 20 | Terminal și procese | 25 |
+| Informații de sistem | 30 | Gestionarea ferestrelor | 20 |
+| Mouse și tastatură | 20 | Browser izolat | 35 |
+| Imagini și multimedia | 25 | Documente PDF / Word | 25 |
+| Foi de calcul și prezentări | 30 | Git și dezvoltare | 40 |
+| Rețea, SSH și SFTP | 30 | Arhive și transferuri | 20 |
+| Baze de date | 25 | Administrare și securitate | 30 |
+| Automatizare | 20 | Gateway AI și MCP extern | 20 |
 
----
+### Manager de instrumente
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/previews/tools-ro-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="assets/previews/tools-ro-light.png">
+  <img alt="MCP NeuroLatch Tools Manager - Build 44" src="assets/previews/tools-ro-light.png" width="100%">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/previews/clients-ro-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="assets/previews/clients-ro-light.png">
+  <img alt="MCP NeuroLatch Individual client keys - Build 44" src="assets/previews/clients-ro-light.png" width="100%">
+</picture>
+
+**[Deschide demonstrația interactivă](https://mcp.mestoph.net/docs/tools-manager.php?lang=ro)**
+
+### Evoluția protocolului
+
+Păstrarea versiunilor acceptate și evaluarea specificațiilor noi. Studierea resources, prompts, logging, completion, roots, sampling, elicitation, tasks, MCP Apps, OAuth și serverelor externe. Capabilitățile depind de versiuni și clienți; search și fetch OpenAI sunt obiective distincte de căutarea locală.
+
+### Ordine de dezvoltare
+
+1. Stabilizare Build 44
+2. catalog modular și permisiuni
+3. protocol
+4. fișiere și căutare
+5. terminal, procese și sistem
+6. transferuri, arhive și rețea
+7. desktop și browser izolat
+8. documente și multimedia
+9. Git și baze de date
+10. gateway MCP extern
+11. calificarea clienților
+12. instalatoare multiplatformă.
+
+Ordine ajustabilă, fără termen.
+
+## Susține dezvoltarea independentă
+
+Dezvolt acest proiect în timpul liber. O donație voluntară mă ajută să dedic mai mult timp dezvoltării, testării, documentației și compatibilității. Orice contribuție este apreciată; donațiile nu sunt obligatorii.
 
 <div align="center">
 
-**MCP NeuroLatch · Mestoph**
-
-[Site](https://mcp.mestoph.net/?lang=ro) · [GitHub Releases](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/tag/v0.1.43-build.44) · [Ko-fi](https://ko-fi.com/mestoph)
+<a href="https://ko-fi.com/mestoph"><img src="assets/kofi-ro.png" width="360" alt="Susține pe Ko-fi"></a>
 
 </div>
+
+## Securitate și confidențialitate
+
+Nu expune portul de administrare. Versiunea nu include import nativ de atașamente sau funcții Build 45. Compatibilitatea nu reprezintă certificarea furnizorului.
+
+[Confidențialitate](https://mcp.mestoph.net/docs/privacy.php?lang=ro) · [Drepturi și notificări ale terților](RIGHTS.md) · [FAQ](https://mcp.mestoph.net/docs/faq.php?lang=ro)
