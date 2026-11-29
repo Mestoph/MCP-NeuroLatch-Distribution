@@ -10,20 +10,19 @@ Een lokale MCP-gateway in Rust die AI-assistenten met een gecontroleerde werkrui
 
 **v0.1.43 · Build 44** &nbsp; | &nbsp; Rust · MCP · Local-first
 
+[![Release](https://img.shields.io/badge/Build-44-9d2434?style=for-the-badge)](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/tag/v0.1.43-build.44)
+[![Windows x64](https://img.shields.io/badge/Windows-x64-454b55?style=for-the-badge)](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/tag/v0.1.43-build.44)
+[![SHA--256](https://img.shields.io/badge/SHA--256-verified-2b7351?style=for-the-badge)](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/tag/v0.1.43-build.44)
+
 [**Website**](https://mcp.mestoph.net/?lang=nl) &nbsp; · &nbsp; [Documentatie](https://mcp.mestoph.net/docs/?lang=nl) &nbsp; · &nbsp; [MCP-opdrachten en tools](https://mcp.mestoph.net/docs/mcp-tools.php?lang=nl) &nbsp; · &nbsp; [Roadmap](https://mcp.mestoph.net/docs/roadmap.php?lang=nl) &nbsp; · &nbsp; [Toolbeheer](https://mcp.mestoph.net/docs/tools-manager.php?lang=nl) &nbsp; · &nbsp; [Wijzigingen](https://mcp.mestoph.net/docs/changelog.php?lang=nl) &nbsp; · &nbsp; [Sitemap](https://mcp.mestoph.net/sitemap.php?lang=nl) &nbsp; · &nbsp; [Ko-fi](https://ko-fi.com/mestoph)
 
 [🇬🇧 English](README.md) · [🇫🇷 Français](README.fr.md) · **🇳🇱 Nederlands** · [🇩🇪 Deutsch](README.de.md) · [🇪🇸 Español](README.es.md) · [🇵🇹 Português](README.pt.md) · [🇮🇹 Italiano](README.it.md) · [🇵🇱 Polski](README.pl.md) · [🇷🇴 Română](README.ro.md)
 
 **Officiële binaire distributie**
 
-[![Release](https://img.shields.io/badge/Build-44-9d2434?style=for-the-badge)](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/tag/v0.1.43-build.44)
-[![Windows x64](https://img.shields.io/badge/Windows-x64-454b55?style=for-the-badge)](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/tag/v0.1.43-build.44)
-[![SHA--256](https://img.shields.io/badge/SHA--256-verified-2b7351?style=for-the-badge)](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/tag/v0.1.43-build.44)
-
 [**⬇ Download voor Windows x64**](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v0.1.43-build.44/MCP-NeuroLatch-0.1.43%2Bbuild.44-windows-x64-portable.zip) &nbsp; · &nbsp; [Releaseopmerkingen en controlesommen](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/tag/v0.1.43-build.44)
 
 <a href="https://ko-fi.com/mestoph"><img src="assets/kofi-nl.png" width="220" alt="Steun via Ko-fi"></a>
-
 </div>
 
 ---
@@ -107,7 +106,7 @@ Lees tekstbestanden, bereid wijzigingen voor, bekijk een toegestane werkruimte e
 
 ### MCP-opdrachten en tools
 
-Build 44: maximaal 33 Windows- en 32 Linux-tools via STDIO, tegenover 28/27 via HTTP. De catalogus volgt de werkelijke rechten. Bestanden vereisen een toegestane werkruimte en expliciete toestemming; schrijven vereist een passend profiel. Systeem- en procesdiagnostiek vereisen afzonderlijke STDIO-toestemming. Windows x64-binaries zijn beschikbaar in de afzonderlijke distributierepository.
+Build 44: maximaal 33 Windows- en 32 Linux-tools via STDIO, tegenover 28/27 via HTTP. De catalogus volgt de werkelijke rechten. Bestanden vereisen een toegestane werkruimte en expliciete toestemming; schrijven vereist een passend profiel. Systeem- en procesdiagnostiek vereisen afzonderlijke STDIO-toestemming.
 
 Enginelimieten: tekst 4 MiB, binaire leesblokken 16 MiB, JSON-RPC 64 MiB, archieven 64 MiB (32 MiB per lid), zoeken 128 MiB. Clients kunnen lagere limieten hanteren.
 
@@ -147,7 +146,7 @@ Enginelimieten: tekst 4 MiB, binaire leesblokken 16 MiB, JSON-RPC 64 MiB, archie
 | `neurolatch_transfer_abort` | Overdrachtsbeheer  — Build 44 — Tijdelijk bestand verwijderen. |
 | `neurolatch_transfer_benchmark` | Overdrachtsbeheer  — Build 44 — Synthetische test en blokadvies. |
 
-Lokale engine: bestanden tot 512 MiB, beginblok 64 KiB, maximaal 1 MiB per blok, aanpassing door de client, hervatten op schijf en verplichte SHA-256. Alle zeven tools zijn opgenomen in lokale Windows Build 44. Windows HTTP/STDIO: 512 MiB volledig in beide richtingen per transport, herstart bij 256 MiB en correcte SHA-256; 151,17 s STDIO en 167,38 s HTTP (Debug). Build 44 Release (Windows x64): 512 MiB geschreven en teruggelezen, hervat bij 256 MiB, SHA-256 correct, 37,94 s STDIO en 56,08 s HTTP. ChatGPT (privé-Build 42): 256 KiB tekst en 64 KiB binaire blokken getest, geen universeel maximum. Claude, Codex, Gemini, Cursor en Copilot: praktijktests volgen. Gedeeld tijdelijk quotum: 1 GiB en 64 overdrachten per werkruimte.
+Lokale engine: bestanden tot 512 MiB, beginblok 64 KiB, maximaal 1 MiB per blok, aanpassing door de client, hervatten op schijf en verplichte SHA-256. Alle zeven tools zijn opgenomen in lokale Windows Build 44. Build 44 Release (Windows x64): 512 MiB geschreven en teruggelezen, hervat bij 256 MiB, SHA-256 correct, 37,94 s STDIO en 56,08 s HTTP. ChatGPT (privé-Build 42): 256 KiB tekst en 64 KiB binaire blokken getest, geen universeel maximum. Claude, Codex, Gemini, Cursor en Copilot: praktijktests volgen. Gedeeld tijdelijk quotum: 1 GiB en 64 overdrachten per werkruimte.
 
 **OpenAI-tunnellimieten**
 
@@ -285,6 +284,6 @@ Ik ontwikkel dit project in mijn vrije tijd. Een vrijwillige donatie helpt mij m
 
 ## Beveiliging en privacy
 
-Stel de beheerpoort nooit bloot. Deze release bevat geen native bijlage-import of Build 45-ontwikkelfuncties. Compatibiliteit is geen leverancierscertificering.
+Stel de beheerpoort nooit bloot. Deze release bevat geen native bijlage-import. Compatibiliteit is geen leverancierscertificering.
 
 [Privacy](https://mcp.mestoph.net/docs/privacy.php?lang=nl) · [Rechten en vermeldingen van derden](RIGHTS.md) · [FAQ](https://mcp.mestoph.net/docs/faq.php?lang=nl)

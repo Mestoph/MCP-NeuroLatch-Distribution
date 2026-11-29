@@ -10,20 +10,19 @@ Une passerelle MCP locale en Rust, conçue pour connecter les assistants IA à u
 
 **v0.1.43 · Build 44** &nbsp; | &nbsp; Rust · MCP · Local-first
 
+[![Release](https://img.shields.io/badge/Build-44-9d2434?style=for-the-badge)](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/tag/v0.1.43-build.44)
+[![Windows x64](https://img.shields.io/badge/Windows-x64-454b55?style=for-the-badge)](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/tag/v0.1.43-build.44)
+[![SHA--256](https://img.shields.io/badge/SHA--256-verified-2b7351?style=for-the-badge)](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/tag/v0.1.43-build.44)
+
 [**Site officiel**](https://mcp.mestoph.net/?lang=fr) &nbsp; · &nbsp; [Documentation](https://mcp.mestoph.net/docs/?lang=fr) &nbsp; · &nbsp; [Commandes et outils MCP](https://mcp.mestoph.net/docs/mcp-tools.php?lang=fr) &nbsp; · &nbsp; [Feuille de route](https://mcp.mestoph.net/docs/roadmap.php?lang=fr) &nbsp; · &nbsp; [Gestionnaire d’outils](https://mcp.mestoph.net/docs/tools-manager.php?lang=fr) &nbsp; · &nbsp; [Historique](https://mcp.mestoph.net/docs/changelog.php?lang=fr) &nbsp; · &nbsp; [Plan du site](https://mcp.mestoph.net/sitemap.php?lang=fr) &nbsp; · &nbsp; [Ko-fi](https://ko-fi.com/mestoph)
 
 [🇬🇧 English](README.md) · **🇫🇷 Français** · [🇳🇱 Nederlands](README.nl.md) · [🇩🇪 Deutsch](README.de.md) · [🇪🇸 Español](README.es.md) · [🇵🇹 Português](README.pt.md) · [🇮🇹 Italiano](README.it.md) · [🇵🇱 Polski](README.pl.md) · [🇷🇴 Română](README.ro.md)
 
 **Distribution officielle des binaires**
 
-[![Release](https://img.shields.io/badge/Build-44-9d2434?style=for-the-badge)](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/tag/v0.1.43-build.44)
-[![Windows x64](https://img.shields.io/badge/Windows-x64-454b55?style=for-the-badge)](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/tag/v0.1.43-build.44)
-[![SHA--256](https://img.shields.io/badge/SHA--256-verified-2b7351?style=for-the-badge)](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/tag/v0.1.43-build.44)
-
 [**⬇ Télécharger pour Windows x64**](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v0.1.43-build.44/MCP-NeuroLatch-0.1.43%2Bbuild.44-windows-x64-portable.zip) &nbsp; · &nbsp; [Notes de version et sommes SHA-256](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/tag/v0.1.43-build.44)
 
 <a href="https://ko-fi.com/mestoph"><img src="assets/kofi-fr.png" width="220" alt="Soutenir sur Ko-fi"></a>
-
 </div>
 
 ---
@@ -107,7 +106,7 @@ Consultez les fichiers texte de vos projets, préparez des modifications, explor
 
 ### Commandes et outils MCP
 
-Build 44 : jusqu’à 33 outils Windows et 32 Linux en STDIO, contre 28/27 en HTTP. Le catalogue dépend des permissions réellement accordées. Les fichiers exigent un espace autorisé et un consentement explicite ; l’écriture exige un profil adapté. Les diagnostics système et processus internes nécessitent des consentements STDIO distincts. Les binaires Windows x64 sont disponibles dans le dépôt de distribution séparé.
+Build 44 : jusqu’à 33 outils Windows et 32 Linux en STDIO, contre 28/27 en HTTP. Le catalogue dépend des permissions réellement accordées. Les fichiers exigent un espace autorisé et un consentement explicite ; l’écriture exige un profil adapté. Les diagnostics système et processus internes nécessitent des consentements STDIO distincts.
 
 Plafonds du moteur : texte 4 Mio, lecture binaire 16 Mio, JSON-RPC 64 Mio, archives 64 Mio (32 Mio par membre), recherche 128 Mio. Les clients peuvent appliquer des limites inférieures.
 
@@ -285,6 +284,6 @@ Je développe ce projet sur mon temps libre. Si mon travail vous est utile ou si
 
 ## Sécurité et confidentialité
 
-N’expose jamais le port d’administration. Cette version ne contient ni les imports natifs de pièces jointes ni les nouveautés du Build 45. La compatibilité ne constitue pas une certification fournisseur.
+N’expose jamais le port d’administration. Cette version ne contient pas d?import natif de pi?ces jointes. La compatibilité ne constitue pas une certification fournisseur.
 
 [Confidentialité](https://mcp.mestoph.net/docs/privacy.php?lang=fr) · [Droits et mentions des composants tiers](RIGHTS.md) · [FAQ](https://mcp.mestoph.net/docs/faq.php?lang=fr)
