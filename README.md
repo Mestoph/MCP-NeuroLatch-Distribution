@@ -63,13 +63,13 @@ AI assistants are powerful, but connecting them to local files should not mean g
 
 ## Architecture
 
-```text
-AI client  <->  STDIO / HTTP  <->  MCP NeuroLatch  <->  Workspace
-                                      |
-                                 Tool Manager
-                                      |
-                              Permissions / SHA-256
-```
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/architecture/architecture-en-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="assets/architecture/architecture-en-light.png">
+  <img src="assets/architecture/architecture-en-light.png" alt="MCP NeuroLatch architecture" width="100%">
+</picture>
+
+*Conceptual architecture — not a certification of every client or platform shown.*
 
 ## Administration preview
 

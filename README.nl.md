@@ -63,13 +63,13 @@ AI-assistenten zijn krachtig, maar toegang tot lokale bestanden mag niet beteken
 
 ## Architectuur
 
-```text
-AI client  <->  STDIO / HTTP  <->  MCP NeuroLatch  <->  Workspace
-                                      |
-                                 Tool Manager
-                                      |
-                              Permissions / SHA-256
-```
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/architecture/architecture-nl-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="assets/architecture/architecture-nl-light.png">
+  <img src="assets/architecture/architecture-nl-light.png" alt="MCP NeuroLatch architecture" width="100%">
+</picture>
+
+*Conceptueel schema — geen certificering van alle getoonde clients of platforms.*
 
 ## Beheervoorbeeld
 
