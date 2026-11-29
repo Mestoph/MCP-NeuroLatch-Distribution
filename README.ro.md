@@ -10,20 +10,19 @@ Un gateway MCP local în Rust, pentru conectarea asistenților IA la un spațiu 
 
 **v0.1.43 · Build 44** &nbsp; | &nbsp; Rust · MCP · Local-first
 
+[![Release](https://img.shields.io/badge/Build-44-9d2434?style=for-the-badge)](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/tag/v0.1.43-build.44)
+[![Windows x64](https://img.shields.io/badge/Windows-x64-454b55?style=for-the-badge)](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/tag/v0.1.43-build.44)
+[![SHA--256](https://img.shields.io/badge/SHA--256-verified-2b7351?style=for-the-badge)](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/tag/v0.1.43-build.44)
+
 [**Site oficial**](https://mcp.mestoph.net/?lang=ro) &nbsp; · &nbsp; [Documentație](https://mcp.mestoph.net/docs/?lang=ro) &nbsp; · &nbsp; [Comenzi și instrumente MCP](https://mcp.mestoph.net/docs/mcp-tools.php?lang=ro) &nbsp; · &nbsp; [Foaie de parcurs](https://mcp.mestoph.net/docs/roadmap.php?lang=ro) &nbsp; · &nbsp; [Manager de instrumente](https://mcp.mestoph.net/docs/tools-manager.php?lang=ro) &nbsp; · &nbsp; [Istoric](https://mcp.mestoph.net/docs/changelog.php?lang=ro) &nbsp; · &nbsp; [Harta site-ului](https://mcp.mestoph.net/sitemap.php?lang=ro) &nbsp; · &nbsp; [Ko-fi](https://ko-fi.com/mestoph)
 
 [🇬🇧 English](README.md) · [🇫🇷 Français](README.fr.md) · [🇳🇱 Nederlands](README.nl.md) · [🇩🇪 Deutsch](README.de.md) · [🇪🇸 Español](README.es.md) · [🇵🇹 Português](README.pt.md) · [🇮🇹 Italiano](README.it.md) · [🇵🇱 Polski](README.pl.md) · **🇷🇴 Română**
 
 **Distribuție oficială de binare**
 
-[![Release](https://img.shields.io/badge/Build-44-9d2434?style=for-the-badge)](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/tag/v0.1.43-build.44)
-[![Windows x64](https://img.shields.io/badge/Windows-x64-454b55?style=for-the-badge)](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/tag/v0.1.43-build.44)
-[![SHA--256](https://img.shields.io/badge/SHA--256-verified-2b7351?style=for-the-badge)](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/tag/v0.1.43-build.44)
-
 [**⬇ Descarcă pentru Windows x64**](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v0.1.43-build.44/MCP-NeuroLatch-0.1.43%2Bbuild.44-windows-x64-portable.zip) &nbsp; · &nbsp; [Note de versiune și sume de control](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/tag/v0.1.43-build.44)
 
 <a href="https://ko-fi.com/mestoph"><img src="assets/kofi-ro.png" width="220" alt="Susține pe Ko-fi"></a>
-
 </div>
 
 ---
@@ -107,7 +106,7 @@ Consultă fișiere text, pregătește modificări, inspectează un spațiu autor
 
 ### Comenzi și instrumente MCP
 
-Build 44: până la 33 instrumente Windows și 32 Linux prin STDIO, față de 28/27 prin HTTP. Catalogul reflectă permisiunile efective. Fișierele necesită spațiu autorizat și consimțământ explicit; scrierea necesită profil adecvat. Diagnosticele de sistem și procese interne necesită consimțăminte STDIO separate. Binarele Windows x64 sunt disponibile în depozitul de distribuție separat.
+Build 44: până la 33 instrumente Windows și 32 Linux prin STDIO, față de 28/27 prin HTTP. Catalogul reflectă permisiunile efective. Fișierele necesită spațiu autorizat și consimțământ explicit; scrierea necesită profil adecvat. Diagnosticele de sistem și procese interne necesită consimțăminte STDIO separate.
 
 Limitele motorului: text 4 MiB, citire binară 16 MiB, JSON-RPC 64 MiB, arhive 64 MiB (32 MiB per membru), căutare 128 MiB. Clienții pot impune limite mai mici.
 
@@ -147,7 +146,7 @@ Limitele motorului: text 4 MiB, citire binară 16 MiB, JSON-RPC 64 MiB, arhive 6
 | `neurolatch_transfer_abort` | Manager de transferuri  — Build 44 — Eliminare fișier temporar. |
 | `neurolatch_transfer_benchmark` | Manager de transferuri  — Build 44 — Test sintetic și sugestie de bloc. |
 
-Motor local: fișiere până la 512 MiB, bloc inițial de 64 KiB, maximum 1 MiB per bloc, adaptare la client, reluare de pe disc și SHA-256 obligatoriu. Cele șapte instrumente sunt incluse în Build 44 local pentru Windows. Windows HTTP/STDIO: 512 MiB integral în ambele direcții pentru fiecare transport, repornire la 256 MiB și SHA-256 corect; 151,17 s STDIO și 167,38 s HTTP (Debug). Build 44 Release (Windows x64): 512 MiB scriși și recitiți, reluare la 256 MiB și SHA-256 corect, 37,94 s STDIO și 56,08 s HTTP. ChatGPT (Build 42 privat): 256 KiB text și 64 KiB binar verificate, nu maxim universal. Claude, Codex, Gemini, Cursor și Copilot: teste reale în așteptare. Cotă temporară comună: 1 GiB și 64 de transferuri per spațiu de lucru.
+Motor local: fișiere până la 512 MiB, bloc inițial de 64 KiB, maximum 1 MiB per bloc, adaptare la client, reluare de pe disc și SHA-256 obligatoriu. Cele șapte instrumente sunt incluse în Build 44 local pentru Windows. Build 44 Release (Windows x64): 512 MiB scriși și recitiți, reluare la 256 MiB și SHA-256 corect, 37,94 s STDIO și 56,08 s HTTP. ChatGPT (Build 42): 256 KiB text și 64 KiB binar verificate, nu maxim universal. Claude, Codex, Gemini, Cursor și Copilot: teste reale în așteptare. Cotă temporară comună: 1 GiB și 64 de transferuri per spațiu de lucru.
 
 **Limitele tunelului OpenAI**
 
@@ -190,7 +189,7 @@ Obiective de calificare, nu clienți certificați. Integrarea depinde de versiun
 
 | Furnizor | Client | Transport documentat | Stare NeuroLatch | Acoperire actuală |
 | --- | --- | --- | --- | --- |
-| OpenAI | [ChatGPT](https://developers.openai.com/plugins/deploy/connect-chatgpt) | OpenAI Secure MCP Tunnel / HTTP | Test privat Build 42 | 13 / 21 instrumente în funcție de profil; 256 KiB text și 64 KiB binar pe bloc verificate. Build 44 la distanță necalificat. |
+| OpenAI | [ChatGPT](https://developers.openai.com/plugins/deploy/connect-chatgpt) | OpenAI Secure MCP Tunnel / HTTP | Test Build 42 | 13 / 21 instrumente în funcție de profil; 256 KiB text și 64 KiB binar pe bloc verificate. Build 44 la distanță necalificat. |
 | OpenAI | [Codex](https://developers.openai.com/api/docs/guides/secure-mcp-tunnels) | STDIO / HTTP | MCP documentat · teste în așteptare | Fără test de client |
 | OpenAI | [Responses API](https://developers.openai.com/api/docs/guides/tools-connectors-mcp) | HTTP / SSE | MCP documentat · teste în așteptare | Fără test de client |
 | Anthropic | [Claude Desktop](https://support.claude.com/en/articles/10949351-getting-started-with-local-mcp-servers-on-claude-desktop) | STDIO | MCP documentat · teste în așteptare | Fără test de client |
@@ -285,6 +284,6 @@ Dezvolt acest proiect în timpul liber. O donație voluntară mă ajută să ded
 
 ## Securitate și confidențialitate
 
-Nu expune portul de administrare. Versiunea nu include import nativ de atașamente sau funcții Build 45. Compatibilitatea nu reprezintă certificarea furnizorului.
+Nu expune portul de administrare. Versiunea nu include import nativ de ata?amente. Compatibilitatea nu reprezintă certificarea furnizorului.
 
 [Confidențialitate](https://mcp.mestoph.net/docs/privacy.php?lang=ro) · [Drepturi și notificări ale terților](RIGHTS.md) · [FAQ](https://mcp.mestoph.net/docs/faq.php?lang=ro)

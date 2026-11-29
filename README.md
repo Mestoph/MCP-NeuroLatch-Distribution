@@ -10,20 +10,19 @@ A local-first MCP gateway written in Rust, designed to connect AI assistants to 
 
 **v0.1.43 · Build 44** &nbsp; | &nbsp; Rust · MCP · Local-first
 
+[![Release](https://img.shields.io/badge/Build-44-9d2434?style=for-the-badge)](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/tag/v0.1.43-build.44)
+[![Windows x64](https://img.shields.io/badge/Windows-x64-454b55?style=for-the-badge)](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/tag/v0.1.43-build.44)
+[![SHA--256](https://img.shields.io/badge/SHA--256-verified-2b7351?style=for-the-badge)](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/tag/v0.1.43-build.44)
+
 [**Website**](https://mcp.mestoph.net/?lang=en) &nbsp; · &nbsp; [Documentation](https://mcp.mestoph.net/docs/?lang=en) &nbsp; · &nbsp; [MCP commands and tools](https://mcp.mestoph.net/docs/mcp-tools.php?lang=en) &nbsp; · &nbsp; [Roadmap](https://mcp.mestoph.net/docs/roadmap.php?lang=en) &nbsp; · &nbsp; [Tools Manager](https://mcp.mestoph.net/docs/tools-manager.php?lang=en) &nbsp; · &nbsp; [Changelog](https://mcp.mestoph.net/docs/changelog.php?lang=en) &nbsp; · &nbsp; [Sitemap](https://mcp.mestoph.net/sitemap.php?lang=en) &nbsp; · &nbsp; [Ko-fi](https://ko-fi.com/mestoph)
 
 **🇬🇧 English** · [🇫🇷 Français](README.fr.md) · [🇳🇱 Nederlands](README.nl.md) · [🇩🇪 Deutsch](README.de.md) · [🇪🇸 Español](README.es.md) · [🇵🇹 Português](README.pt.md) · [🇮🇹 Italiano](README.it.md) · [🇵🇱 Polski](README.pl.md) · [🇷🇴 Română](README.ro.md)
 
 **Official binary distribution**
 
-[![Release](https://img.shields.io/badge/Build-44-9d2434?style=for-the-badge)](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/tag/v0.1.43-build.44)
-[![Windows x64](https://img.shields.io/badge/Windows-x64-454b55?style=for-the-badge)](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/tag/v0.1.43-build.44)
-[![SHA--256](https://img.shields.io/badge/SHA--256-verified-2b7351?style=for-the-badge)](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/tag/v0.1.43-build.44)
-
 [**⬇ Download for Windows x64**](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v0.1.43-build.44/MCP-NeuroLatch-0.1.43%2Bbuild.44-windows-x64-portable.zip) &nbsp; · &nbsp; [Release notes & checksums](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/tag/v0.1.43-build.44)
 
 <a href="https://ko-fi.com/mestoph"><img src="assets/kofi-en.png" width="220" alt="Support on Ko-fi"></a>
-
 </div>
 
 ---
@@ -107,7 +106,7 @@ Work with project text files, prepare changes, inspect a workspace and diagnose 
 
 ### MCP commands and tools
 
-Build 44: up to 33 Windows and 32 Linux tools over STDIO, versus 28/27 over HTTP. The catalogue reflects effective permissions. File tools require an authorized workspace and explicit consent; writes require a suitable profile. System and internal-process diagnostics require separate STDIO consents. Windows x64 binaries are available in the separate distribution repository.
+Build 44: up to 33 Windows and 32 Linux tools over STDIO, versus 28/27 over HTTP. The catalogue reflects effective permissions. File tools require an authorized workspace and explicit consent; writes require a suitable profile. System and internal-process diagnostics require separate STDIO consents.
 
 Engine limits: text 4 MiB, binary ranges 16 MiB, JSON-RPC 64 MiB, archives 64 MiB (32 MiB per member), search 128 MiB. Clients may apply lower limits.
 
@@ -147,7 +146,7 @@ Engine limits: text 4 MiB, binary ranges 16 MiB, JSON-RPC 64 MiB, archives 64 Mi
 | `neurolatch_transfer_abort` | Transfer manager  — Build 44 — Discard staging file. |
 | `neurolatch_transfer_benchmark` | Transfer manager  — Build 44 — Synthetic probe and chunk suggestion. |
 
-Local engine: files up to 512 MiB, initial 64 KiB chunk, maximum 1 MiB chunk, client-side adaptation, disk-based resume and mandatory SHA-256. All seven tools are included in local Windows Build 44. Windows HTTP/STDIO: complete 512 MiB in each direction on each transport, restart at 256 MiB and matching SHA-256; 151.17 s STDIO and 167.38 s HTTP (Debug). Build 44 Release (Windows x64): 512 MiB written and read back, resume at 256 MiB and matching SHA-256, 37.94 s STDIO and 56.08 s HTTP. ChatGPT (private Build 42): verified 256 KiB text and 64 KiB binary chunks, not a universal maximum. Claude, Codex, Gemini, Cursor and Copilot: live tests pending. Shared staging quota: 1 GiB and 64 transfers per workspace.
+Local engine: files up to 512 MiB, initial 64 KiB chunk, maximum 1 MiB chunk, client-side adaptation, disk-based resume and mandatory SHA-256. All seven tools are included in local Windows Build 44. Build 44 Release (Windows x64): 512 MiB written and read back, resume at 256 MiB and matching SHA-256, 37.94 s STDIO and 56.08 s HTTP. ChatGPT (Build 42): verified 256 KiB text and 64 KiB binary chunks, not a universal maximum. Claude, Codex, Gemini, Cursor and Copilot: live tests pending. Shared staging quota: 1 GiB and 64 transfers per workspace.
 
 **OpenAI tunnel limits**
 
@@ -190,7 +189,7 @@ Qualification targets, not a list of certified clients. Integration depends on c
 
 | Provider | Client | Documented transport | NeuroLatch status | Current coverage |
 | --- | --- | --- | --- | --- |
-| OpenAI | [ChatGPT](https://developers.openai.com/plugins/deploy/connect-chatgpt) | OpenAI Secure MCP Tunnel / HTTP | Private Build 42 test | 13 / 21 tools depending on profile; 256 KiB text and 64 KiB binary per block verified. Remote Build 44 pending. |
+| OpenAI | [ChatGPT](https://developers.openai.com/plugins/deploy/connect-chatgpt) | OpenAI Secure MCP Tunnel / HTTP | Build 42 test | 13 / 21 tools depending on profile; 256 KiB text and 64 KiB binary per block verified. Remote Build 44 pending. |
 | OpenAI | [Codex](https://developers.openai.com/api/docs/guides/secure-mcp-tunnels) | STDIO / HTTP | MCP documented · tests pending | No client test |
 | OpenAI | [Responses API](https://developers.openai.com/api/docs/guides/tools-connectors-mcp) | HTTP / SSE | MCP documented · tests pending | No client test |
 | Anthropic | [Claude Desktop](https://support.claude.com/en/articles/10949351-getting-started-with-local-mcp-servers-on-claude-desktop) | STDIO | MCP documented · tests pending | No client test |
@@ -285,6 +284,6 @@ I develop this project in my own time. If you find the work useful or believe in
 
 ## Security and privacy
 
-Never expose the administration port. This release does not include native provider attachment imports or Build 45 development features. Provider compatibility is not certification.
+Never expose the administration port. This release does not include native provider attachment imports. Provider compatibility is not certification.
 
 [Privacy](https://mcp.mestoph.net/docs/privacy.php?lang=en) · [Rights and third-party notices](RIGHTS.md) · [FAQ](https://mcp.mestoph.net/docs/faq.php?lang=en)

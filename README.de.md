@@ -10,20 +10,19 @@ Ein lokales MCP-Gateway in Rust, das KI-Assistenten mit einem kontrollierten Arb
 
 **v0.1.43 · Build 44** &nbsp; | &nbsp; Rust · MCP · Local-first
 
+[![Release](https://img.shields.io/badge/Build-44-9d2434?style=for-the-badge)](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/tag/v0.1.43-build.44)
+[![Windows x64](https://img.shields.io/badge/Windows-x64-454b55?style=for-the-badge)](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/tag/v0.1.43-build.44)
+[![SHA--256](https://img.shields.io/badge/SHA--256-verified-2b7351?style=for-the-badge)](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/tag/v0.1.43-build.44)
+
 [**Website**](https://mcp.mestoph.net/?lang=de) &nbsp; · &nbsp; [Dokumentation](https://mcp.mestoph.net/docs/?lang=de) &nbsp; · &nbsp; [MCP-Befehle und Werkzeuge](https://mcp.mestoph.net/docs/mcp-tools.php?lang=de) &nbsp; · &nbsp; [Roadmap](https://mcp.mestoph.net/docs/roadmap.php?lang=de) &nbsp; · &nbsp; [Werkzeugverwaltung](https://mcp.mestoph.net/docs/tools-manager.php?lang=de) &nbsp; · &nbsp; [Änderungen](https://mcp.mestoph.net/docs/changelog.php?lang=de) &nbsp; · &nbsp; [Sitemap](https://mcp.mestoph.net/sitemap.php?lang=de) &nbsp; · &nbsp; [Ko-fi](https://ko-fi.com/mestoph)
 
 [🇬🇧 English](README.md) · [🇫🇷 Français](README.fr.md) · [🇳🇱 Nederlands](README.nl.md) · **🇩🇪 Deutsch** · [🇪🇸 Español](README.es.md) · [🇵🇹 Português](README.pt.md) · [🇮🇹 Italiano](README.it.md) · [🇵🇱 Polski](README.pl.md) · [🇷🇴 Română](README.ro.md)
 
 **Offizielle Binärdistribution**
 
-[![Release](https://img.shields.io/badge/Build-44-9d2434?style=for-the-badge)](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/tag/v0.1.43-build.44)
-[![Windows x64](https://img.shields.io/badge/Windows-x64-454b55?style=for-the-badge)](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/tag/v0.1.43-build.44)
-[![SHA--256](https://img.shields.io/badge/SHA--256-verified-2b7351?style=for-the-badge)](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/tag/v0.1.43-build.44)
-
 [**⬇ Download für Windows x64**](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v0.1.43-build.44/MCP-NeuroLatch-0.1.43%2Bbuild.44-windows-x64-portable.zip) &nbsp; · &nbsp; [Versionshinweise und Prüfsummen](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/tag/v0.1.43-build.44)
 
 <a href="https://ko-fi.com/mestoph"><img src="assets/kofi-de.png" width="220" alt="Auf Ko-fi unterstützen"></a>
-
 </div>
 
 ---
@@ -107,7 +106,7 @@ Textdateien lesen, Änderungen vorbereiten, freigegebene Arbeitsbereiche prüfen
 
 ### MCP-Befehle und Werkzeuge
 
-Build 44: maximal 33 Windows- und 32 Linux-Werkzeuge über STDIO, gegenüber 28/27 über HTTP. Der Katalog folgt den tatsächlichen Rechten. Dateiwerkzeuge erfordern erlaubten Arbeitsbereich und ausdrückliche Zustimmung; Schreiben ein passendes Profil. System- und interne Prozessdiagnosen benötigen getrennte STDIO-Zustimmungen. Windows-x64-Binärdateien sind im separaten Distributionsrepository verfügbar.
+Build 44: maximal 33 Windows- und 32 Linux-Werkzeuge über STDIO, gegenüber 28/27 über HTTP. Der Katalog folgt den tatsächlichen Rechten. Dateiwerkzeuge erfordern erlaubten Arbeitsbereich und ausdrückliche Zustimmung; Schreiben ein passendes Profil. System- und interne Prozessdiagnosen benötigen getrennte STDIO-Zustimmungen.
 
 Engine-Grenzen: Text 4 MiB, binäre Leseblöcke 16 MiB, JSON-RPC 64 MiB, Archive 64 MiB (32 MiB pro Eintrag), Suche 128 MiB. Clients können niedrigere Grenzen setzen.
 
@@ -147,7 +146,7 @@ Engine-Grenzen: Text 4 MiB, binäre Leseblöcke 16 MiB, JSON-RPC 64 MiB, Archive
 | `neurolatch_transfer_abort` | Transferverwaltung  — Build 44 — Temporäre Datei verwerfen. |
 | `neurolatch_transfer_benchmark` | Transferverwaltung  — Build 44 — Synthetischer Test und Blockempfehlung. |
 
-Lokale Engine: Dateien bis 512 MiB, Anfangsblock 64 KiB, maximal 1 MiB pro Block, clientseitige Anpassung, Fortsetzung auf Datenträger und obligatorisches SHA-256. Alle sieben Werkzeuge sind in der lokalen Windows Build 44 enthalten. Windows HTTP/STDIO: 512 MiB vollständig in beide Richtungen je Transport, Neustart bei 256 MiB, SHA-256 korrekt; 151,17 s STDIO und 167,38 s HTTP (Debug). Build 44 Release (Windows x64): 512 MiB geschrieben und zurückgelesen, Fortsetzung bei 256 MiB, SHA-256 korrekt, 37,94 s STDIO und 56,08 s HTTP. ChatGPT (privater Build 42): 256 KiB Text und 64 KiB binäre Blöcke geprüft, kein universelles Maximum. Claude, Codex, Gemini, Cursor und Copilot: Praxistests ausstehend. Gemeinsames Zwischenablagekontingent: 1 GiB und 64 Transfers pro Arbeitsbereich.
+Lokale Engine: Dateien bis 512 MiB, Anfangsblock 64 KiB, maximal 1 MiB pro Block, clientseitige Anpassung, Fortsetzung auf Datenträger und obligatorisches SHA-256. Alle sieben Werkzeuge sind in der lokalen Windows Build 44 enthalten. Build 44 Release (Windows x64): 512 MiB geschrieben und zurückgelesen, Fortsetzung bei 256 MiB, SHA-256 korrekt, 37,94 s STDIO und 56,08 s HTTP. ChatGPT (Build 42): 256 KiB Text und 64 KiB binäre Blöcke geprüft, kein universelles Maximum. Claude, Codex, Gemini, Cursor und Copilot: Praxistests ausstehend. Gemeinsames Zwischenablagekontingent: 1 GiB und 64 Transfers pro Arbeitsbereich.
 
 **OpenAI-Tunnelgrenzen**
 
