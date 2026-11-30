@@ -69,9 +69,13 @@ Consulta archivos de texto, prepara cambios, inspecciona un espacio autorizado y
 ## Arquitectura
 
 
-![MCP NeuroLatch architecture](assets/architecture/architecture-es-light.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/architecture/architecture-es-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="assets/architecture/architecture-es-light.png">
+  <img src="assets/architecture/architecture-es-light.png" alt="MCP NeuroLatch architecture" width="100%">
+</picture>
 
-[Dark](assets/architecture/architecture-es-dark.png)
+[Tema claro](assets/architecture/architecture-es-light.png) | [Tema oscuro](assets/architecture/architecture-es-dark.png)
 
 
 *Esquema conceptual — no certifica todos los clientes o plataformas representados.*
@@ -79,9 +83,13 @@ Consulta archivos de texto, prepara cambios, inspecciona un espacio autorizado y
 ## Vista de administración
 
 
-![Vista de administración](assets/previews/overview-es-light.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/previews/overview-es-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="assets/previews/overview-es-light.png">
+  <img src="assets/previews/overview-es-light.png" alt="Vista de administración" width="100%">
+</picture>
 
-[Dark](assets/previews/overview-es-dark.png)
+[Tema claro](assets/previews/overview-es-light.png) | [Tema oscuro](assets/previews/overview-es-dark.png)
 
 
 <details>
@@ -103,17 +111,29 @@ Consulta archivos de texto, prepara cambios, inspecciona un espacio autorizado y
 
 Candidato no publicado; la descarga estable sigue siendo Build 44. El menú nativo sigue la apariencia de Windows.
 
-![Administración rápida](assets/previews/candidate/quick-panel-es-light.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/previews/candidate/quick-panel-es-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="assets/previews/candidate/quick-panel-es-light.png">
+  <img src="assets/previews/candidate/quick-panel-es-light.png" alt="Administración rápida" width="350">
+</picture>
 
-[Administración rápida - Dark](assets/previews/candidate/quick-panel-es-dark.png)
+[Tema claro](assets/previews/candidate/quick-panel-es-light.png) | [Tema oscuro](assets/previews/candidate/quick-panel-es-dark.png)
 
-![Menú de notificación](assets/previews/candidate/tray-menu-es-light.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/previews/candidate/tray-menu-es-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="assets/previews/candidate/tray-menu-es-light.png">
+  <img src="assets/previews/candidate/tray-menu-es-light.png" alt="Menú de notificación" width="300">
+</picture>
 
-[Menú de notificación - Dark](assets/previews/candidate/tray-menu-es-dark.png)
+[Tema claro](assets/previews/candidate/tray-menu-es-light.png) | [Tema oscuro](assets/previews/candidate/tray-menu-es-dark.png)
 
-![Administración web](assets/previews/candidate/overview-es-light.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/previews/candidate/overview-es-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="assets/previews/candidate/overview-es-light.png">
+  <img src="assets/previews/candidate/overview-es-light.png" alt="Administración web" width="100%">
+</picture>
 
-[Administración web - Dark](assets/previews/candidate/overview-es-dark.png)
+[Tema claro](assets/previews/candidate/overview-es-light.png) | [Tema oscuro](assets/previews/candidate/overview-es-dark.png)
 
 [overview](assets/previews/candidate/overview-es-light.png) | [connections](assets/previews/candidate/connections-es-light.png) | [settings](assets/previews/candidate/settings-es-light.png) | [logs](assets/previews/candidate/logs-es-light.png) | [tools](assets/previews/candidate/tools-es-light.png) | [clients](assets/previews/candidate/clients-es-light.png)
 
@@ -280,15 +300,23 @@ Los transportes proceden de la documentación de los clientes y no garantizan co
 ### Gestor de herramientas
 
 
-![MCP NeuroLatch Tools Manager - Build 44](assets/previews/tools-es-light.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/previews/tools-es-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="assets/previews/tools-es-light.png">
+  <img src="assets/previews/tools-es-light.png" alt="MCP NeuroLatch Tools Manager - Build 44" width="100%">
+</picture>
 
-[Dark](assets/previews/tools-es-dark.png)
+[Tema claro](assets/previews/tools-es-light.png) | [Tema oscuro](assets/previews/tools-es-dark.png)
 
 
 
-![MCP NeuroLatch Individual client keys - Build 44](assets/previews/clients-es-light.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/previews/clients-es-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="assets/previews/clients-es-light.png">
+  <img src="assets/previews/clients-es-light.png" alt="MCP NeuroLatch Individual client keys - Build 44" width="100%">
+</picture>
 
-[Dark](assets/previews/clients-es-dark.png)
+[Tema claro](assets/previews/clients-es-light.png) | [Tema oscuro](assets/previews/clients-es-dark.png)
 
 
 **[Abrir la demostración interactiva](https://mcp.mestoph.net/docs/tools-manager.php?lang=es)**

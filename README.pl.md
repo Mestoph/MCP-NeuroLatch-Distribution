@@ -69,9 +69,13 @@ Czytaj pliki tekstowe, przygotowuj zmiany, sprawdzaj dozwolony obszar roboczy i 
 ## Architektura
 
 
-![MCP NeuroLatch architecture](assets/architecture/architecture-pl-light.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/architecture/architecture-pl-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="assets/architecture/architecture-pl-light.png">
+  <img src="assets/architecture/architecture-pl-light.png" alt="MCP NeuroLatch architecture" width="100%">
+</picture>
 
-[Dark](assets/architecture/architecture-pl-dark.png)
+[Jasny motyw](assets/architecture/architecture-pl-light.png) | [Ciemny motyw](assets/architecture/architecture-pl-dark.png)
 
 
 *Schemat poglądowy — nie stanowi certyfikacji wszystkich pokazanych klientów ani platform.*
@@ -79,9 +83,13 @@ Czytaj pliki tekstowe, przygotowuj zmiany, sprawdzaj dozwolony obszar roboczy i 
 ## Podgląd administracji
 
 
-![Podgląd administracji](assets/previews/overview-pl-light.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/previews/overview-pl-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="assets/previews/overview-pl-light.png">
+  <img src="assets/previews/overview-pl-light.png" alt="Podgląd administracji" width="100%">
+</picture>
 
-[Dark](assets/previews/overview-pl-dark.png)
+[Jasny motyw](assets/previews/overview-pl-light.png) | [Ciemny motyw](assets/previews/overview-pl-dark.png)
 
 
 <details>
@@ -103,17 +111,29 @@ Czytaj pliki tekstowe, przygotowuj zmiany, sprawdzaj dozwolony obszar roboczy i 
 
 Wersja nieopublikowana; stabilne pobieranie to nadal Build 44. Menu natywne korzysta z motywu Windows.
 
-![Szybkie zarządzanie](assets/previews/candidate/quick-panel-pl-light.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/previews/candidate/quick-panel-pl-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="assets/previews/candidate/quick-panel-pl-light.png">
+  <img src="assets/previews/candidate/quick-panel-pl-light.png" alt="Szybkie zarządzanie" width="350">
+</picture>
 
-[Szybkie zarządzanie - Dark](assets/previews/candidate/quick-panel-pl-dark.png)
+[Jasny motyw](assets/previews/candidate/quick-panel-pl-light.png) | [Ciemny motyw](assets/previews/candidate/quick-panel-pl-dark.png)
 
-![Menu powiadomień](assets/previews/candidate/tray-menu-pl-light.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/previews/candidate/tray-menu-pl-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="assets/previews/candidate/tray-menu-pl-light.png">
+  <img src="assets/previews/candidate/tray-menu-pl-light.png" alt="Menu powiadomień" width="300">
+</picture>
 
-[Menu powiadomień - Dark](assets/previews/candidate/tray-menu-pl-dark.png)
+[Jasny motyw](assets/previews/candidate/tray-menu-pl-light.png) | [Ciemny motyw](assets/previews/candidate/tray-menu-pl-dark.png)
 
-![Administracja webowa](assets/previews/candidate/overview-pl-light.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/previews/candidate/overview-pl-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="assets/previews/candidate/overview-pl-light.png">
+  <img src="assets/previews/candidate/overview-pl-light.png" alt="Administracja webowa" width="100%">
+</picture>
 
-[Administracja webowa - Dark](assets/previews/candidate/overview-pl-dark.png)
+[Jasny motyw](assets/previews/candidate/overview-pl-light.png) | [Ciemny motyw](assets/previews/candidate/overview-pl-dark.png)
 
 [overview](assets/previews/candidate/overview-pl-light.png) | [connections](assets/previews/candidate/connections-pl-light.png) | [settings](assets/previews/candidate/settings-pl-light.png) | [logs](assets/previews/candidate/logs-pl-light.png) | [tools](assets/previews/candidate/tools-pl-light.png) | [clients](assets/previews/candidate/clients-pl-light.png)
 
@@ -280,15 +300,23 @@ Transporty pochodzą z dokumentacji klientów i nie gwarantują zgodności ani c
 ### Menedżer narzędzi
 
 
-![MCP NeuroLatch Tools Manager - Build 44](assets/previews/tools-pl-light.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/previews/tools-pl-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="assets/previews/tools-pl-light.png">
+  <img src="assets/previews/tools-pl-light.png" alt="MCP NeuroLatch Tools Manager - Build 44" width="100%">
+</picture>
 
-[Dark](assets/previews/tools-pl-dark.png)
+[Jasny motyw](assets/previews/tools-pl-light.png) | [Ciemny motyw](assets/previews/tools-pl-dark.png)
 
 
 
-![MCP NeuroLatch Individual client keys - Build 44](assets/previews/clients-pl-light.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/previews/clients-pl-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="assets/previews/clients-pl-light.png">
+  <img src="assets/previews/clients-pl-light.png" alt="MCP NeuroLatch Individual client keys - Build 44" width="100%">
+</picture>
 
-[Dark](assets/previews/clients-pl-dark.png)
+[Jasny motyw](assets/previews/clients-pl-light.png) | [Ciemny motyw](assets/previews/clients-pl-dark.png)
 
 
 **[Otwórz interaktywne demo](https://mcp.mestoph.net/docs/tools-manager.php?lang=pl)**

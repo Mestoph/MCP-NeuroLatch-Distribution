@@ -69,9 +69,13 @@ Lees tekstbestanden, bereid wijzigingen voor, bekijk een toegestane werkruimte e
 ## Architectuur
 
 
-![MCP NeuroLatch architecture](assets/architecture/architecture-nl-light.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/architecture/architecture-nl-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="assets/architecture/architecture-nl-light.png">
+  <img src="assets/architecture/architecture-nl-light.png" alt="MCP NeuroLatch architecture" width="100%">
+</picture>
 
-[Dark](assets/architecture/architecture-nl-dark.png)
+[Licht thema](assets/architecture/architecture-nl-light.png) | [Donker thema](assets/architecture/architecture-nl-dark.png)
 
 
 *Conceptueel schema — geen certificering van alle getoonde clients of platforms.*
@@ -79,9 +83,13 @@ Lees tekstbestanden, bereid wijzigingen voor, bekijk een toegestane werkruimte e
 ## Beheerinterface
 
 
-![Beheerinterface](assets/previews/overview-nl-light.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/previews/overview-nl-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="assets/previews/overview-nl-light.png">
+  <img src="assets/previews/overview-nl-light.png" alt="Beheerinterface" width="100%">
+</picture>
 
-[Dark](assets/previews/overview-nl-dark.png)
+[Licht thema](assets/previews/overview-nl-light.png) | [Donker thema](assets/previews/overview-nl-dark.png)
 
 
 <details>
@@ -103,17 +111,29 @@ Lees tekstbestanden, bereid wijzigingen voor, bekijk een toegestane werkruimte e
 
 Nog niet uitgebracht; de stabiele download blijft Build 44. Het native menu volgt Windows.
 
-![Snelbeheer](assets/previews/candidate/quick-panel-nl-light.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/previews/candidate/quick-panel-nl-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="assets/previews/candidate/quick-panel-nl-light.png">
+  <img src="assets/previews/candidate/quick-panel-nl-light.png" alt="Snelbeheer" width="350">
+</picture>
 
-[Snelbeheer - Dark](assets/previews/candidate/quick-panel-nl-dark.png)
+[Licht thema](assets/previews/candidate/quick-panel-nl-light.png) | [Donker thema](assets/previews/candidate/quick-panel-nl-dark.png)
 
-![Meldingsmenu](assets/previews/candidate/tray-menu-nl-light.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/previews/candidate/tray-menu-nl-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="assets/previews/candidate/tray-menu-nl-light.png">
+  <img src="assets/previews/candidate/tray-menu-nl-light.png" alt="Meldingsmenu" width="300">
+</picture>
 
-[Meldingsmenu - Dark](assets/previews/candidate/tray-menu-nl-dark.png)
+[Licht thema](assets/previews/candidate/tray-menu-nl-light.png) | [Donker thema](assets/previews/candidate/tray-menu-nl-dark.png)
 
-![Webbeheer](assets/previews/candidate/overview-nl-light.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/previews/candidate/overview-nl-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="assets/previews/candidate/overview-nl-light.png">
+  <img src="assets/previews/candidate/overview-nl-light.png" alt="Webbeheer" width="100%">
+</picture>
 
-[Webbeheer - Dark](assets/previews/candidate/overview-nl-dark.png)
+[Licht thema](assets/previews/candidate/overview-nl-light.png) | [Donker thema](assets/previews/candidate/overview-nl-dark.png)
 
 [overview](assets/previews/candidate/overview-nl-light.png) | [connections](assets/previews/candidate/connections-nl-light.png) | [settings](assets/previews/candidate/settings-nl-light.png) | [logs](assets/previews/candidate/logs-nl-light.png) | [tools](assets/previews/candidate/tools-nl-light.png) | [clients](assets/previews/candidate/clients-nl-light.png)
 
@@ -280,15 +300,23 @@ De transporten komen uit clientdocumentatie en garanderen geen NeuroLatch-compat
 ### Toolbeheer
 
 
-![MCP NeuroLatch Tools Manager - Build 44](assets/previews/tools-nl-light.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/previews/tools-nl-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="assets/previews/tools-nl-light.png">
+  <img src="assets/previews/tools-nl-light.png" alt="MCP NeuroLatch Tools Manager - Build 44" width="100%">
+</picture>
 
-[Dark](assets/previews/tools-nl-dark.png)
+[Licht thema](assets/previews/tools-nl-light.png) | [Donker thema](assets/previews/tools-nl-dark.png)
 
 
 
-![MCP NeuroLatch Individual client keys - Build 44](assets/previews/clients-nl-light.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/previews/clients-nl-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="assets/previews/clients-nl-light.png">
+  <img src="assets/previews/clients-nl-light.png" alt="MCP NeuroLatch Individual client keys - Build 44" width="100%">
+</picture>
 
-[Dark](assets/previews/clients-nl-dark.png)
+[Licht thema](assets/previews/clients-nl-light.png) | [Donker thema](assets/previews/clients-nl-dark.png)
 
 
 **[Open de interactieve demo](https://mcp.mestoph.net/docs/tools-manager.php?lang=nl)**

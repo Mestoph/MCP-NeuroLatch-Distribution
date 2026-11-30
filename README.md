@@ -69,9 +69,13 @@ Work with project text files, prepare changes, inspect a workspace and diagnose 
 ## Architecture
 
 
-![MCP NeuroLatch architecture](assets/architecture/architecture-en-light.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/architecture/architecture-en-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="assets/architecture/architecture-en-light.png">
+  <img src="assets/architecture/architecture-en-light.png" alt="MCP NeuroLatch architecture" width="100%">
+</picture>
 
-[Dark](assets/architecture/architecture-en-dark.png)
+[Light theme](assets/architecture/architecture-en-light.png) | [Dark theme](assets/architecture/architecture-en-dark.png)
 
 
 *Conceptual architecture — not a certification of every client or platform shown.*
@@ -79,9 +83,13 @@ Work with project text files, prepare changes, inspect a workspace and diagnose 
 ## Administration preview
 
 
-![Administration preview](assets/previews/overview-en-light.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/previews/overview-en-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="assets/previews/overview-en-light.png">
+  <img src="assets/previews/overview-en-light.png" alt="Administration preview" width="100%">
+</picture>
 
-[Dark](assets/previews/overview-en-dark.png)
+[Light theme](assets/previews/overview-en-light.png) | [Dark theme](assets/previews/overview-en-dark.png)
 
 
 <details>
@@ -103,17 +111,29 @@ Work with project text files, prepare changes, inspect a workspace and diagnose 
 
 Unreleased candidate; the stable download remains Build 44. The native menu follows Windows appearance.
 
-![Quick administration](assets/previews/candidate/quick-panel-en-light.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/previews/candidate/quick-panel-en-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="assets/previews/candidate/quick-panel-en-light.png">
+  <img src="assets/previews/candidate/quick-panel-en-light.png" alt="Quick administration" width="350">
+</picture>
 
-[Quick administration - Dark](assets/previews/candidate/quick-panel-en-dark.png)
+[Light theme](assets/previews/candidate/quick-panel-en-light.png) | [Dark theme](assets/previews/candidate/quick-panel-en-dark.png)
 
-![Notification menu](assets/previews/candidate/tray-menu-en-light.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/previews/candidate/tray-menu-en-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="assets/previews/candidate/tray-menu-en-light.png">
+  <img src="assets/previews/candidate/tray-menu-en-light.png" alt="Notification menu" width="300">
+</picture>
 
-[Notification menu - Dark](assets/previews/candidate/tray-menu-en-dark.png)
+[Light theme](assets/previews/candidate/tray-menu-en-light.png) | [Dark theme](assets/previews/candidate/tray-menu-en-dark.png)
 
-![Web administration](assets/previews/candidate/overview-en-light.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/previews/candidate/overview-en-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="assets/previews/candidate/overview-en-light.png">
+  <img src="assets/previews/candidate/overview-en-light.png" alt="Web administration" width="100%">
+</picture>
 
-[Web administration - Dark](assets/previews/candidate/overview-en-dark.png)
+[Light theme](assets/previews/candidate/overview-en-light.png) | [Dark theme](assets/previews/candidate/overview-en-dark.png)
 
 [overview](assets/previews/candidate/overview-en-light.png) | [connections](assets/previews/candidate/connections-en-light.png) | [settings](assets/previews/candidate/settings-en-light.png) | [logs](assets/previews/candidate/logs-en-light.png) | [tools](assets/previews/candidate/tools-en-light.png) | [clients](assets/previews/candidate/clients-en-light.png)
 
@@ -280,15 +300,23 @@ Listed transports come from client documentation and do not guarantee NeuroLatch
 ### Tools Manager
 
 
-![MCP NeuroLatch Tools Manager - Build 44](assets/previews/tools-en-light.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/previews/tools-en-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="assets/previews/tools-en-light.png">
+  <img src="assets/previews/tools-en-light.png" alt="MCP NeuroLatch Tools Manager - Build 44" width="100%">
+</picture>
 
-[Dark](assets/previews/tools-en-dark.png)
+[Light theme](assets/previews/tools-en-light.png) | [Dark theme](assets/previews/tools-en-dark.png)
 
 
 
-![MCP NeuroLatch Individual client keys - Build 44](assets/previews/clients-en-light.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/previews/clients-en-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="assets/previews/clients-en-light.png">
+  <img src="assets/previews/clients-en-light.png" alt="MCP NeuroLatch Individual client keys - Build 44" width="100%">
+</picture>
 
-[Dark](assets/previews/clients-en-dark.png)
+[Light theme](assets/previews/clients-en-light.png) | [Dark theme](assets/previews/clients-en-dark.png)
 
 
 **[Open the interactive demo](https://mcp.mestoph.net/docs/tools-manager.php?lang=en)**
