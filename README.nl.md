@@ -66,21 +66,21 @@ Lees tekstbestanden, bereid wijzigingen voor, bekijk een toegestane werkruimte e
 
 ## Architectuur
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/architecture/architecture-nl-dark.png">
-  <source media="(prefers-color-scheme: light)" srcset="assets/architecture/architecture-nl-light.png">
-  <img src="assets/architecture/architecture-nl-light.png" alt="MCP NeuroLatch architecture" width="100%">
-</picture>
+
+![MCP NeuroLatch architecture](assets/architecture/architecture-nl-light.png)
+
+[Dark](assets/architecture/architecture-nl-dark.png)
+
 
 *Conceptueel schema — geen certificering van alle getoonde clients of platforms.*
 
 ## Beheerinterface
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/previews/overview-nl-dark.png">
-  <source media="(prefers-color-scheme: light)" srcset="assets/previews/overview-nl-light.png">
-  <img alt="Beheerinterface" src="assets/previews/overview-nl-light.png" width="100%">
-</picture>
+
+![Beheerinterface](assets/previews/overview-nl-light.png)
+
+[Dark](assets/previews/overview-nl-dark.png)
+
 
 <details>
 <summary>Licht thema / Donker thema</summary>
@@ -277,17 +277,17 @@ De transporten komen uit clientdocumentatie en garanderen geen NeuroLatch-compat
 
 ### Toolbeheer
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/previews/tools-nl-dark.png">
-  <source media="(prefers-color-scheme: light)" srcset="assets/previews/tools-nl-light.png">
-  <img alt="MCP NeuroLatch Tools Manager - Build 44" src="assets/previews/tools-nl-light.png" width="100%">
-</picture>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/previews/clients-nl-dark.png">
-  <source media="(prefers-color-scheme: light)" srcset="assets/previews/clients-nl-light.png">
-  <img alt="MCP NeuroLatch Individual client keys - Build 44" src="assets/previews/clients-nl-light.png" width="100%">
-</picture>
+![MCP NeuroLatch Tools Manager - Build 44](assets/previews/tools-nl-light.png)
+
+[Dark](assets/previews/tools-nl-dark.png)
+
+
+
+![MCP NeuroLatch Individual client keys - Build 44](assets/previews/clients-nl-light.png)
+
+[Dark](assets/previews/clients-nl-dark.png)
+
 
 **[Open de interactieve demo](https://mcp.mestoph.net/docs/tools-manager.php?lang=nl)**
 
