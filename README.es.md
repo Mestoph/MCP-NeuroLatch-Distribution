@@ -96,25 +96,25 @@ Consulta archivos de texto, prepara cambios, inspecciona un espacio autorizado y
 
 
 <!-- candidate-gallery-start -->
+
 ### Vista previa de desarrollo
 
-Candidato no publicado; la descarga estable sigue siendo Build 44. El men? nativo sigue la apariencia de Windows.
+Candidato no publicado; la descarga estable sigue siendo Build 44. El menú nativo sigue la apariencia de Windows.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/previews/candidate/quick-panel-es-dark.png">
-  <img src="assets/previews/candidate/quick-panel-es-light.png" alt="Administraci?n r?pida" width="350">
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/previews/candidate/tray-menu-es-dark.png">
-  <img src="assets/previews/candidate/tray-menu-es-light.png" alt="Men? de notificaci?n" width="300">
-</picture>
+![Administración rápida](assets/previews/candidate/quick-panel-es-light.png)
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/previews/candidate/overview-es-dark.png">
-  <img src="assets/previews/candidate/overview-es-light.png" alt="Administraci?n web" width="100%">
-</picture>
+[Administración rápida - Dark](assets/previews/candidate/quick-panel-es-dark.png)
 
-[overview](assets/previews/candidate/overview-es-light.png) ? [connections](assets/previews/candidate/connections-es-light.png) ? [settings](assets/previews/candidate/settings-es-light.png) ? [logs](assets/previews/candidate/logs-es-light.png) ? [tools](assets/previews/candidate/tools-es-light.png) ? [clients](assets/previews/candidate/clients-es-light.png)
+![Menú de notificación](assets/previews/candidate/tray-menu-es-light.png)
+
+[Menú de notificación - Dark](assets/previews/candidate/tray-menu-es-dark.png)
+
+![Administración web](assets/previews/candidate/overview-es-light.png)
+
+[Administración web - Dark](assets/previews/candidate/overview-es-dark.png)
+
+[overview](assets/previews/candidate/overview-es-light.png) | [connections](assets/previews/candidate/connections-es-light.png) | [settings](assets/previews/candidate/settings-es-light.png) | [logs](assets/previews/candidate/logs-es-light.png) | [tools](assets/previews/candidate/tools-es-light.png) | [clients](assets/previews/candidate/clients-es-light.png)
+
 <!-- candidate-gallery-end -->
 
 
