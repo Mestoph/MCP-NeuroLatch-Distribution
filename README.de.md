@@ -34,6 +34,15 @@ MCP-NeuroLatch ist ein unabhängiges persönliches Projekt, das ich mit Leidensc
 
 ---
 
+<!-- project-status:start -->
+## Projektstatus und nächste Version
+
+Build 44 (0.1.43): portable Windows-x64-Version, bis zu 33/32 STDIO- und 28/27 HTTP-Werkzeuge (Windows/Linux), abhängig von Berechtigungen. Transfers bis 512 MiB mit Wiederaufnahme und SHA-256. Linux x64 unter WSL2 getestet; weitere Plattformen noch zu qualifizieren.
+
+Unveröffentlichter Build 45: vereinfachtes Desktop-Panel in Qualifizierung, IP-Filterung und Begrenzung der Anmeldeversuche lokal getestet. Migration der lokalen MCP-Authentifizierung in Vorbereitung. Passwörter, Sitzungen, 2FA und Fernverwaltung bleiben Ziele; Fernzugriff ist nicht aktiviert.
+
+<!-- project-status:end -->
+
 ## Warum NeuroLatch?
 
 KI-Assistenten sind leistungsfähig, doch der Zugriff auf lokale Dateien sollte keinen Kontrollverlust bedeuten. NeuroLatch soll diese Verbindung transparent, konfigurierbar und lokal gestalten.

@@ -34,6 +34,15 @@ MCP-NeuroLatch is an independent personal project developed with passion in my s
 
 ---
 
+<!-- project-status:start -->
+## Project status and next release
+
+Build 44 (0.1.43): Windows x64 portable distribution, up to 33/32 STDIO and 28/27 HTTP tools (Windows/Linux), depending on permissions. Transfers up to 512 MiB with resume and SHA-256. Linux x64 tested under WSL2; other platforms require qualification.
+
+Unreleased Build 45: simplified desktop panel under qualification, IP filtering and login rate limiting tested locally. Local MCP authentication migration in preparation. Passwords, sessions, 2FA and remote administration remain goals; remote access is not enabled.
+
+<!-- project-status:end -->
+
 ## Why NeuroLatch?
 
 AI assistants are powerful, but connecting them to local files should not mean giving up control. NeuroLatch aims to make that connection transparent, configurable and local-first.

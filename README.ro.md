@@ -34,6 +34,15 @@ MCP-NeuroLatch este un proiect personal independent, dezvoltat cu pasiune în ti
 
 ---
 
+<!-- project-status:start -->
+## Starea proiectului și versiunea următoare
+
+Build 44 (0.1.43): distribuție portabilă Windows x64, până la 33/32 instrumente STDIO și 28/27 HTTP (Windows/Linux), conform permisiunilor. Transferuri de până la 512 MiB cu reluare și SHA-256. Linux x64 testat în WSL2; alte platforme necesită calificare.
+
+Build 45 nepublicat: panou desktop simplificat în calificare, filtrare IP și limitarea tentativelor de autentificare testate local. Migrarea autentificării MCP locale în pregătire. Parolele, sesiunile, 2FA și administrarea la distanță rămân obiective; accesul la distanță este dezactivat.
+
+<!-- project-status:end -->
+
 ## De ce NeuroLatch?
 
 Asistenții IA sunt puternici, dar accesul la fișierele locale nu ar trebui să însemne pierderea controlului. NeuroLatch urmărește o conexiune transparentă, configurabilă și locală.
