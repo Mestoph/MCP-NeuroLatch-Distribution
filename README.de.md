@@ -14,7 +14,7 @@ Ein lokales MCP-Gateway in Rust, das KI-Assistenten mit einem kontrollierten Arb
 [![Windows x64](https://img.shields.io/badge/Windows-x64-454b55?style=for-the-badge)](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/tag/v0.1.43-build.44)
 [![SHA--256](https://img.shields.io/badge/SHA--256-verified-2b7351?style=for-the-badge)](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/tag/v0.1.43-build.44)
 
-[**Website**](https://mcp.mestoph.net/?lang=de) &nbsp; · &nbsp; [Dokumentation](https://mcp.mestoph.net/docs/?lang=de) &nbsp; · &nbsp; [MCP-Befehle und Werkzeuge](https://mcp.mestoph.net/docs/mcp-tools.php?lang=de) &nbsp; · &nbsp; [Roadmap](https://mcp.mestoph.net/docs/roadmap.php?lang=de) &nbsp; · &nbsp; [Werkzeugverwaltung](https://mcp.mestoph.net/docs/tools-manager.php?lang=de) &nbsp; · &nbsp; [Änderungen](https://mcp.mestoph.net/docs/changelog.php?lang=de) &nbsp; · &nbsp; [Sitemap](https://mcp.mestoph.net/sitemap.php?lang=de) &nbsp; · &nbsp; [Ko-fi](https://ko-fi.com/mestoph)
+[**Website**](https://mcp.mestoph.net/?lang=de) &nbsp; · &nbsp; [Dokumentation](https://mcp.mestoph.net/docs/?lang=de) &nbsp; · &nbsp; [MCP-Befehle und Werkzeuge](https://mcp.mestoph.net/docs/mcp-tools.php?lang=de) &nbsp; · &nbsp; [Roadmap](https://mcp.mestoph.net/docs/roadmap.php?lang=de) &nbsp; · &nbsp; [Werkzeugverwaltung](https://mcp.mestoph.net/docs/tools-manager.php?lang=de) &nbsp; · &nbsp; [Änderungen](https://mcp.mestoph.net/docs/changelog.php?lang=de) &nbsp; · &nbsp; [Sitemap](https://mcp.mestoph.net/sitemap.php?lang=de)
 
 [🇬🇧 English](README.md) · [🇫🇷 Français](README.fr.md) · [🇳🇱 Nederlands](README.nl.md) · **🇩🇪 Deutsch** · [🇪🇸 Español](README.es.md) · [🇵🇹 Português](README.pt.md) · [🇮🇹 Italiano](README.it.md) · [🇵🇱 Polski](README.pl.md) · [🇷🇴 Română](README.ro.md)
 
@@ -22,7 +22,14 @@ Ein lokales MCP-Gateway in Rust, das KI-Assistenten mit einem kontrollierten Arb
 
 [**⬇ Download für Windows x64**](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v0.1.43-build.44/MCP-NeuroLatch-0.1.43%2Bbuild.44-windows-x64-portable.zip) &nbsp; · &nbsp; [Versionshinweise und Prüfsummen](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/tag/v0.1.43-build.44)
 
-<a href="https://ko-fi.com/mestoph"><img src="assets/kofi-de.png" width="220" alt="Auf Ko-fi unterstützen"></a>
+<a href="https://ko-fi.com/mestoph"><img src="assets/kofi-de.png" width="220" alt="Ko-fi - MCP-NeuroLatch unterstützen"></a>
+
+**Your AI. Your computer. Your rules.**
+
+*Free forever. Supported by the community.*
+
+MCP-NeuroLatch ist ein unabhängiges persönliches Projekt, das ich mit Leidenschaft in meiner Freizeit entwickle. Es ist kein kommerzielles Unternehmen. Die Software ist kostenlos und erfordert keine Zahlung. Beiträge sind vollkommen freiwillig, ohne Gegenleistung, Abonnement oder exklusive Vorteile.
+
 </div>
 
 ---
@@ -278,7 +285,7 @@ Ich entwickle dieses Projekt in meiner Freizeit. Eine freiwillige Spende hilft m
 
 <div align="center">
 
-<a href="https://ko-fi.com/mestoph"><img src="assets/kofi-de.png" width="360" alt="Auf Ko-fi unterstützen"></a>
+<a href="https://ko-fi.com/mestoph"><img src="assets/kofi-de.png" width="220" alt="Ko-fi - MCP-NeuroLatch unterstützen"></a>
 
 </div>
 
