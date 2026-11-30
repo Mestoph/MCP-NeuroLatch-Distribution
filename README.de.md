@@ -94,6 +94,30 @@ Textdateien lesen, Änderungen vorbereiten, freigegebene Arbeitsbereiche prüfen
 
 </details>
 
+
+<!-- candidate-gallery-start -->
+### Entwicklungsvorschau
+
+Noch nicht ver?ffentlicht; der stabile Download bleibt Build 44. Das native Men? folgt Windows.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/previews/candidate/quick-panel-de-dark.png">
+  <img src="assets/previews/candidate/quick-panel-de-light.png" alt="Schnellverwaltung" width="350">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/previews/candidate/tray-menu-de-dark.png">
+  <img src="assets/previews/candidate/tray-menu-de-light.png" alt="Infobereich-Men?" width="300">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/previews/candidate/overview-de-dark.png">
+  <img src="assets/previews/candidate/overview-de-light.png" alt="Webverwaltung" width="100%">
+</picture>
+
+[overview](assets/previews/candidate/overview-de-light.png) ? [connections](assets/previews/candidate/connections-de-light.png) ? [settings](assets/previews/candidate/settings-de-light.png) ? [logs](assets/previews/candidate/logs-de-light.png) ? [tools](assets/previews/candidate/tools-de-light.png) ? [clients](assets/previews/candidate/clients-de-light.png)
+<!-- candidate-gallery-end -->
+
+
 ## Aktuelle Funktionen
 
 | MCP NeuroLatch | Status |

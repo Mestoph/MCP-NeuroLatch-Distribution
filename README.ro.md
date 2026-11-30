@@ -94,6 +94,30 @@ Consultă fișiere text, pregătește modificări, inspectează un spațiu autor
 
 </details>
 
+
+<!-- candidate-gallery-start -->
+### Previzualizare de dezvoltare
+
+Versiune nepublicat?; desc?rcarea stabil? r?m?ne Build 44. Meniul nativ urmeaz? tema Windows.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/previews/candidate/quick-panel-ro-dark.png">
+  <img src="assets/previews/candidate/quick-panel-ro-light.png" alt="Administrare rapid?" width="350">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/previews/candidate/tray-menu-ro-dark.png">
+  <img src="assets/previews/candidate/tray-menu-ro-light.png" alt="Meniu de notificare" width="300">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/previews/candidate/overview-ro-dark.png">
+  <img src="assets/previews/candidate/overview-ro-light.png" alt="Administrare web" width="100%">
+</picture>
+
+[overview](assets/previews/candidate/overview-ro-light.png) ? [connections](assets/previews/candidate/connections-ro-light.png) ? [settings](assets/previews/candidate/settings-ro-light.png) ? [logs](assets/previews/candidate/logs-ro-light.png) ? [tools](assets/previews/candidate/tools-ro-light.png) ? [clients](assets/previews/candidate/clients-ro-light.png)
+<!-- candidate-gallery-end -->
+
+
 ## Funcții actuale
 
 | MCP NeuroLatch | Stare |

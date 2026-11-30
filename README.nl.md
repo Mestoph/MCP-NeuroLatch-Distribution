@@ -94,6 +94,30 @@ Lees tekstbestanden, bereid wijzigingen voor, bekijk een toegestane werkruimte e
 
 </details>
 
+
+<!-- candidate-gallery-start -->
+### Ontwikkelvoorbeeld
+
+Nog niet uitgebracht; de stabiele download blijft Build 44. Het native menu volgt Windows.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/previews/candidate/quick-panel-nl-dark.png">
+  <img src="assets/previews/candidate/quick-panel-nl-light.png" alt="Snelbeheer" width="350">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/previews/candidate/tray-menu-nl-dark.png">
+  <img src="assets/previews/candidate/tray-menu-nl-light.png" alt="Meldingsmenu" width="300">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/previews/candidate/overview-nl-dark.png">
+  <img src="assets/previews/candidate/overview-nl-light.png" alt="Webbeheer" width="100%">
+</picture>
+
+[overview](assets/previews/candidate/overview-nl-light.png) ? [connections](assets/previews/candidate/connections-nl-light.png) ? [settings](assets/previews/candidate/settings-nl-light.png) ? [logs](assets/previews/candidate/logs-nl-light.png) ? [tools](assets/previews/candidate/tools-nl-light.png) ? [clients](assets/previews/candidate/clients-nl-light.png)
+<!-- candidate-gallery-end -->
+
+
 ## Huidige functies
 
 | MCP NeuroLatch | Status |
