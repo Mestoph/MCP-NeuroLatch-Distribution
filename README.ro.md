@@ -69,9 +69,13 @@ Consultă fișiere text, pregătește modificări, inspectează un spațiu autor
 ## Arhitectură
 
 
-![MCP NeuroLatch architecture](assets/architecture/architecture-ro-light.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/architecture/architecture-ro-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="assets/architecture/architecture-ro-light.png">
+  <img src="assets/architecture/architecture-ro-light.png" alt="MCP NeuroLatch architecture" width="100%">
+</picture>
 
-[Dark](assets/architecture/architecture-ro-dark.png)
+[Tema deschisa](assets/architecture/architecture-ro-light.png) | [Tema inchisa](assets/architecture/architecture-ro-dark.png)
 
 
 *Schemă conceptuală — nu certifică fiecare client sau platformă reprezentată.*
@@ -79,9 +83,13 @@ Consultă fișiere text, pregătește modificări, inspectează un spațiu autor
 ## Interfața de administrare
 
 
-![Interfața de administrare](assets/previews/overview-ro-light.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/previews/overview-ro-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="assets/previews/overview-ro-light.png">
+  <img src="assets/previews/overview-ro-light.png" alt="Interfața de administrare" width="100%">
+</picture>
 
-[Dark](assets/previews/overview-ro-dark.png)
+[Tema deschisa](assets/previews/overview-ro-light.png) | [Tema inchisa](assets/previews/overview-ro-dark.png)
 
 
 <details>
@@ -103,17 +111,29 @@ Consultă fișiere text, pregătește modificări, inspectează un spațiu autor
 
 Versiune nepublicată; descărcarea stabilă rămâne Build 44. Meniul nativ urmează tema Windows.
 
-![Administrare rapidă](assets/previews/candidate/quick-panel-ro-light.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/previews/candidate/quick-panel-ro-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="assets/previews/candidate/quick-panel-ro-light.png">
+  <img src="assets/previews/candidate/quick-panel-ro-light.png" alt="Administrare rapidă" width="350">
+</picture>
 
-[Administrare rapidă - Dark](assets/previews/candidate/quick-panel-ro-dark.png)
+[Tema deschisa](assets/previews/candidate/quick-panel-ro-light.png) | [Tema inchisa](assets/previews/candidate/quick-panel-ro-dark.png)
 
-![Meniu de notificare](assets/previews/candidate/tray-menu-ro-light.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/previews/candidate/tray-menu-ro-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="assets/previews/candidate/tray-menu-ro-light.png">
+  <img src="assets/previews/candidate/tray-menu-ro-light.png" alt="Meniu de notificare" width="300">
+</picture>
 
-[Meniu de notificare - Dark](assets/previews/candidate/tray-menu-ro-dark.png)
+[Tema deschisa](assets/previews/candidate/tray-menu-ro-light.png) | [Tema inchisa](assets/previews/candidate/tray-menu-ro-dark.png)
 
-![Administrare web](assets/previews/candidate/overview-ro-light.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/previews/candidate/overview-ro-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="assets/previews/candidate/overview-ro-light.png">
+  <img src="assets/previews/candidate/overview-ro-light.png" alt="Administrare web" width="100%">
+</picture>
 
-[Administrare web - Dark](assets/previews/candidate/overview-ro-dark.png)
+[Tema deschisa](assets/previews/candidate/overview-ro-light.png) | [Tema inchisa](assets/previews/candidate/overview-ro-dark.png)
 
 [overview](assets/previews/candidate/overview-ro-light.png) | [connections](assets/previews/candidate/connections-ro-light.png) | [settings](assets/previews/candidate/settings-ro-light.png) | [logs](assets/previews/candidate/logs-ro-light.png) | [tools](assets/previews/candidate/tools-ro-light.png) | [clients](assets/previews/candidate/clients-ro-light.png)
 
@@ -280,15 +300,23 @@ Transporturile provin din documentația clienților și nu garantează compatibi
 ### Manager de instrumente
 
 
-![MCP NeuroLatch Tools Manager - Build 44](assets/previews/tools-ro-light.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/previews/tools-ro-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="assets/previews/tools-ro-light.png">
+  <img src="assets/previews/tools-ro-light.png" alt="MCP NeuroLatch Tools Manager - Build 44" width="100%">
+</picture>
 
-[Dark](assets/previews/tools-ro-dark.png)
+[Tema deschisa](assets/previews/tools-ro-light.png) | [Tema inchisa](assets/previews/tools-ro-dark.png)
 
 
 
-![MCP NeuroLatch Individual client keys - Build 44](assets/previews/clients-ro-light.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/previews/clients-ro-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="assets/previews/clients-ro-light.png">
+  <img src="assets/previews/clients-ro-light.png" alt="MCP NeuroLatch Individual client keys - Build 44" width="100%">
+</picture>
 
-[Dark](assets/previews/clients-ro-dark.png)
+[Tema deschisa](assets/previews/clients-ro-light.png) | [Tema inchisa](assets/previews/clients-ro-dark.png)
 
 
 **[Deschide demonstrația interactivă](https://mcp.mestoph.net/docs/tools-manager.php?lang=ro)**
