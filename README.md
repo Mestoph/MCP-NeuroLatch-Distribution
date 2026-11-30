@@ -4,7 +4,7 @@
 
 # MCP NeuroLatch
 
-**Your AI. Your machine. Your rules.**
+**Your AI. Your computer. Your rules.**
 
 A local-first MCP gateway written in Rust, designed to connect AI assistants to a controlled workspace.
 
@@ -14,7 +14,7 @@ A local-first MCP gateway written in Rust, designed to connect AI assistants to 
 [![Windows x64](https://img.shields.io/badge/Windows-x64-454b55?style=for-the-badge)](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/tag/v0.1.43-build.44)
 [![SHA--256](https://img.shields.io/badge/SHA--256-verified-2b7351?style=for-the-badge)](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/tag/v0.1.43-build.44)
 
-[**Website**](https://mcp.mestoph.net/?lang=en) &nbsp; · &nbsp; [Documentation](https://mcp.mestoph.net/docs/?lang=en) &nbsp; · &nbsp; [MCP commands and tools](https://mcp.mestoph.net/docs/mcp-tools.php?lang=en) &nbsp; · &nbsp; [Roadmap](https://mcp.mestoph.net/docs/roadmap.php?lang=en) &nbsp; · &nbsp; [Tools Manager](https://mcp.mestoph.net/docs/tools-manager.php?lang=en) &nbsp; · &nbsp; [Changelog](https://mcp.mestoph.net/docs/changelog.php?lang=en) &nbsp; · &nbsp; [Sitemap](https://mcp.mestoph.net/sitemap.php?lang=en) &nbsp; · &nbsp; [Ko-fi](https://ko-fi.com/mestoph)
+[**Website**](https://mcp.mestoph.net/?lang=en) &nbsp; · &nbsp; [Documentation](https://mcp.mestoph.net/docs/?lang=en) &nbsp; · &nbsp; [MCP commands and tools](https://mcp.mestoph.net/docs/mcp-tools.php?lang=en) &nbsp; · &nbsp; [Roadmap](https://mcp.mestoph.net/docs/roadmap.php?lang=en) &nbsp; · &nbsp; [Tools Manager](https://mcp.mestoph.net/docs/tools-manager.php?lang=en) &nbsp; · &nbsp; [Changelog](https://mcp.mestoph.net/docs/changelog.php?lang=en) &nbsp; · &nbsp; [Sitemap](https://mcp.mestoph.net/sitemap.php?lang=en)
 
 **🇬🇧 English** · [🇫🇷 Français](README.fr.md) · [🇳🇱 Nederlands](README.nl.md) · [🇩🇪 Deutsch](README.de.md) · [🇪🇸 Español](README.es.md) · [🇵🇹 Português](README.pt.md) · [🇮🇹 Italiano](README.it.md) · [🇵🇱 Polski](README.pl.md) · [🇷🇴 Română](README.ro.md)
 
@@ -22,7 +22,14 @@ A local-first MCP gateway written in Rust, designed to connect AI assistants to 
 
 [**⬇ Download for Windows x64**](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v0.1.43-build.44/MCP-NeuroLatch-0.1.43%2Bbuild.44-windows-x64-portable.zip) &nbsp; · &nbsp; [Release notes & checksums](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/tag/v0.1.43-build.44)
 
-<a href="https://ko-fi.com/mestoph"><img src="assets/kofi-en.png" width="220" alt="Support on Ko-fi"></a>
+<a href="https://ko-fi.com/mestoph"><img src="assets/kofi-en.png" width="220" alt="Ko-fi - Support MCP-NeuroLatch"></a>
+
+**Your AI. Your computer. Your rules.**
+
+*Free forever. Supported by the community.*
+
+MCP-NeuroLatch is an independent personal project developed with passion in my spare time. It is not a commercial company. The software is distributed free of charge and requires no payment. Contributions are entirely optional, with no consideration, subscription or exclusive benefit.
+
 </div>
 
 ---
@@ -278,7 +285,7 @@ I develop this project in my own time. If you find the work useful or believe in
 
 <div align="center">
 
-<a href="https://ko-fi.com/mestoph"><img src="assets/kofi-en.png" width="360" alt="Support on Ko-fi"></a>
+<a href="https://ko-fi.com/mestoph"><img src="assets/kofi-en.png" width="220" alt="Ko-fi - Support MCP-NeuroLatch"></a>
 
 </div>
 

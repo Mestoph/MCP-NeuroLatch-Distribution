@@ -14,7 +14,7 @@ Un gateway MCP local în Rust, pentru conectarea asistenților IA la un spațiu 
 [![Windows x64](https://img.shields.io/badge/Windows-x64-454b55?style=for-the-badge)](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/tag/v0.1.43-build.44)
 [![SHA--256](https://img.shields.io/badge/SHA--256-verified-2b7351?style=for-the-badge)](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/tag/v0.1.43-build.44)
 
-[**Site oficial**](https://mcp.mestoph.net/?lang=ro) &nbsp; · &nbsp; [Documentație](https://mcp.mestoph.net/docs/?lang=ro) &nbsp; · &nbsp; [Comenzi și instrumente MCP](https://mcp.mestoph.net/docs/mcp-tools.php?lang=ro) &nbsp; · &nbsp; [Foaie de parcurs](https://mcp.mestoph.net/docs/roadmap.php?lang=ro) &nbsp; · &nbsp; [Manager de instrumente](https://mcp.mestoph.net/docs/tools-manager.php?lang=ro) &nbsp; · &nbsp; [Istoric](https://mcp.mestoph.net/docs/changelog.php?lang=ro) &nbsp; · &nbsp; [Harta site-ului](https://mcp.mestoph.net/sitemap.php?lang=ro) &nbsp; · &nbsp; [Ko-fi](https://ko-fi.com/mestoph)
+[**Site oficial**](https://mcp.mestoph.net/?lang=ro) &nbsp; · &nbsp; [Documentație](https://mcp.mestoph.net/docs/?lang=ro) &nbsp; · &nbsp; [Comenzi și instrumente MCP](https://mcp.mestoph.net/docs/mcp-tools.php?lang=ro) &nbsp; · &nbsp; [Foaie de parcurs](https://mcp.mestoph.net/docs/roadmap.php?lang=ro) &nbsp; · &nbsp; [Manager de instrumente](https://mcp.mestoph.net/docs/tools-manager.php?lang=ro) &nbsp; · &nbsp; [Istoric](https://mcp.mestoph.net/docs/changelog.php?lang=ro) &nbsp; · &nbsp; [Harta site-ului](https://mcp.mestoph.net/sitemap.php?lang=ro)
 
 [🇬🇧 English](README.md) · [🇫🇷 Français](README.fr.md) · [🇳🇱 Nederlands](README.nl.md) · [🇩🇪 Deutsch](README.de.md) · [🇪🇸 Español](README.es.md) · [🇵🇹 Português](README.pt.md) · [🇮🇹 Italiano](README.it.md) · [🇵🇱 Polski](README.pl.md) · **🇷🇴 Română**
 
@@ -22,7 +22,14 @@ Un gateway MCP local în Rust, pentru conectarea asistenților IA la un spațiu 
 
 [**⬇ Descarcă pentru Windows x64**](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v0.1.43-build.44/MCP-NeuroLatch-0.1.43%2Bbuild.44-windows-x64-portable.zip) &nbsp; · &nbsp; [Note de versiune și sume de control](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/tag/v0.1.43-build.44)
 
-<a href="https://ko-fi.com/mestoph"><img src="assets/kofi-ro.png" width="220" alt="Susține pe Ko-fi"></a>
+<a href="https://ko-fi.com/mestoph"><img src="assets/kofi-ro.png" width="220" alt="Ko-fi - Susține MCP-NeuroLatch"></a>
+
+**Your AI. Your computer. Your rules.**
+
+*Free forever. Supported by the community.*
+
+MCP-NeuroLatch este un proiect personal independent, dezvoltat cu pasiune în timpul meu liber. Nu este o companie comercială. Software-ul este gratuit și nu necesită nicio plată. Contribuțiile sunt complet opționale, fără contraprestații, abonamente sau avantaje exclusive.
+
 </div>
 
 ---
@@ -278,7 +285,7 @@ Dezvolt acest proiect în timpul liber. O donație voluntară mă ajută să ded
 
 <div align="center">
 
-<a href="https://ko-fi.com/mestoph"><img src="assets/kofi-ro.png" width="360" alt="Susține pe Ko-fi"></a>
+<a href="https://ko-fi.com/mestoph"><img src="assets/kofi-ro.png" width="220" alt="Ko-fi - Susține MCP-NeuroLatch"></a>
 
 </div>
 
