@@ -306,23 +306,23 @@ Non esporre mai la porta di amministrazione. Questa versione non include import 
 
 
 <!-- candidate-gallery-start -->
+
 ### Anteprima di sviluppo
 
 Versione non pubblicata; il download stabile resta Build 44. Il menu nativo segue il tema di Windows.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/previews/candidate/quick-panel-it-dark.png">
-  <img src="assets/previews/candidate/quick-panel-it-light.png" alt="Amministrazione rapida" width="350">
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/previews/candidate/tray-menu-it-dark.png">
-  <img src="assets/previews/candidate/tray-menu-it-light.png" alt="Menu di notifica" width="300">
-</picture>
+![Amministrazione rapida](assets/previews/candidate/quick-panel-it-light.png)
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/previews/candidate/overview-it-dark.png">
-  <img src="assets/previews/candidate/overview-it-light.png" alt="Amministrazione web" width="100%">
-</picture>
+[Amministrazione rapida - Dark](assets/previews/candidate/quick-panel-it-dark.png)
 
-[overview](assets/previews/candidate/overview-it-light.png) ? [connections](assets/previews/candidate/connections-it-light.png) ? [settings](assets/previews/candidate/settings-it-light.png) ? [logs](assets/previews/candidate/logs-it-light.png) ? [tools](assets/previews/candidate/tools-it-light.png) ? [clients](assets/previews/candidate/clients-it-light.png)
+![Menu di notifica](assets/previews/candidate/tray-menu-it-light.png)
+
+[Menu di notifica - Dark](assets/previews/candidate/tray-menu-it-dark.png)
+
+![Amministrazione web](assets/previews/candidate/overview-it-light.png)
+
+[Amministrazione web - Dark](assets/previews/candidate/overview-it-dark.png)
+
+[overview](assets/previews/candidate/overview-it-light.png) | [connections](assets/previews/candidate/connections-it-light.png) | [settings](assets/previews/candidate/settings-it-light.png) | [logs](assets/previews/candidate/logs-it-light.png) | [tools](assets/previews/candidate/tools-it-light.png) | [clients](assets/previews/candidate/clients-it-light.png)
+
 <!-- candidate-gallery-end -->

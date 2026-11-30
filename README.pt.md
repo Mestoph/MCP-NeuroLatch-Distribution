@@ -96,25 +96,25 @@ Consulta ficheiros de texto, prepara alterações, inspeciona um espaço autoriz
 
 
 <!-- candidate-gallery-start -->
-### Pr?via de desenvolvimento
 
-Candidato n?o publicado; o download est?vel continua a ser o Build 44. O menu nativo segue o tema do Windows.
+### Prévia de desenvolvimento
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/previews/candidate/quick-panel-pt-dark.png">
-  <img src="assets/previews/candidate/quick-panel-pt-light.png" alt="Administra??o r?pida" width="350">
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/previews/candidate/tray-menu-pt-dark.png">
-  <img src="assets/previews/candidate/tray-menu-pt-light.png" alt="Menu de notifica??o" width="300">
-</picture>
+Candidato não publicado; o download estável continua a ser o Build 44. O menu nativo segue o tema do Windows.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/previews/candidate/overview-pt-dark.png">
-  <img src="assets/previews/candidate/overview-pt-light.png" alt="Administra??o web" width="100%">
-</picture>
+![Administração rápida](assets/previews/candidate/quick-panel-pt-light.png)
 
-[overview](assets/previews/candidate/overview-pt-light.png) ? [connections](assets/previews/candidate/connections-pt-light.png) ? [settings](assets/previews/candidate/settings-pt-light.png) ? [logs](assets/previews/candidate/logs-pt-light.png) ? [tools](assets/previews/candidate/tools-pt-light.png) ? [clients](assets/previews/candidate/clients-pt-light.png)
+[Administração rápida - Dark](assets/previews/candidate/quick-panel-pt-dark.png)
+
+![Menu de notificação](assets/previews/candidate/tray-menu-pt-light.png)
+
+[Menu de notificação - Dark](assets/previews/candidate/tray-menu-pt-dark.png)
+
+![Administração web](assets/previews/candidate/overview-pt-light.png)
+
+[Administração web - Dark](assets/previews/candidate/overview-pt-dark.png)
+
+[overview](assets/previews/candidate/overview-pt-light.png) | [connections](assets/previews/candidate/connections-pt-light.png) | [settings](assets/previews/candidate/settings-pt-light.png) | [logs](assets/previews/candidate/logs-pt-light.png) | [tools](assets/previews/candidate/tools-pt-light.png) | [clients](assets/previews/candidate/clients-pt-light.png)
+
 <!-- candidate-gallery-end -->
 
 
