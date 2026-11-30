@@ -66,21 +66,21 @@ Textdateien lesen, Änderungen vorbereiten, freigegebene Arbeitsbereiche prüfen
 
 ## Architektur
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/architecture/architecture-de-dark.png">
-  <source media="(prefers-color-scheme: light)" srcset="assets/architecture/architecture-de-light.png">
-  <img src="assets/architecture/architecture-de-light.png" alt="MCP NeuroLatch architecture" width="100%">
-</picture>
+
+![MCP NeuroLatch architecture](assets/architecture/architecture-de-light.png)
+
+[Dark](assets/architecture/architecture-de-dark.png)
+
 
 *Schematische Darstellung — keine Zertifizierung aller dargestellten Clients oder Plattformen.*
 
 ## Administrationsoberfläche
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/previews/overview-de-dark.png">
-  <source media="(prefers-color-scheme: light)" srcset="assets/previews/overview-de-light.png">
-  <img alt="Administrationsoberfläche" src="assets/previews/overview-de-light.png" width="100%">
-</picture>
+
+![Administrationsoberfläche](assets/previews/overview-de-light.png)
+
+[Dark](assets/previews/overview-de-dark.png)
+
 
 <details>
 <summary>Helles Design / Dunkles Design</summary>
@@ -277,17 +277,17 @@ Die Transporte stammen aus Client-Dokumentationen und garantieren weder NeuroLat
 
 ### Werkzeugverwaltung
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/previews/tools-de-dark.png">
-  <source media="(prefers-color-scheme: light)" srcset="assets/previews/tools-de-light.png">
-  <img alt="MCP NeuroLatch Tools Manager - Build 44" src="assets/previews/tools-de-light.png" width="100%">
-</picture>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/previews/clients-de-dark.png">
-  <source media="(prefers-color-scheme: light)" srcset="assets/previews/clients-de-light.png">
-  <img alt="MCP NeuroLatch Individual client keys - Build 44" src="assets/previews/clients-de-light.png" width="100%">
-</picture>
+![MCP NeuroLatch Tools Manager - Build 44](assets/previews/tools-de-light.png)
+
+[Dark](assets/previews/tools-de-dark.png)
+
+
+
+![MCP NeuroLatch Individual client keys - Build 44](assets/previews/clients-de-light.png)
+
+[Dark](assets/previews/clients-de-dark.png)
+
 
 **[Interaktive Demo öffnen](https://mcp.mestoph.net/docs/tools-manager.php?lang=de)**
 

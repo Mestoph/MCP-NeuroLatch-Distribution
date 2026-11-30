@@ -66,21 +66,21 @@ Consultă fișiere text, pregătește modificări, inspectează un spațiu autor
 
 ## Arhitectură
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/architecture/architecture-ro-dark.png">
-  <source media="(prefers-color-scheme: light)" srcset="assets/architecture/architecture-ro-light.png">
-  <img src="assets/architecture/architecture-ro-light.png" alt="MCP NeuroLatch architecture" width="100%">
-</picture>
+
+![MCP NeuroLatch architecture](assets/architecture/architecture-ro-light.png)
+
+[Dark](assets/architecture/architecture-ro-dark.png)
+
 
 *Schemă conceptuală — nu certifică fiecare client sau platformă reprezentată.*
 
 ## Interfața de administrare
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/previews/overview-ro-dark.png">
-  <source media="(prefers-color-scheme: light)" srcset="assets/previews/overview-ro-light.png">
-  <img alt="Interfața de administrare" src="assets/previews/overview-ro-light.png" width="100%">
-</picture>
+
+![Interfața de administrare](assets/previews/overview-ro-light.png)
+
+[Dark](assets/previews/overview-ro-dark.png)
+
 
 <details>
 <summary>Temă luminoasă / Temă întunecată</summary>
@@ -277,17 +277,17 @@ Transporturile provin din documentația clienților și nu garantează compatibi
 
 ### Manager de instrumente
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/previews/tools-ro-dark.png">
-  <source media="(prefers-color-scheme: light)" srcset="assets/previews/tools-ro-light.png">
-  <img alt="MCP NeuroLatch Tools Manager - Build 44" src="assets/previews/tools-ro-light.png" width="100%">
-</picture>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/previews/clients-ro-dark.png">
-  <source media="(prefers-color-scheme: light)" srcset="assets/previews/clients-ro-light.png">
-  <img alt="MCP NeuroLatch Individual client keys - Build 44" src="assets/previews/clients-ro-light.png" width="100%">
-</picture>
+![MCP NeuroLatch Tools Manager - Build 44](assets/previews/tools-ro-light.png)
+
+[Dark](assets/previews/tools-ro-dark.png)
+
+
+
+![MCP NeuroLatch Individual client keys - Build 44](assets/previews/clients-ro-light.png)
+
+[Dark](assets/previews/clients-ro-dark.png)
+
 
 **[Deschide demonstrația interactivă](https://mcp.mestoph.net/docs/tools-manager.php?lang=ro)**
 
@@ -324,6 +324,6 @@ Dezvolt acest proiect în timpul liber. O donație voluntară mă ajută să ded
 
 ## Securitate și confidențialitate
 
-Nu expune portul de administrare. Versiunea nu include import nativ de ata?amente. Compatibilitatea nu reprezintă certificarea furnizorului.
+Nu expune portul de administrare. Versiunea nu include import nativ de atașamente. Compatibilitatea nu reprezintă certificarea furnizorului.
 
 [Confidențialitate](https://mcp.mestoph.net/docs/privacy.php?lang=ro) · [Drepturi și notificări ale terților](RIGHTS.md) · [FAQ](https://mcp.mestoph.net/docs/faq.php?lang=ro)

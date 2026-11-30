@@ -66,21 +66,21 @@ Consulta ficheiros de texto, prepara alterações, inspeciona um espaço autoriz
 
 ## Arquitetura
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/architecture/architecture-pt-dark.png">
-  <source media="(prefers-color-scheme: light)" srcset="assets/architecture/architecture-pt-light.png">
-  <img src="assets/architecture/architecture-pt-light.png" alt="MCP NeuroLatch architecture" width="100%">
-</picture>
+
+![MCP NeuroLatch architecture](assets/architecture/architecture-pt-light.png)
+
+[Dark](assets/architecture/architecture-pt-dark.png)
+
 
 *Esquema conceptual — não certifica todos os clientes ou plataformas apresentados.*
 
 ## Interface de administração
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/previews/overview-pt-dark.png">
-  <source media="(prefers-color-scheme: light)" srcset="assets/previews/overview-pt-light.png">
-  <img alt="Interface de administração" src="assets/previews/overview-pt-light.png" width="100%">
-</picture>
+
+![Interface de administração](assets/previews/overview-pt-light.png)
+
+[Dark](assets/previews/overview-pt-dark.png)
+
 
 <details>
 <summary>Tema claro / Tema escuro</summary>
@@ -277,17 +277,17 @@ Os transportes provêm da documentação dos clientes e não garantem compatibil
 
 ### Gestor de ferramentas
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/previews/tools-pt-dark.png">
-  <source media="(prefers-color-scheme: light)" srcset="assets/previews/tools-pt-light.png">
-  <img alt="MCP NeuroLatch Tools Manager - Build 44" src="assets/previews/tools-pt-light.png" width="100%">
-</picture>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/previews/clients-pt-dark.png">
-  <source media="(prefers-color-scheme: light)" srcset="assets/previews/clients-pt-light.png">
-  <img alt="MCP NeuroLatch Individual client keys - Build 44" src="assets/previews/clients-pt-light.png" width="100%">
-</picture>
+![MCP NeuroLatch Tools Manager - Build 44](assets/previews/tools-pt-light.png)
+
+[Dark](assets/previews/tools-pt-dark.png)
+
+
+
+![MCP NeuroLatch Individual client keys - Build 44](assets/previews/clients-pt-light.png)
+
+[Dark](assets/previews/clients-pt-dark.png)
+
 
 **[Abrir a demonstração interativa](https://mcp.mestoph.net/docs/tools-manager.php?lang=pt)**
 
@@ -324,6 +324,6 @@ Desenvolvo este projeto no meu tempo livre. Um donativo voluntário ajuda-me a d
 
 ## Segurança e privacidade
 
-Nunca exponhas a porta de administração. Esta vers?o n?o inclui importa??o nativa de anexos. A compatibilidade não é certificação do fornecedor.
+Nunca exponhas a porta de administração. Esta versão não inclui importação nativa de anexos. A compatibilidade não é certificação do fornecedor.
 
 [Privacidade](https://mcp.mestoph.net/docs/privacy.php?lang=pt) · [Direitos e avisos de terceiros](RIGHTS.md) · [FAQ](https://mcp.mestoph.net/docs/faq.php?lang=pt)
