@@ -41,6 +41,8 @@ Build 44 (0.1.43): distribución portátil Windows x64, hasta 33/32 herramientas
 
 Build 45 sin publicar: panel de escritorio simplificado en cualificación, filtrado IP y limitación de intentos de acceso probados localmente. Migración de autenticación MCP local en preparación. Contraseñas, sesiones, 2FA y administración remota siguen siendo objetivos; acceso remoto desactivado.
 
+Session & Continuity Manager (en desarrollo): el módulo inicial en Rust registra los estados de las tareas y serializa puntos de recuperación. Dos pruebas locales de Windows superadas. El almacenamiento automático, la planificación, la continuación de tareas autorizadas y la integración MCP están pendientes. No crea chats de ChatGPT automáticamente ni amplía los límites del proveedor.
+
 <!-- project-status:end -->
 
 ## ¿Por qué NeuroLatch?
