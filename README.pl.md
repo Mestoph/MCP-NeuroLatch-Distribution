@@ -94,6 +94,30 @@ Czytaj pliki tekstowe, przygotowuj zmiany, sprawdzaj dozwolony obszar roboczy i 
 
 </details>
 
+
+<!-- candidate-gallery-start -->
+### Podgl?d wersji rozwojowej
+
+Wersja nieopublikowana; stabilne pobieranie to nadal Build 44. Menu natywne korzysta z motywu Windows.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/previews/candidate/quick-panel-pl-dark.png">
+  <img src="assets/previews/candidate/quick-panel-pl-light.png" alt="Szybkie zarz?dzanie" width="350">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/previews/candidate/tray-menu-pl-dark.png">
+  <img src="assets/previews/candidate/tray-menu-pl-light.png" alt="Menu powiadomie?" width="300">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/previews/candidate/overview-pl-dark.png">
+  <img src="assets/previews/candidate/overview-pl-light.png" alt="Administracja webowa" width="100%">
+</picture>
+
+[overview](assets/previews/candidate/overview-pl-light.png) ? [connections](assets/previews/candidate/connections-pl-light.png) ? [settings](assets/previews/candidate/settings-pl-light.png) ? [logs](assets/previews/candidate/logs-pl-light.png) ? [tools](assets/previews/candidate/tools-pl-light.png) ? [clients](assets/previews/candidate/clients-pl-light.png)
+<!-- candidate-gallery-end -->
+
+
 ## Aktualne funkcje
 
 | MCP NeuroLatch | Status |

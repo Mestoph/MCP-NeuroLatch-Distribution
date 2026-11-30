@@ -94,6 +94,30 @@ Work with project text files, prepare changes, inspect a workspace and diagnose 
 
 </details>
 
+
+<!-- candidate-gallery-start -->
+### Development preview
+
+Unreleased candidate; the stable download remains Build 44. The native menu follows Windows appearance.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/previews/candidate/quick-panel-en-dark.png">
+  <img src="assets/previews/candidate/quick-panel-en-light.png" alt="Quick administration" width="350">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/previews/candidate/tray-menu-en-dark.png">
+  <img src="assets/previews/candidate/tray-menu-en-light.png" alt="Notification menu" width="300">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/previews/candidate/overview-en-dark.png">
+  <img src="assets/previews/candidate/overview-en-light.png" alt="Web administration" width="100%">
+</picture>
+
+[overview](assets/previews/candidate/overview-en-light.png) ? [connections](assets/previews/candidate/connections-en-light.png) ? [settings](assets/previews/candidate/settings-en-light.png) ? [logs](assets/previews/candidate/logs-en-light.png) ? [tools](assets/previews/candidate/tools-en-light.png) ? [clients](assets/previews/candidate/clients-en-light.png)
+<!-- candidate-gallery-end -->
+
+
 ## Current capabilities
 
 | MCP NeuroLatch | Status |
