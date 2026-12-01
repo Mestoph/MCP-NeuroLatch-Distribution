@@ -8,11 +8,11 @@
 
 Uma gateway MCP local em Rust para ligar assistentes de IA a um espaço de trabalho controlado.
 
-**v0.1.43 · Build 44** &nbsp; | &nbsp; Rust · MCP · Local-first
+**v0.1.44 · Build 45** &nbsp; | &nbsp; Rust · MCP · Local-first
 
-[![Release](https://img.shields.io/badge/Build-44-9d2434?style=for-the-badge)](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/tag/v0.1.43-build.44)
-[![Windows x64](https://img.shields.io/badge/Windows-x64-454b55?style=for-the-badge)](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/tag/v0.1.43-build.44)
-[![SHA--256](https://img.shields.io/badge/SHA--256-verified-2b7351?style=for-the-badge)](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/tag/v0.1.43-build.44)
+[![Release](https://img.shields.io/badge/Build-45-9d2434?style=for-the-badge)](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/tag/v0.1.44-build.45)
+[![Windows x64](https://img.shields.io/badge/Windows-x64-454b55?style=for-the-badge)](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/tag/v0.1.44-build.45)
+[![SHA--256](https://img.shields.io/badge/SHA--256-verified-2b7351?style=for-the-badge)](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/tag/v0.1.44-build.45)
 
 [**Site oficial**](https://mcp.mestoph.net/?lang=pt) &nbsp; · &nbsp; [Documentação](https://mcp.mestoph.net/docs/?lang=pt) &nbsp; · &nbsp; [Comandos e ferramentas MCP](https://mcp.mestoph.net/docs/mcp-tools.php?lang=pt) &nbsp; · &nbsp; [Roteiro](https://mcp.mestoph.net/docs/roadmap.php?lang=pt) &nbsp; · &nbsp; [Gestor de ferramentas](https://mcp.mestoph.net/docs/tools-manager.php?lang=pt) &nbsp; · &nbsp; [Histórico](https://mcp.mestoph.net/docs/changelog.php?lang=pt) &nbsp; · &nbsp; [Mapa do site](https://mcp.mestoph.net/sitemap.php?lang=pt)
 
@@ -20,7 +20,7 @@ Uma gateway MCP local em Rust para ligar assistentes de IA a um espaço de traba
 
 **Distribuição oficial de binários**
 
-[**⬇ Descarregar para Windows x64**](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v0.1.43-build.44/MCP-NeuroLatch-0.1.43%2Bbuild.44-windows-x64-portable.zip) &nbsp; · &nbsp; [Notas da versão e somas de verificação](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/tag/v0.1.43-build.44)
+[**⬇ Descarregar para Windows x64**](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v0.1.44-build.45/MCP-NeuroLatch-0.1.44%2Bbuild.45-windows-x64-portable.zip) &nbsp; · &nbsp; [Notas da versão e somas de verificação](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/tag/v0.1.44-build.45)
 
 <a href="https://ko-fi.com/mestoph"><img src="assets/kofi-pt.png" width="220" alt="Ko-fi - Apoiar MCP-NeuroLatch"></a>
 
@@ -37,11 +37,11 @@ MCP-NeuroLatch é um projeto pessoal independente que desenvolvo com paixão nos
 <!-- project-status:start -->
 ## Estado do projeto e próxima versão
 
-Build 44 (0.1.43): distribuição portátil Windows x64, até 33/32 ferramentas STDIO e 28/27 HTTP (Windows/Linux), conforme permissões. Transferências até 512 MiB com retoma e SHA-256. Linux x64 testado em WSL2; outras plataformas por qualificar.
+Build 45 (0.1.44): versão portátil Windows x64, administração rápida e gestor local de continuidade. Projetos e tarefas suportam pontos de recuperação, histórico, importação/exportação e arquivo.
 
-Build 45 não publicado: painel de ambiente de trabalho simplificado em qualificação, filtragem IP e limitação de tentativas testadas localmente. Migração da autenticação MCP local em preparação. Palavras-passe, sessões, 2FA e administração remota continuam objetivos; acesso remoto desativado.
+Quatro ferramentas STDIO de continuidade requerem um projeto explicitamente autorizado; escrita e recuperação requerem consentimentos separados. Sem execução automática nem continuidade MCP por HTTP.
 
-Session & Continuity Manager (em desenvolvimento): o protótipo Rust gere estados de tarefas e pontos de recuperação JSON com persistência local transacional. Cinco testes Windows concluídos com sucesso. A integração no arranque, o agendamento, a continuação automática de tarefas autorizadas e os comandos MCP estão pendentes. Não cria conversas ChatGPT automaticamente nem amplia os limites dos fornecedores.
+Testes Windows: 107 aprovados, 6 ignorados. Apenas Windows x64 é distribuído; Linux e macOS ainda exigem qualificação para distribuição. Os limites dos fornecedores de IA permanecem inalterados.
 
 <!-- project-status:end -->
 
@@ -107,9 +107,9 @@ Consulta ficheiros de texto, prepara alterações, inspeciona um espaço autoriz
 
 <!-- candidate-gallery-start -->
 
-### Prévia de desenvolvimento
+### Interface do Build 45
 
-Candidato não publicado; o download estável continua a ser o Build 44. O menu nativo segue o tema do Windows.
+Administração rápida, menu de notificação e administração web.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/previews/candidate/quick-panel-pt-dark.png">
@@ -207,6 +207,17 @@ Limites do motor: texto 4 MiB, leitura binária 16 MiB, JSON-RPC 64 MiB, arquivo
 | `neurolatch_transfer_finish` | Gestor de transferências  — Build 44 — Verificação e publicação exclusiva. |
 | `neurolatch_transfer_abort` | Gestor de transferências  — Build 44 — Eliminar ficheiro temporário. |
 | `neurolatch_transfer_benchmark` | Gestor de transferências  — Build 44 — Sonda sintética e sugestão de bloco. |
+| `neurolatch_continuity_add_task` | STDIO: project_id, expected_revision, description; --continuity-write |
+| `neurolatch_continuity_context` | STDIO: project_id, expected_revision?, offset?, limit? |
+| `neurolatch_continuity_recover` | STDIO: project_id, expected_revision, confirm=true; --continuity-write --continuity-recovery |
+| `neurolatch_continuity_transition` | STDIO: project_id, expected_revision, task_id, next, result; --continuity-write |
+| `neurolatch_transfer_checkpoint_abort` | path, total_bytes, expected_sha256 |
+| `neurolatch_transfer_checkpoint_status` | path, total_bytes, expected_sha256 |
+| `neurolatch_transfer_job_cancel` | HTTP: job_id |
+| `neurolatch_transfer_job_pause` | HTTP: job_id |
+| `neurolatch_transfer_job_resume` | HTTP: job_id |
+| `neurolatch_transfer_job_status` | HTTP: job_id |
+| `neurolatch_transfer_jobs` | HTTP: {} |
 
 Motor local: ficheiros até 512 MiB, bloco inicial de 64 KiB, máximo de 1 MiB por bloco, adaptação pelo cliente, retoma em disco e SHA-256 obrigatório. As sete ferramentas estão incluídas no Build 44 local para Windows. Build 44 Release (Windows x64): 512 MiB escritos e relidos, retoma aos 256 MiB e SHA-256 correto, 37,94 s STDIO e 56,08 s HTTP. ChatGPT (Build 42): 256 KiB de texto e 64 KiB binários verificados, não um máximo universal. Claude, Codex, Gemini, Cursor e Copilot: testes reais pendentes. Quota temporária partilhada: 1 GiB e 64 transferências por espaço de trabalho.
 
@@ -227,8 +238,8 @@ initialize negoceia a versão; notifications/initialized não recebe resposta; p
 
 ## Início rápido
 
-1. [**Descarregar para Windows x64**](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v0.1.43-build.44/MCP-NeuroLatch-0.1.43%2Bbuild.44-windows-x64-portable.zip)
-2. [Notas da versão e somas de verificação](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/tag/v0.1.43-build.44)
+1. [**Descarregar para Windows x64**](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v0.1.44-build.45/MCP-NeuroLatch-0.1.44%2Bbuild.45-windows-x64-portable.zip)
+2. [Notas da versão e somas de verificação](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/tag/v0.1.44-build.45)
 3. Descarrega o ZIP portátil, verifica SHA-256, extrai, executa Start NeuroLatch.cmd e seleciona um espaço autorizado. Ativa o acesso a ficheiros apenas quando necessário.
 
 ```text
@@ -357,3 +368,10 @@ Desenvolvo este projeto no meu tempo livre. Um donativo voluntário ajuda-me a d
 Nunca exponhas a porta de administração. Esta versão não inclui importação nativa de anexos. A compatibilidade não é certificação do fornecedor.
 
 [Privacidade](https://mcp.mestoph.net/docs/privacy.php?lang=pt) · [Direitos e avisos de terceiros](RIGHTS.md) · [FAQ](https://mcp.mestoph.net/docs/faq.php?lang=pt)
+
+
+**0.1.44 — Build 45**
+
+Build 45 (0.1.44): versão portátil Windows x64, administração rápida e gestor local de continuidade. Projetos e tarefas suportam pontos de recuperação, histórico, importação/exportação e arquivo.
+
+Quatro ferramentas STDIO de continuidade requerem um projeto explicitamente autorizado; escrita e recuperação requerem consentimentos separados. Sem execução automática nem continuidade MCP por HTTP. Testes Windows: 107 aprovados, 6 ignorados. Apenas Windows x64 é distribuído; Linux e macOS ainda exigem qualificação para distribuição. Os limites dos fornecedores de IA permanecem inalterados.

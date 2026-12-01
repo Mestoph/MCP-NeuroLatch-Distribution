@@ -8,11 +8,11 @@
 
 Een lokale MCP-gateway in Rust die AI-assistenten met een gecontroleerde werkruimte verbindt.
 
-**v0.1.43 · Build 44** &nbsp; | &nbsp; Rust · MCP · Local-first
+**v0.1.44 · Build 45** &nbsp; | &nbsp; Rust · MCP · Local-first
 
-[![Release](https://img.shields.io/badge/Build-44-9d2434?style=for-the-badge)](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/tag/v0.1.43-build.44)
-[![Windows x64](https://img.shields.io/badge/Windows-x64-454b55?style=for-the-badge)](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/tag/v0.1.43-build.44)
-[![SHA--256](https://img.shields.io/badge/SHA--256-verified-2b7351?style=for-the-badge)](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/tag/v0.1.43-build.44)
+[![Release](https://img.shields.io/badge/Build-45-9d2434?style=for-the-badge)](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/tag/v0.1.44-build.45)
+[![Windows x64](https://img.shields.io/badge/Windows-x64-454b55?style=for-the-badge)](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/tag/v0.1.44-build.45)
+[![SHA--256](https://img.shields.io/badge/SHA--256-verified-2b7351?style=for-the-badge)](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/tag/v0.1.44-build.45)
 
 [**Website**](https://mcp.mestoph.net/?lang=nl) &nbsp; · &nbsp; [Documentatie](https://mcp.mestoph.net/docs/?lang=nl) &nbsp; · &nbsp; [MCP-opdrachten en tools](https://mcp.mestoph.net/docs/mcp-tools.php?lang=nl) &nbsp; · &nbsp; [Roadmap](https://mcp.mestoph.net/docs/roadmap.php?lang=nl) &nbsp; · &nbsp; [Toolbeheer](https://mcp.mestoph.net/docs/tools-manager.php?lang=nl) &nbsp; · &nbsp; [Wijzigingen](https://mcp.mestoph.net/docs/changelog.php?lang=nl) &nbsp; · &nbsp; [Sitemap](https://mcp.mestoph.net/sitemap.php?lang=nl)
 
@@ -20,7 +20,7 @@ Een lokale MCP-gateway in Rust die AI-assistenten met een gecontroleerde werkrui
 
 **Officiële binaire distributie**
 
-[**⬇ Download voor Windows x64**](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v0.1.43-build.44/MCP-NeuroLatch-0.1.43%2Bbuild.44-windows-x64-portable.zip) &nbsp; · &nbsp; [Releaseopmerkingen en controlesommen](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/tag/v0.1.43-build.44)
+[**⬇ Download voor Windows x64**](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v0.1.44-build.45/MCP-NeuroLatch-0.1.44%2Bbuild.45-windows-x64-portable.zip) &nbsp; · &nbsp; [Releaseopmerkingen en controlesommen](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/tag/v0.1.44-build.45)
 
 <a href="https://ko-fi.com/mestoph"><img src="assets/kofi-nl.png" width="220" alt="Ko-fi - Steun MCP-NeuroLatch"></a>
 
@@ -37,11 +37,11 @@ MCP-NeuroLatch is een onafhankelijk persoonlijk project dat ik met passie in mij
 <!-- project-status:start -->
 ## Projectstatus en volgende versie
 
-Build 44 (0.1.43): draagbare Windows x64-versie, maximaal 33/32 STDIO- en 28/27 HTTP-tools (Windows/Linux), afhankelijk van rechten. Overdracht tot 512 MiB met hervatten en SHA-256. Linux x64 getest onder WSL2; andere platforms nog te kwalificeren.
+Build 45 (0.1.44): draagbare Windows x64-versie, snelbeheer en lokaal continuïteitsbeheer. Projecten en taken ondersteunen herstelpunten, geschiedenis, import/export en archivering.
 
-Niet-uitgebrachte Build 45: vereenvoudigd desktoppaneel in kwalificatie, IP-filtering en beperking van inlogpogingen lokaal getest. Migratie van lokale MCP-authenticatie in voorbereiding. Wachtwoorden, sessies, 2FA en extern beheer blijven doelen; externe toegang is niet actief.
+Vier STDIO-continuïteitstools vereisen een expliciet toegestaan project; schrijven en herstel vereisen afzonderlijke toestemming. Geen automatische uitvoering of MCP-continuïteit via HTTP.
 
-Session & Continuity Manager (in ontwikkeling): het Rust-prototype beheert taakstatussen en JSON-herstelpunten met transactionele lokale opslag. Vijf Windows-tests geslaagd. Integratie bij het opstarten, planning, automatische voortzetting van toegestane taken en MCP-opdrachten ontbreken nog. Geen automatische aanmaak van ChatGPT-chats of verruiming van providerlimieten.
+Windows-tests: 107 geslaagd, 6 overgeslagen. Alleen Windows x64 wordt verspreid; Linux en macOS vereisen nog kwalificatie voor distributie. AI-providerlimieten blijven ongewijzigd.
 
 <!-- project-status:end -->
 
@@ -107,9 +107,9 @@ Lees tekstbestanden, bereid wijzigingen voor, bekijk een toegestane werkruimte e
 
 <!-- candidate-gallery-start -->
 
-### Ontwikkelvoorbeeld
+### Build 45-interface
 
-Nog niet uitgebracht; de stabiele download blijft Build 44. Het native menu volgt Windows.
+Snelbeheer, meldingsmenu en webbeheer.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/previews/candidate/quick-panel-nl-dark.png">
@@ -207,6 +207,17 @@ Enginelimieten: tekst 4 MiB, binaire leesblokken 16 MiB, JSON-RPC 64 MiB, archie
 | `neurolatch_transfer_finish` | Overdrachtsbeheer  — Build 44 — Controle en exclusieve publicatie. |
 | `neurolatch_transfer_abort` | Overdrachtsbeheer  — Build 44 — Tijdelijk bestand verwijderen. |
 | `neurolatch_transfer_benchmark` | Overdrachtsbeheer  — Build 44 — Synthetische test en blokadvies. |
+| `neurolatch_continuity_add_task` | STDIO: project_id, expected_revision, description; --continuity-write |
+| `neurolatch_continuity_context` | STDIO: project_id, expected_revision?, offset?, limit? |
+| `neurolatch_continuity_recover` | STDIO: project_id, expected_revision, confirm=true; --continuity-write --continuity-recovery |
+| `neurolatch_continuity_transition` | STDIO: project_id, expected_revision, task_id, next, result; --continuity-write |
+| `neurolatch_transfer_checkpoint_abort` | path, total_bytes, expected_sha256 |
+| `neurolatch_transfer_checkpoint_status` | path, total_bytes, expected_sha256 |
+| `neurolatch_transfer_job_cancel` | HTTP: job_id |
+| `neurolatch_transfer_job_pause` | HTTP: job_id |
+| `neurolatch_transfer_job_resume` | HTTP: job_id |
+| `neurolatch_transfer_job_status` | HTTP: job_id |
+| `neurolatch_transfer_jobs` | HTTP: {} |
 
 Lokale engine: bestanden tot 512 MiB, beginblok 64 KiB, maximaal 1 MiB per blok, aanpassing door de client, hervatten op schijf en verplichte SHA-256. Alle zeven tools zijn opgenomen in lokale Windows Build 44. Build 44 Release (Windows x64): 512 MiB geschreven en teruggelezen, hervat bij 256 MiB, SHA-256 correct, 37,94 s STDIO en 56,08 s HTTP. ChatGPT (privé-Build 42): 256 KiB tekst en 64 KiB binaire blokken getest, geen universeel maximum. Claude, Codex, Gemini, Cursor en Copilot: praktijktests volgen. Gedeeld tijdelijk quotum: 1 GiB en 64 overdrachten per werkruimte.
 
@@ -227,8 +238,8 @@ initialize onderhandelt de versie; notifications/initialized heeft geen antwoord
 
 ## Snel starten
 
-1. [**Download voor Windows x64**](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v0.1.43-build.44/MCP-NeuroLatch-0.1.43%2Bbuild.44-windows-x64-portable.zip)
-2. [Releaseopmerkingen en controlesommen](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/tag/v0.1.43-build.44)
+1. [**Download voor Windows x64**](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v0.1.44-build.45/MCP-NeuroLatch-0.1.44%2Bbuild.45-windows-x64-portable.zip)
+2. [Releaseopmerkingen en controlesommen](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/tag/v0.1.44-build.45)
 3. Download de draagbare ZIP, controleer SHA-256, pak uit, start Start NeuroLatch.cmd en kies een toegestane werkruimte. Schakel bestandstoegang alleen in wanneer nodig.
 
 ```text
@@ -357,3 +368,10 @@ Ik ontwikkel dit project in mijn vrije tijd. Een vrijwillige donatie helpt mij m
 Stel de beheerpoort nooit bloot. Deze release bevat geen native bijlage-import. Compatibiliteit is geen leverancierscertificering.
 
 [Privacy](https://mcp.mestoph.net/docs/privacy.php?lang=nl) · [Rechten en vermeldingen van derden](RIGHTS.md) · [FAQ](https://mcp.mestoph.net/docs/faq.php?lang=nl)
+
+
+**0.1.44 — Build 45**
+
+Build 45 (0.1.44): draagbare Windows x64-versie, snelbeheer en lokaal continuïteitsbeheer. Projecten en taken ondersteunen herstelpunten, geschiedenis, import/export en archivering.
+
+Vier STDIO-continuïteitstools vereisen een expliciet toegestaan project; schrijven en herstel vereisen afzonderlijke toestemming. Geen automatische uitvoering of MCP-continuïteit via HTTP. Windows-tests: 107 geslaagd, 6 overgeslagen. Alleen Windows x64 wordt verspreid; Linux en macOS vereisen nog kwalificatie voor distributie. AI-providerlimieten blijven ongewijzigd.
