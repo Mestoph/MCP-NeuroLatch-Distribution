@@ -8,11 +8,11 @@
 
 Un gateway MCP local în Rust, pentru conectarea asistenților IA la un spațiu de lucru controlat.
 
-**v0.1.43 · Build 44** &nbsp; | &nbsp; Rust · MCP · Local-first
+**v0.1.44 · Build 45** &nbsp; | &nbsp; Rust · MCP · Local-first
 
-[![Release](https://img.shields.io/badge/Build-44-9d2434?style=for-the-badge)](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/tag/v0.1.43-build.44)
-[![Windows x64](https://img.shields.io/badge/Windows-x64-454b55?style=for-the-badge)](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/tag/v0.1.43-build.44)
-[![SHA--256](https://img.shields.io/badge/SHA--256-verified-2b7351?style=for-the-badge)](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/tag/v0.1.43-build.44)
+[![Release](https://img.shields.io/badge/Build-45-9d2434?style=for-the-badge)](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/tag/v0.1.44-build.45)
+[![Windows x64](https://img.shields.io/badge/Windows-x64-454b55?style=for-the-badge)](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/tag/v0.1.44-build.45)
+[![SHA--256](https://img.shields.io/badge/SHA--256-verified-2b7351?style=for-the-badge)](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/tag/v0.1.44-build.45)
 
 [**Site oficial**](https://mcp.mestoph.net/?lang=ro) &nbsp; · &nbsp; [Documentație](https://mcp.mestoph.net/docs/?lang=ro) &nbsp; · &nbsp; [Comenzi și instrumente MCP](https://mcp.mestoph.net/docs/mcp-tools.php?lang=ro) &nbsp; · &nbsp; [Foaie de parcurs](https://mcp.mestoph.net/docs/roadmap.php?lang=ro) &nbsp; · &nbsp; [Manager de instrumente](https://mcp.mestoph.net/docs/tools-manager.php?lang=ro) &nbsp; · &nbsp; [Istoric](https://mcp.mestoph.net/docs/changelog.php?lang=ro) &nbsp; · &nbsp; [Harta site-ului](https://mcp.mestoph.net/sitemap.php?lang=ro)
 
@@ -20,7 +20,7 @@ Un gateway MCP local în Rust, pentru conectarea asistenților IA la un spațiu 
 
 **Distribuție oficială de binare**
 
-[**⬇ Descarcă pentru Windows x64**](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v0.1.43-build.44/MCP-NeuroLatch-0.1.43%2Bbuild.44-windows-x64-portable.zip) &nbsp; · &nbsp; [Note de versiune și sume de control](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/tag/v0.1.43-build.44)
+[**⬇ Descarcă pentru Windows x64**](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v0.1.44-build.45/MCP-NeuroLatch-0.1.44%2Bbuild.45-windows-x64-portable.zip) &nbsp; · &nbsp; [Note de versiune și sume de control](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/tag/v0.1.44-build.45)
 
 <a href="https://ko-fi.com/mestoph"><img src="assets/kofi-ro.png" width="220" alt="Ko-fi - Susține MCP-NeuroLatch"></a>
 
@@ -37,11 +37,11 @@ MCP-NeuroLatch este un proiect personal independent, dezvoltat cu pasiune în ti
 <!-- project-status:start -->
 ## Starea proiectului și versiunea următoare
 
-Build 44 (0.1.43): distribuție portabilă Windows x64, până la 33/32 instrumente STDIO și 28/27 HTTP (Windows/Linux), conform permisiunilor. Transferuri de până la 512 MiB cu reluare și SHA-256. Linux x64 testat în WSL2; alte platforme necesită calificare.
+Build 45 (0.1.44): versiune portabilă Windows x64, administrare rapidă și manager local de continuitate. Proiectele și sarcinile acceptă puncte de control, istoric, import/export și arhivare.
 
-Build 45 nepublicat: panou desktop simplificat în calificare, filtrare IP și limitarea tentativelor de autentificare testate local. Migrarea autentificării MCP locale în pregătire. Parolele, sesiunile, 2FA și administrarea la distanță rămân obiective; accesul la distanță este dezactivat.
+Patru instrumente STDIO de continuitate necesită un proiect autorizat explicit; scrierea și recuperarea necesită consimțăminte separate. Fără execuție automată sau continuitate MCP prin HTTP.
 
-Session & Continuity Manager (în dezvoltare): prototipul Rust gestionează stările sarcinilor și punctele de reluare JSON cu salvare locală tranzacțională. Cinci teste Windows reușite. Integrarea la pornire, planificarea, continuarea automată a sarcinilor autorizate și comenzile MCP rămân de implementat. Fără crearea automată de conversații ChatGPT sau extinderea limitelor furnizorilor.
+Teste Windows: 107 reușite, 6 ignorate. Se distribuie doar Windows x64; Linux necesită calificare pentru distribuție. Limitele furnizorilor IA rămân neschimbate.
 
 <!-- project-status:end -->
 
@@ -107,9 +107,9 @@ Consultă fișiere text, pregătește modificări, inspectează un spațiu autor
 
 <!-- candidate-gallery-start -->
 
-### Previzualizare de dezvoltare
+### Interfața Build 45
 
-Versiune nepublicată; descărcarea stabilă rămâne Build 44. Meniul nativ urmează tema Windows.
+Administrare rapidă, meniu de notificare și administrare web.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/previews/candidate/quick-panel-ro-dark.png">
@@ -207,6 +207,17 @@ Limitele motorului: text 4 MiB, citire binară 16 MiB, JSON-RPC 64 MiB, arhive 6
 | `neurolatch_transfer_finish` | Manager de transferuri  — Build 44 — Verificare și publicare exclusivă. |
 | `neurolatch_transfer_abort` | Manager de transferuri  — Build 44 — Eliminare fișier temporar. |
 | `neurolatch_transfer_benchmark` | Manager de transferuri  — Build 44 — Test sintetic și sugestie de bloc. |
+| `neurolatch_continuity_add_task` | STDIO: project_id, expected_revision, description; --continuity-write |
+| `neurolatch_continuity_context` | STDIO: project_id, expected_revision?, offset?, limit? |
+| `neurolatch_continuity_recover` | STDIO: project_id, expected_revision, confirm=true; --continuity-write --continuity-recovery |
+| `neurolatch_continuity_transition` | STDIO: project_id, expected_revision, task_id, next, result; --continuity-write |
+| `neurolatch_transfer_checkpoint_abort` | path, total_bytes, expected_sha256 |
+| `neurolatch_transfer_checkpoint_status` | path, total_bytes, expected_sha256 |
+| `neurolatch_transfer_job_cancel` | HTTP: job_id |
+| `neurolatch_transfer_job_pause` | HTTP: job_id |
+| `neurolatch_transfer_job_resume` | HTTP: job_id |
+| `neurolatch_transfer_job_status` | HTTP: job_id |
+| `neurolatch_transfer_jobs` | HTTP: {} |
 
 Motor local: fișiere până la 512 MiB, bloc inițial de 64 KiB, maximum 1 MiB per bloc, adaptare la client, reluare de pe disc și SHA-256 obligatoriu. Cele șapte instrumente sunt incluse în Build 44 local pentru Windows. Build 44 Release (Windows x64): 512 MiB scriși și recitiți, reluare la 256 MiB și SHA-256 corect, 37,94 s STDIO și 56,08 s HTTP. ChatGPT (Build 42): 256 KiB text și 64 KiB binar verificate, nu maxim universal. Claude, Codex, Gemini, Cursor și Copilot: teste reale în așteptare. Cotă temporară comună: 1 GiB și 64 de transferuri per spațiu de lucru.
 
@@ -227,8 +238,8 @@ initialize negociază versiunea; notifications/initialized nu primește răspuns
 
 ## Pornire rapidă
 
-1. [**Descarcă pentru Windows x64**](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v0.1.43-build.44/MCP-NeuroLatch-0.1.43%2Bbuild.44-windows-x64-portable.zip)
-2. [Note de versiune și sume de control](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/tag/v0.1.43-build.44)
+1. [**Descarcă pentru Windows x64**](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v0.1.44-build.45/MCP-NeuroLatch-0.1.44%2Bbuild.45-windows-x64-portable.zip)
+2. [Note de versiune și sume de control](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/tag/v0.1.44-build.45)
 3. Descarcă ZIP-ul portabil, verifică SHA-256, extrage, pornește Start NeuroLatch.cmd și selectează un spațiu autorizat. Activează accesul la fișiere numai când este necesar.
 
 ```text
@@ -357,3 +368,10 @@ Dezvolt acest proiect în timpul liber. O donație voluntară mă ajută să ded
 Nu expune portul de administrare. Versiunea nu include import nativ de atașamente. Compatibilitatea nu reprezintă certificarea furnizorului.
 
 [Confidențialitate](https://mcp.mestoph.net/docs/privacy.php?lang=ro) · [Drepturi și notificări ale terților](RIGHTS.md) · [FAQ](https://mcp.mestoph.net/docs/faq.php?lang=ro)
+
+
+**0.1.44 — Build 45**
+
+Build 45 (0.1.44): versiune portabilă Windows x64, administrare rapidă și manager local de continuitate. Proiectele și sarcinile acceptă puncte de control, istoric, import/export și arhivare.
+
+Patru instrumente STDIO de continuitate necesită un proiect autorizat explicit; scrierea și recuperarea necesită consimțăminte separate. Fără execuție automată sau continuitate MCP prin HTTP. Teste Windows: 107 reușite, 6 ignorate. Se distribuie doar Windows x64; Linux necesită calificare pentru distribuție. Limitele furnizorilor IA rămân neschimbate.
