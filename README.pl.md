@@ -41,7 +41,7 @@ Build 44 (0.1.43): przenośna dystrybucja Windows x64, do 33/32 narzędzi STDIO 
 
 Nieopublikowany Build 45: uproszczony panel pulpitu w kwalifikacji, filtrowanie IP i ograniczanie prób logowania przetestowane lokalnie. Migracja lokalnego uwierzytelniania MCP w przygotowaniu. Hasła, sesje, 2FA i zdalna administracja pozostają celami; dostęp zdalny wyłączony.
 
-Session & Continuity Manager (w rozwoju): pierwszy moduł Rust śledzi stany zadań i serializuje punkty wznowienia. Dwa lokalne testy Windows zakończone pomyślnie. Automatyczny zapis, harmonogram, kontynuacja autoryzowanych zadań i integracja MCP pozostają do wykonania. Bez automatycznego tworzenia czatów ChatGPT ani zwiększania limitów dostawców.
+Session & Continuity Manager (w rozwoju): prototyp Rust zarządza stanami zadań i punktami wznowienia JSON z transakcyjnym zapisem lokalnym. Pięć testów Windows zakończonych pomyślnie. Integracja przy uruchamianiu, harmonogram, automatyczna kontynuacja autoryzowanych zadań i polecenia MCP pozostają do wykonania. Bez automatycznego tworzenia czatów ChatGPT ani zwiększania limitów dostawców.
 
 <!-- project-status:end -->
 
