@@ -41,7 +41,7 @@ Build 44 (0.1.43) : distribution portable Windows x64, jusqu’à 33/32 outils S
 
 Build 45 non publié : panneau desktop simplifié en cours de qualification, filtrage IP et limitation des tentatives de connexion testés localement. Migration de l’authentification MCP locale en préparation. Mots de passe, sessions, 2FA et administration distante restent des objectifs ; aucun accès distant activé.
 
-Session & Continuity Manager (en développement) : le premier module Rust suit les états des tâches et sérialise les points de reprise. Deux tests locaux Windows réussis. La sauvegarde automatique sur disque, la planification, la poursuite des tâches autorisées et l’intégration MCP restent à développer. Aucune création automatique de chats ChatGPT ni extension des limites des fournisseurs.
+Session & Continuity Manager (en développement) : le prototype Rust gère les états des tâches, les points de reprise JSON et leur sauvegarde locale transactionnelle. Cinq tests Windows réussis. L'intégration au démarrage, la planification, la reprise automatique des tâches autorisées et les commandes MCP restent à développer. Aucune création automatique de conversations ChatGPT ni extension des limites des fournisseurs.
 
 <!-- project-status:end -->
 

@@ -41,7 +41,7 @@ Build 44 (0.1.43): portable Windows-x64-Version, bis zu 33/32 STDIO- und 28/27 H
 
 Unveröffentlichter Build 45: vereinfachtes Desktop-Panel in Qualifizierung, IP-Filterung und Begrenzung der Anmeldeversuche lokal getestet. Migration der lokalen MCP-Authentifizierung in Vorbereitung. Passwörter, Sitzungen, 2FA und Fernverwaltung bleiben Ziele; Fernzugriff ist nicht aktiviert.
 
-Session & Continuity Manager (in Entwicklung): Das erste Rust-Modul erfasst Aufgabenstatus und serialisiert Wiederaufnahmepunkte. Zwei lokale Windows-Tests bestanden. Automatische Speicherung, Planung, Fortsetzung autorisierter Aufgaben und MCP-Integration stehen noch aus. Keine automatische Erstellung von ChatGPT-Chats oder Erweiterung von Anbieterlimits.
+Session & Continuity Manager (in Entwicklung): Der Rust-Prototyp verwaltet Aufgabenstatus und JSON-Wiederaufnahmepunkte mit transaktionaler lokaler Speicherung. Fünf Windows-Tests bestanden. Startintegration, Planung, automatische Fortsetzung autorisierter Aufgaben und MCP-Befehle stehen noch aus. Keine automatische Erstellung von ChatGPT-Chats oder Erweiterung von Anbieterlimits.
 
 <!-- project-status:end -->
 

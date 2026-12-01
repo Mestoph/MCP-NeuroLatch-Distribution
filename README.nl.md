@@ -41,7 +41,7 @@ Build 44 (0.1.43): draagbare Windows x64-versie, maximaal 33/32 STDIO- en 28/27 
 
 Niet-uitgebrachte Build 45: vereenvoudigd desktoppaneel in kwalificatie, IP-filtering en beperking van inlogpogingen lokaal getest. Migratie van lokale MCP-authenticatie in voorbereiding. Wachtwoorden, sessies, 2FA en extern beheer blijven doelen; externe toegang is niet actief.
 
-Session & Continuity Manager (in ontwikkeling): de eerste Rust-module volgt taakstatussen en serialiseert herstelpunten. Twee lokale Windows-tests geslaagd. Automatische opslag op schijf, planning, voortzetting van toegestane taken en MCP-integratie ontbreken nog. Geen automatische aanmaak van ChatGPT-chats of verruiming van providerlimieten.
+Session & Continuity Manager (in ontwikkeling): het Rust-prototype beheert taakstatussen en JSON-herstelpunten met transactionele lokale opslag. Vijf Windows-tests geslaagd. Integratie bij het opstarten, planning, automatische voortzetting van toegestane taken en MCP-opdrachten ontbreken nog. Geen automatische aanmaak van ChatGPT-chats of verruiming van providerlimieten.
 
 <!-- project-status:end -->
 
