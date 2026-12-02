@@ -45,10 +45,21 @@ Windows x64: 117 teste Rust reușite, 6 ignorate, fără eșecuri. Motor testat 
 
 <!-- project-status:end -->
 
-<!-- development-65:start -->
-## Dezvoltare - Build 65 (nedistribuit)
+<!-- development-66:start -->
+## Dezvoltare - Build 66 (nedistribuit)
 
 <!-- preview-build:50 -->
+
+Patru instrumente tranzacționale CSV și JSON Lines extind catalogul la 132 de definiții: previzualizarea și aplicarea loturilor pentru fiecare format.
+
+Până la 32 de operații secvențiale, SHA-256 original obligatoriu, codificare păstrată și o singură scriere condiționată. Testele STDIO și 38 de refuzuri HTTP au reușit. Build 50 rămâne public.
+
+- **neurolatch_preview_csv_edits** — path, expected_sha256, json_text, encoding?. Simulează un lot CSV fără scriere.
+- **neurolatch_apply_csv_edits** — path, expected_sha256, json_text, confirm, encoding?. Aplică un lot CSV validat printr-o singură scriere condiționată confirmată.
+- **neurolatch_preview_jsonl_edits** — path, expected_sha256, json_text, encoding?. Simulează un lot JSON Lines fără scriere.
+- **neurolatch_apply_jsonl_edits** — path, expected_sha256, json_text, confirm, encoding?. Aplică un lot JSON Lines validat printr-o singură scriere condiționată confirmată.
+
+**0.1.64 - Build 65**
 
 Patru instrumente JSON în lot extind catalogul la 128 de definiții: citire, verificare, previzualizare și aplicarea modificărilor.
 
@@ -236,7 +247,7 @@ Consolidare OAuth: recuperarea fără modificări verifică și autorizarea fina
 
 Build de dezvoltare nedistribuit. Teste Rust Windows: 118 reușite, 6 ignorate, fără eșecuri. Versiunea publică rămâne Build 50. Interfața grafică neschimbată: capturile Build 50 rămân reprezentative; niciun binar Unix nou distribuit.
 
-<!-- development-65:end -->
+<!-- development-66:end -->
 
 ## De ce NeuroLatch?
 

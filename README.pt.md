@@ -45,10 +45,21 @@ Windows x64: 117 testes Rust aprovados, 6 ignorados, sem falhas. Motor testado e
 
 <!-- project-status:end -->
 
-<!-- development-65:start -->
-## Desenvolvimento - Build 65 (não distribuído)
+<!-- development-66:start -->
+## Desenvolvimento - Build 66 (não distribuído)
 
 <!-- preview-build:50 -->
+
+Quatro ferramentas transacionais CSV e JSON Lines ampliam o catálogo a 132 definições: pré-visualização e aplicação de lotes por formato.
+
+Até 32 operações sequenciais, SHA-256 original obrigatório, codificação preservada e uma única escrita condicional. Testes STDIO e 38 recusas HTTP aprovados. Build 50 permanece público.
+
+- **neurolatch_preview_csv_edits** — path, expected_sha256, json_text, encoding?. Simula um lote CSV sem escrita.
+- **neurolatch_apply_csv_edits** — path, expected_sha256, json_text, confirm, encoding?. Aplica um lote CSV validado com uma escrita condicional confirmada.
+- **neurolatch_preview_jsonl_edits** — path, expected_sha256, json_text, encoding?. Simula um lote JSON Lines sem escrita.
+- **neurolatch_apply_jsonl_edits** — path, expected_sha256, json_text, confirm, encoding?. Aplica um lote JSON Lines validado com uma escrita condicional confirmada.
+
+**0.1.64 - Build 65**
 
 Quatro ferramentas JSON em lote ampliam o catálogo a 128 definições: leitura, verificação, pré-visualização e aplicação de alterações.
 
@@ -236,7 +247,7 @@ Reforço OAuth: a recuperação sem alterações verifica também a autorizaçã
 
 Build de desenvolvimento não distribuído. Testes Rust Windows: 118 aprovados, 6 ignorados, sem falhas. A versão pública permanece Build 50. Interface gráfica inalterada: imagens Build 50 continuam representativas; nenhum novo binário Unix distribuído.
 
-<!-- development-65:end -->
+<!-- development-66:end -->
 
 ## Porquê NeuroLatch?
 
