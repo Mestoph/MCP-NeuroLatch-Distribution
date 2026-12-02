@@ -45,10 +45,21 @@ Windows x64: 117 Rust-Tests bestanden, 6 ignoriert, keine Fehler. Engine unter L
 
 <!-- project-status:end -->
 
-<!-- development-57:start -->
-## Entwicklung — Build 57 (nicht veröffentlicht)
+<!-- development-58:start -->
+## Entwicklung — Build 58 (nicht veröffentlicht)
 
 <!-- preview-build:50 -->
+
+Vier neue MCP-Werkzeuge: Profildetails, begrenztes Warten, Sammelabbruch und Vergessen abgeschlossener Sitzungen. Von 97 auf 101 Definitionen. Der Eigentümer konfiguriert interne Profile in process-profiles.json neben den lokalen Einstellungen.
+
+Nur lokales Full-STDIO, beide Prozesseinwilligungen und --process-profiles-sha256 <hash>. Bis 16 benannte Profile, feste Diagnosen version, system, platform, cpu, memory, uptime; 100–15000 ms, 1–32 Versuche je Profil und insgesamt 32. Systemdiagnosen erfordern --system-info. Eine beobachtete Manifeständerung widerruft die Prozesseinwilligung dieser Verbindung dauerhaft. Kein externes Programm, Shell, freie Argumente oder HTTP. Build 50 bleibt öffentlich Windows x64; Build 58 unveröffentlicht.
+
+- **neurolatch_process_profile_info** — profile. Metadaten, Dauer und Budget eines freigegebenen Profils.
+- **neurolatch_process_wait** — session_id, wait_ms. Begrenztes Warten 0–1000 ms, Status und Erfassungsmetadaten ohne Inhalt.
+- **neurolatch_process_cancel_all** — confirm=true. Nur aktive eigene Kindprozesse abbrechen; Ausgabe behalten.
+- **neurolatch_process_forget_completed** — confirm=true. Nur abgeschlossene Sitzungen mit fertiger Erfassung vergessen.
+
+**0.1.56 - Build 57**
 
 Acht neue MCP-Werkzeuge: INI-Prüfung, Inventar und Lesen, Schlüssel ersetzen, hinzufügen und entfernen, JSON-Mitglieder und Array-Elemente hinzufügen. Von 89 auf 97 Definitionen (3 Lese-, 5 Schreibwerkzeuge).
 
@@ -149,7 +160,7 @@ OAuth-Härtung: Wiederherstellung ohne Änderungen prüft auch am letzten Kontro
 
 Nicht veröffentlichter Entwicklungsbuild. Windows-Rust-Tests: 118 bestanden, 6 ignoriert, keine Fehler. Öffentliche Version bleibt Build 50. Grafische Oberfläche unverändert: Build-50-Vorschauen bleiben repräsentativ; keine neue Unix-Distribution.
 
-<!-- development-57:end -->
+<!-- development-58:end -->
 
 ## Warum NeuroLatch?
 

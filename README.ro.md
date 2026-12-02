@@ -45,10 +45,21 @@ Windows x64: 117 teste Rust reușite, 6 ignorate, fără eșecuri. Motor testat 
 
 <!-- project-status:end -->
 
-<!-- development-57:start -->
-## Dezvoltare — Build 57 (nedistribuit)
+<!-- development-58:start -->
+## Dezvoltare — Build 58 (nedistribuit)
 
 <!-- preview-build:50 -->
+
+Patru instrumente MCP noi: detalii profil, așteptare limitată, anulare de grup și uitare sesiuni terminate. De la 97 la 101 definiții. Proprietarul configurează profiluri interne în process-profiles.json lângă setările locale.
+
+Doar STDIO Full local, ambele consimțăminte procese și --process-profiles-sha256 <hash>. Până la 16 profiluri, diagnostice fixe version, system, platform, cpu, memory, uptime; 100–15000 ms, 1–32 încercări per profil și total 32. Diagnosticele sistemului necesită --system-info. Schimbarea observată a manifestului revocă definitiv consimțământul pentru procese al conexiunii. Fără executabil extern, shell, argumente libere sau HTTP. Build 50 rămâne public Windows x64; Build 58 nedistribuit.
+
+- **neurolatch_process_profile_info** — profile. Metadate, durată și buget ale profilului autorizat.
+- **neurolatch_process_wait** — session_id, wait_ms. Așteptare 0–1000 ms, stare și metadate fără conținut.
+- **neurolatch_process_cancel_all** — confirm=true. Anulează doar copiii activi ai conexiunii; păstrează ieșirea.
+- **neurolatch_process_forget_completed** — confirm=true. Uită doar sesiunile terminate cu captură finalizată.
+
+**0.1.56 - Build 57**
 
 Opt instrumente MCP: validare, inventar și citire INI, înlocuire, adăugare și eliminare chei, inserare membri JSON și elemente de tablouri. De la 89 la 97 definiții (3 citire, 5 scriere).
 
@@ -149,7 +160,7 @@ Consolidare OAuth: recuperarea fără modificări verifică și autorizarea fina
 
 Build de dezvoltare nedistribuit. Teste Rust Windows: 118 reușite, 6 ignorate, fără eșecuri. Versiunea publică rămâne Build 50. Interfața grafică neschimbată: capturile Build 50 rămân reprezentative; niciun binar Unix nou distribuit.
 
-<!-- development-57:end -->
+<!-- development-58:end -->
 
 ## De ce NeuroLatch?
 

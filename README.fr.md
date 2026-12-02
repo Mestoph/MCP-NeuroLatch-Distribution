@@ -45,10 +45,21 @@ Windows x64 : 117 tests Rust réussis, 6 ignorés, aucun échec. Moteur testé s
 
 <!-- project-status:end -->
 
-<!-- development-57:start -->
-## Développement — Build 57 (non distribué)
+<!-- development-58:start -->
+## Développement — Build 58 (non distribué)
 
 <!-- preview-build:50 -->
+
+Quatre nouveaux outils MCP : détails d'un profil, attente bornée, annulation groupée et oubli des sessions terminées. Le catalogue passe de 97 à 101 définitions. Les profils internes sont désormais configurables par le propriétaire dans process-profiles.json à côté de la configuration locale.
+
+STDIO Full uniquement, avec les deux consentements processus et --process-profiles-sha256 <hash>. Jusqu'à 16 profils nommés, diagnostics fixes version, system, platform, cpu, memory, uptime ; durée 100 à 15 000 ms, budget par profil 1 à 32 tentatives et plafond global 32. Les diagnostics système exigent --system-info. Toute modification observée du manifeste révoque définitivement le consentement processus de cette connexion. Aucun exécutable externe, shell, argument libre ou HTTP. Build 50 reste public Windows x64 ; Build 58 non distribué.
+
+- **neurolatch_process_profile_info** — profile. Métadonnées, durée et budget du profil autorisé.
+- **neurolatch_process_wait** — session_id, wait_ms. Attente bornée 0–1000 ms, état et capture sans contenu.
+- **neurolatch_process_cancel_all** — confirm=true. Annule uniquement les enfants actifs de la connexion ; conserve les sorties.
+- **neurolatch_process_forget_completed** — confirm=true. Libère seulement les sessions terminées dont la capture est achevée.
+
+**0.1.56 - Build 57**
 
 Huit nouveaux outils MCP : validation, inventaire et lecture INI, remplacement, ajout et suppression de clés, insertion de membres JSON et ajout d'éléments de tableaux. Le catalogue passe de 89 à 97 définitions (3 lectures, 5 écritures).
 
@@ -149,7 +160,7 @@ Renforcement du contrôle OAuth : une récupération sans modification vérifie 
 
 Build de développement non distribué. Tests Rust Windows : 118 réussis, 6 ignorés, aucun échec. La distribution publique reste le Build 50. Interface graphique inchangée : les captures identifiées Build 50 restent représentatives ; aucun nouveau binaire Unix n’est distribué.
 
-<!-- development-57:end -->
+<!-- development-58:end -->
 
 ## Pourquoi NeuroLatch ?
 

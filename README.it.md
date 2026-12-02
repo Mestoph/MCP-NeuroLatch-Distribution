@@ -45,10 +45,21 @@ Windows x64: 117 test Rust superati, 6 ignorati, nessun errore. Motore testato s
 
 <!-- project-status:end -->
 
-<!-- development-57:start -->
-## Sviluppo — Build 57 (non distribuita)
+<!-- development-58:start -->
+## Sviluppo — Build 58 (non distribuita)
 
 <!-- preview-build:50 -->
+
+Quattro nuovi strumenti MCP: dettagli profilo, attesa limitata, annullamento di gruppo e rimozione sessioni concluse. Da 97 a 101 definizioni. Il proprietario configura profili interni in process-profiles.json accanto alle impostazioni locali.
+
+Solo STDIO Full locale, entrambi consensi processi e --process-profiles-sha256 <hash>. Fino a 16 profili, diagnostica fissa version, system, platform, cpu, memory, uptime; 100–15000 ms, 1–32 tentativi per profilo e totale 32. Diagnostica sistema richiede --system-info. Modifica osservata del manifesto revoca definitivamente consenso processi della connessione. Nessun eseguibile esterno, shell, argomento libero o HTTP. Build 50 resta pubblico Windows x64; Build 58 non distribuita.
+
+- **neurolatch_process_profile_info** — profile. Metadati, durata e budget del profilo autorizzato.
+- **neurolatch_process_wait** — session_id, wait_ms. Attesa limitata 0–1000 ms, stato e metadati senza contenuto.
+- **neurolatch_process_cancel_all** — confirm=true. Annulla solo figli attivi della connessione; conserva output.
+- **neurolatch_process_forget_completed** — confirm=true. Rimuove solo sessioni concluse con acquisizione terminata.
+
+**0.1.56 - Build 57**
 
 Otto strumenti MCP: validazione, inventario e lettura INI, sostituzione, aggiunta e rimozione chiavi, inserimento membri JSON e elementi array. Da 89 a 97 definizioni (3 lettura, 5 scrittura).
 
@@ -149,7 +160,7 @@ Rafforzamento OAuth: il recupero senza modifiche controlla anche l’autorizzazi
 
 Build di sviluppo non distribuita. Test Rust Windows: 118 superati, 6 ignorati, nessun errore. La versione pubblica resta Build 50. Interfaccia grafica invariata: le anteprime Build 50 restano rappresentative; nessun nuovo binario Unix distribuito.
 
-<!-- development-57:end -->
+<!-- development-58:end -->
 
 ## Perché NeuroLatch?
 
