@@ -45,10 +45,21 @@ Windows x64: 117 Rust-Tests bestanden, 6 ignoriert, keine Fehler. Engine unter L
 
 <!-- project-status:end -->
 
-<!-- development-64:start -->
-## Entwicklung - Build 64 (nicht veröffentlicht)
+<!-- development-65:start -->
+## Entwicklung - Build 65 (nicht veröffentlicht)
 
 <!-- preview-build:50 -->
+
+Vier JSON-Stapelwerkzeuge erweitern den Katalog auf 128 Definitionen: Lesen, Prüfen, Vorschau und Änderungen anwenden.
+
+Bis zu 32 Operationen, ursprüngliche SHA-256 erforderlich, exakte Textvergleiche und ein bedingter Schreibvorgang. STDIO-Tests und 34 HTTP-Ablehnungen bestanden. Build 50 bleibt öffentlich.
+
+- **neurolatch_read_json_pointers** — path, expected_sha256, json_text, encoding?. Mehrere exakte JSON-Werte lesen.
+- **neurolatch_verify_json_values** — path, expected_sha256, json_text, encoding?. Mehrere Werte durch exakten Textvergleich prüfen.
+- **neurolatch_preview_json_edits** — path, expected_sha256, json_text, encoding?. Ersetzungen und Löschungen ohne Schreiben simulieren.
+- **neurolatch_apply_json_edits** — path, expected_sha256, json_text, confirm, encoding?. Validierten Stapel mit einem bestätigten bedingten Schreibvorgang anwenden.
+
+**0.1.63 - Build 64**
 
 Vier CSV-Werkzeuge erweitern den Katalog auf 124 Definitionen: Spalten lesen, exakt suchen, Zeilen einfügen und ersetzen.
 
@@ -225,7 +236,7 @@ OAuth-Härtung: Wiederherstellung ohne Änderungen prüft auch am letzten Kontro
 
 Nicht veröffentlichter Entwicklungsbuild. Windows-Rust-Tests: 118 bestanden, 6 ignoriert, keine Fehler. Öffentliche Version bleibt Build 50. Grafische Oberfläche unverändert: Build-50-Vorschauen bleiben repräsentativ; keine neue Unix-Distribution.
 
-<!-- development-64:end -->
+<!-- development-65:end -->
 
 ## Warum NeuroLatch?
 
