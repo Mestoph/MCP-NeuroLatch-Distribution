@@ -45,10 +45,21 @@ Windows x64: 117 testów Rust zaliczonych, 6 pominiętych, bez błędów. Silnik
 
 <!-- project-status:end -->
 
-<!-- development-66:start -->
-## Rozwój - Build 66 (bez dystrybucji)
+<!-- development-67:start -->
+## Rozwój - Build 67 (bez dystrybucji)
 
 <!-- preview-build:50 -->
+
+Cztery narzędzia porównywania treści, weryfikacji zbiorczej i synchronizacji rozszerzają katalog do 136 definicji.
+
+Wyłączne kopiowanie do 32 plików wymaga skrótu planu i potwierdzenia. Bez nadpisywania i usuwania; pakiet nie jest atomowy. Testy STDIO i 42 odmowy HTTP zaliczone. Build 50 pozostaje publiczny.
+
+- **neurolatch_compare_directory_contents** — path, destination, depth?, offset?, limit?. Porównuj treść według SHA-256 ze stronicowaniem.
+- **neurolatch_verify_files** — json_text. Sprawdzaj skróty wielu plików.
+- **neurolatch_preview_directory_sync** — path, destination, depth?. Wyświetl plan kopiowania wyłącznego bez zapisu.
+- **neurolatch_apply_directory_sync** — path, destination, depth?, expected_sha256, confirm. Zastosuj potwierdzony plan bez nadpisywania i usuwania.
+
+**0.1.65 - Build 66**
 
 Cztery transakcyjne narzędzia CSV i JSON Lines rozszerzają katalog do 132 definicji: podgląd i stosowanie pakietów dla każdego formatu.
 
@@ -247,7 +258,7 @@ Wzmocnienie OAuth: odzyskiwanie bez zmian również sprawdza uprawnienie na koń
 
 Build rozwojowy bez dystrybucji. Testy Rust Windows: 118 zaliczonych, 6 pominiętych, bez błędów. Wydanie publiczne pozostaje Build 50. Interfejs graficzny bez zmian: podglądy Build 50 pozostają reprezentatywne; bez nowej dystrybucji Unix.
 
-<!-- development-66:end -->
+<!-- development-67:end -->
 
 ## Dlaczego NeuroLatch?
 

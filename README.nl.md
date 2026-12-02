@@ -45,10 +45,21 @@ Windows x64: 117 Rust-tests geslaagd, 6 overgeslagen, geen fouten. Engine getest
 
 <!-- project-status:end -->
 
-<!-- development-66:start -->
-## Ontwikkeling - Build 66 (niet verspreid)
+<!-- development-67:start -->
+## Ontwikkeling - Build 67 (niet verspreid)
 
 <!-- preview-build:50 -->
+
+Vier tools voor inhoudsvergelijking, batchverificatie en synchronisatie brengen de catalogus op 136 definities.
+
+Exclusief kopiëren van maximaal 32 bestanden vereist een planhash en bevestiging. Geen overschrijving of verwijdering; de batch is niet atomair. STDIO-tests en 42 HTTP-weigeringen geslaagd. Build 50 blijft openbaar.
+
+- **neurolatch_compare_directory_contents** — path, destination, depth?, offset?, limit?. Vergelijk inhoud met SHA-256 en paginering.
+- **neurolatch_verify_files** — json_text. Controleer meerdere bestandshashes.
+- **neurolatch_preview_directory_sync** — path, destination, depth?. Bekijk een exclusief kopieerplan zonder schrijven.
+- **neurolatch_apply_directory_sync** — path, destination, depth?, expected_sha256, confirm. Pas een bevestigd plan toe zonder overschrijven of verwijderen.
+
+**0.1.65 - Build 66**
 
 Vier transactionele CSV- en JSON Lines-tools brengen de catalogus op 132 definities: batches voorvertonen en toepassen per formaat.
 
@@ -247,7 +258,7 @@ OAuth-versterking: herstel zonder wijzigingen controleert ook bij de laatste sta
 
 Niet verspreide ontwikkelbuild. Windows Rust-tests: 118 geslaagd, 6 overgeslagen, geen fouten. Openbare release blijft Build 50. Grafische interface ongewijzigd: previews met Build 50 blijven representatief; geen nieuwe Unix-binary verspreid.
 
-<!-- development-66:end -->
+<!-- development-67:end -->
 
 ## Waarom NeuroLatch?
 

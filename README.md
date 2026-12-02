@@ -45,10 +45,21 @@ Windows x64: 117 Rust tests passed, 6 ignored, no failures. Engine tested on Lin
 
 <!-- project-status:end -->
 
-<!-- development-66:start -->
-## Development - Build 66 (not distributed)
+<!-- development-67:start -->
+## Development - Build 67 (not distributed)
 
 <!-- preview-build:50 -->
+
+Four content comparison, batch verification and synchronization tools bring the catalogue to 136 definitions.
+
+Exclusive copying of up to 32 files requires a plan hash and confirmation. No overwrite or deletion; the batch is not atomic. STDIO tests and 42 HTTP denials passed. Build 50 remains public.
+
+- **neurolatch_compare_directory_contents** — path, destination, depth?, offset?, limit?. Compare contents by SHA-256 with pagination.
+- **neurolatch_verify_files** — json_text. Verify multiple file hashes.
+- **neurolatch_preview_directory_sync** — path, destination, depth?. Preview an exclusive copy plan without writing.
+- **neurolatch_apply_directory_sync** — path, destination, depth?, expected_sha256, confirm. Apply a confirmed plan without overwrite or deletion.
+
+**0.1.65 - Build 66**
 
 Four transactional CSV and JSON Lines tools bring the catalogue to 132 definitions: preview and apply batches for each format.
 
@@ -247,7 +258,7 @@ OAuth hardening: recovery with no changes also checks authorization at the final
 
 Undistributed development build. Windows Rust tests: 118 passed, 6 ignored, no failures. Public release remains Build 50. Graphical interface unchanged: previews labelled Build 50 remain representative; no new Unix binary is distributed.
 
-<!-- development-66:end -->
+<!-- development-67:end -->
 
 ## Why NeuroLatch?
 
