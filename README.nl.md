@@ -45,16 +45,33 @@ Windows x64: 117 Rust-tests geslaagd, 6 overgeslagen, geen fouten. Engine getest
 
 <!-- project-status:end -->
 
-<!-- development-51:start -->
-## Ontwikkeling — Build 51 (niet verspreid)
+<!-- development-52:start -->
+## Ontwikkeling — Build 52 (niet verspreid)
 
 <!-- preview-build:50 -->
+
+Tien nieuwe MCP-tools: tekststatistiek, regellezen, zoekregels, bestands- en mapvergelijking, extensiesamenvatting, duplicaten, tekst toevoegen vooraan of achteraan en regels vervangen. De ontwikkelcatalogus groeit van 44 naar 54 definities: zeven lees- en drie schrijftools.
+
+Tools zijn begrensd tot de toegestane werkruimte en opgenomen in het rechtenbeheer. Schrijven vereist de originele SHA-256 en behoudt codering en BOM. Begrensde resultaten melden hun limieten; mapvergelijking bewijst geen gelijke inhoud. Build 52 niet verspreid; Build 50 blijft de openbare Windows x64-release.
+
+- **neurolatch_text_stats** — path, encoding?. Regels, woorden, tekens, bytes, codering en SHA-256, zonder tekst.
+- **neurolatch_read_file_lines** — path, start_line, line_count, encoding?. Genummerde regels, maximaal 200 regels en 64 KiB tekst, regeleinden behouden.
+- **neurolatch_find_file_lines** — path, query, encoding?. Hoofdlettergevoelig letterlijk zoeken, maximaal 128 regels en 64 KiB tekst.
+- **neurolatch_compare_files** — path, destination. Exacte bytevergelijking, twee bestanden tot 4 MiB, eerste verschil en SHA-256.
+- **neurolatch_directory_summary** — path, depth?. Bestanden en bytes per extensie in begrensde boom; gedeeltelijke resultaten gemeld.
+- **neurolatch_compare_directories** — path, destination, depth?. Vergelijkt alleen relatieve namen, typen en grootten; geen garantie op gelijke inhoud.
+- **neurolatch_find_duplicates** — path, depth?. Groepen met gelijke grootte en SHA-256; beperkt leesbudget, geen verwijdering.
+- **neurolatch_append_file_text** — path, expected_sha256, content, encoding?. Tekst achteraan zonder impliciet regeleinde; voorwaardelijke vervanging met behoud van codering.
+- **neurolatch_prepend_file_text** — path, expected_sha256, content, encoding?. Tekst vooraan zonder impliciet regeleinde; voorwaardelijke vervanging met behoud van codering.
+- **neurolatch_replace_file_lines** — path, expected_sha256, start_line, line_count, content, encoding?. Vervangt 1 tot 200 volledige regels inclusief regeleinden; SHA-256 vereist.
+
+**0.1.50 - Build 51**
 
 OAuth-versterking: herstel zonder wijzigingen controleert ook bij de laatste stap de machtiging. De desktopopdracht --version identificeert het programma zonder UI of engine te starten; een Unix-binary zonder native UI meldt dit. Cross-kwalificatie van de Unix-desktop vereist desktop-unix.
 
 Niet verspreide ontwikkelbuild. Windows Rust-tests: 118 geslaagd, 6 overgeslagen, geen fouten. Openbare release blijft Build 50. Grafische interface ongewijzigd: previews met Build 50 blijven representatief; geen nieuwe Unix-binary verspreid.
 
-<!-- development-51:end -->
+<!-- development-52:end -->
 
 ## Waarom NeuroLatch?
 

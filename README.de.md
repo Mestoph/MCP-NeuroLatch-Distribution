@@ -45,16 +45,33 @@ Windows x64: 117 Rust-Tests bestanden, 6 ignoriert, keine Fehler. Engine unter L
 
 <!-- project-status:end -->
 
-<!-- development-51:start -->
-## Entwicklung — Build 51 (nicht veröffentlicht)
+<!-- development-52:start -->
+## Entwicklung — Build 52 (nicht veröffentlicht)
 
 <!-- preview-build:50 -->
+
+Zehn neue MCP-Werkzeuge: Textstatistik, Zeilenlesen, Zeilensuche, Datei- und Ordnervergleich, Erweiterungsübersicht, Duplikatsuche, Text voranstellen oder anhängen und Zeilen ersetzen. Der Entwicklungskatalog wächst von 44 auf 54 Definitionen: sieben Lese- und drei Schreibwerkzeuge.
+
+Werkzeuge bleiben im freigegebenen Arbeitsbereich und sind in die Rechteverwaltung integriert. Schreiben erfordert die ursprüngliche SHA-256 und bewahrt Kodierung und BOM. Begrenzte Ergebnisse zeigen ihre Grenzen; Metadatenvergleich beweist keine gleichen Inhalte. Build 52 nicht veröffentlicht; Build 50 bleibt die öffentliche Windows-x64-Version.
+
+- **neurolatch_text_stats** — path, encoding?. Zeilen, Wörter, Zeichen, Bytes, Kodierung und SHA-256, ohne Textinhalt.
+- **neurolatch_read_file_lines** — path, start_line, line_count, encoding?. Nummerierte Zeilen, bis zu 200 und 64 KiB Text, Zeilenenden erhalten.
+- **neurolatch_find_file_lines** — path, query, encoding?. Literale Suche mit Groß-/Kleinschreibung, bis 128 Trefferzeilen und 64 KiB Text.
+- **neurolatch_compare_files** — path, destination. Exakter Bytevergleich, zwei Dateien bis je 4 MiB, erster Unterschied und SHA-256.
+- **neurolatch_directory_summary** — path, depth?. Datei- und Byteanzahl pro Erweiterung im begrenzten Baum; Teilergebnisse markiert.
+- **neurolatch_compare_directories** — path, destination, depth?. Vergleicht nur relative Namen, Typen und Größen; keine Inhaltsgleichheitsgarantie.
+- **neurolatch_find_duplicates** — path, depth?. Gruppen mit gleicher Größe und SHA-256; begrenztes Lesebudget, keine Löschung.
+- **neurolatch_append_file_text** — path, expected_sha256, content, encoding?. Text anhängen ohne impliziten Zeilenumbruch; bedingter Ersatz mit erhaltener Kodierung.
+- **neurolatch_prepend_file_text** — path, expected_sha256, content, encoding?. Text voranstellen ohne impliziten Zeilenumbruch; bedingter Ersatz mit erhaltener Kodierung.
+- **neurolatch_replace_file_lines** — path, expected_sha256, start_line, line_count, content, encoding?. Ersetzt 1 bis 200 vollständige Zeilen einschließlich Zeilenenden; SHA-256 erforderlich.
+
+**0.1.50 - Build 51**
 
 OAuth-Härtung: Wiederherstellung ohne Änderungen prüft auch am letzten Kontrollpunkt die Berechtigung. Der Desktop-Befehl --version meldet die Version ohne Oberfläche oder Engine zu starten; Unix-Binärdateien ohne native UI kennzeichnen sich. Unix-Desktop-Cross-Qualifikation erfordert desktop-unix.
 
 Nicht veröffentlichter Entwicklungsbuild. Windows-Rust-Tests: 118 bestanden, 6 ignoriert, keine Fehler. Öffentliche Version bleibt Build 50. Grafische Oberfläche unverändert: Build-50-Vorschauen bleiben repräsentativ; keine neue Unix-Distribution.
 
-<!-- development-51:end -->
+<!-- development-52:end -->
 
 ## Warum NeuroLatch?
 
