@@ -45,10 +45,24 @@ Windows x64: 117 teste Rust reușite, 6 ignorate, fără eșecuri. Motor testat 
 
 <!-- project-status:end -->
 
-<!-- development-54:start -->
-## Dezvoltare — Build 54 (nedistribuit)
+<!-- development-55:start -->
+## Dezvoltare — Build 55 (nedistribuit)
 
 <!-- preview-build:50 -->
+
+Șapte instrumente MCP noi de supraveghere internă: profiluri, pornire, listă, stare, ieșire binară, anulare și uitare sesiune. Catalogul de dezvoltare crește de la 74 la 81 definiții. Restricțiile proprietarului sunt moștenite tranzitiv.
+
+Doar STDIO local, profil Full, spațiu valid și opțiuni explicite --internal-process-check --internal-process-sessions. Profilul system necesită și --system-info. Opt sesiuni păstrate, 32 încercări, maximum 15 secunde și 16 KiB pe flux. Sesiuni ale unei conexiuni; fără comandă arbitrară, shell, PID extern sau intrare interactivă. Revocare la schimbarea observată a politicii; fără HTTP. Build 50 rămâne public Windows x64; Build 55 nedistribuit.
+
+- **neurolatch_process_profiles** — {}. Profiluri fixe autorizate și limitele conexiunii.
+- **neurolatch_process_start** — profile. Pornește proces copil pentru version sau system; ID opac de sesiune.
+- **neurolatch_process_list** — {}. Listează sesiunile proprii fără ieșire sau PID de sistem.
+- **neurolatch_process_status** — session_id. Stare, cod de ieșire și contoare de captură ale sesiunii proprii.
+- **neurolatch_process_output** — session_id, stream, offset, length. Citește stdout sau stderr în Base64 până la 16 KiB, octeți exacți și trunchiere.
+- **neurolatch_process_cancel** — session_id, confirm=true. Anulează doar sesiunea proprie, păstrează ieșirea.
+- **neurolatch_process_forget** — session_id, confirm=true. Uită sesiunea terminată din memorie, niciodată fișier.
+
+**0.1.53 - Build 54**
 
 Zece instrumente MCP noi: creare ZIP și USTAR, hash-uri ale membrilor, citire binară pe intervale fără extragere, copiere și modificare binară, ștergere condiționată și directoare goale. Catalogul de dezvoltare crește de la 64 la 74 definiții (4 de citire și 6 de scriere).
 
@@ -105,7 +119,7 @@ Consolidare OAuth: recuperarea fără modificări verifică și autorizarea fina
 
 Build de dezvoltare nedistribuit. Teste Rust Windows: 118 reușite, 6 ignorate, fără eșecuri. Versiunea publică rămâne Build 50. Interfața grafică neschimbată: capturile Build 50 rămân reprezentative; niciun binar Unix nou distribuit.
 
-<!-- development-54:end -->
+<!-- development-55:end -->
 
 ## De ce NeuroLatch?
 

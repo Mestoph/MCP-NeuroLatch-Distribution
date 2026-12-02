@@ -45,10 +45,24 @@ Windows x64: 117 testów Rust zaliczonych, 6 pominiętych, bez błędów. Silnik
 
 <!-- project-status:end -->
 
-<!-- development-54:start -->
-## Rozwój — Build 54 (bez dystrybucji)
+<!-- development-55:start -->
+## Rozwój — Build 55 (bez dystrybucji)
 
 <!-- preview-build:50 -->
+
+Siedem nowych narzędzi MCP nadzoru wewnętrznego: profile, start, lista, stan, wyjście binarne, anulowanie i usunięcie sesji. Katalog rozwojowy rośnie z 74 do 81 definicji. Ograniczenia właściciela są dziedziczone przechodnio.
+
+Tylko lokalne STDIO, profil Full, poprawny obszar i jawne --internal-process-check --internal-process-sessions. Profil system wymaga także --system-info. Osiem zachowanych sesji, 32 próby uruchomienia, maksymalnie 15 sekund i 16 KiB na strumień. Sesje jednej relacji; brak dowolnych poleceń, powłoki, zewnętrznych PID i wejścia interaktywnego. Cofnięcie przy zaobserwowanej zmianie polityki; bez HTTP. Build 50 pozostaje publiczny Windows x64; Build 55 bez dystrybucji.
+
+- **neurolatch_process_profiles** — {}. Dozwolone profile stałe i limity połączenia.
+- **neurolatch_process_start** — profile. Uruchamia proces potomny dla version lub system; nieprzezroczysty ID sesji.
+- **neurolatch_process_list** — {}. Lista własnych sesji bez wyjścia i systemowych PID.
+- **neurolatch_process_status** — session_id. Stan, kod wyjścia i liczniki przechwytywania własnej sesji.
+- **neurolatch_process_output** — session_id, stream, offset, length. Odczytuje stdout lub stderr w Base64 do 16 KiB, dokładne bajty i obcięcie.
+- **neurolatch_process_cancel** — session_id, confirm=true. Anuluje tylko własną sesję, zachowuje wyjście.
+- **neurolatch_process_forget** — session_id, confirm=true. Usuwa zakończoną sesję z pamięci, nigdy pliku.
+
+**0.1.53 - Build 54**
 
 Dziesięć nowych narzędzi MCP: tworzenie ZIP i USTAR, skróty elementów, odczyt zakresów bez rozpakowania, kopiowanie i modyfikacja binarna, warunkowe usuwanie i usuwanie pustych katalogów. Katalog rozwojowy rośnie z 64 do 74 definicji (4 odczytu i 6 zapisu).
 
@@ -105,7 +119,7 @@ Wzmocnienie OAuth: odzyskiwanie bez zmian również sprawdza uprawnienie na koń
 
 Build rozwojowy bez dystrybucji. Testy Rust Windows: 118 zaliczonych, 6 pominiętych, bez błędów. Wydanie publiczne pozostaje Build 50. Interfejs graficzny bez zmian: podglądy Build 50 pozostają reprezentatywne; bez nowej dystrybucji Unix.
 
-<!-- development-54:end -->
+<!-- development-55:end -->
 
 ## Dlaczego NeuroLatch?
 

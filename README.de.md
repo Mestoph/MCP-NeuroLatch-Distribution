@@ -45,10 +45,24 @@ Windows x64: 117 Rust-Tests bestanden, 6 ignoriert, keine Fehler. Engine unter L
 
 <!-- project-status:end -->
 
-<!-- development-54:start -->
-## Entwicklung — Build 54 (nicht veröffentlicht)
+<!-- development-55:start -->
+## Entwicklung — Build 55 (nicht veröffentlicht)
 
 <!-- preview-build:50 -->
+
+Sieben neue MCP-Werkzeuge zur internen Überwachung: Profile, Start, Liste, Status, binäre Ausgabe, Abbruch und Vergessen. Der Entwicklungskatalog wächst von 74 auf 81 Definitionen. Eigentümerbeschränkungen werden transitiv vererbt.
+
+Nur lokales STDIO, Full-Profil, gültiger Arbeitsbereich und explizite --internal-process-check --internal-process-sessions. Profil system erfordert auch --system-info. Acht gespeicherte Sitzungen, 32 Startversuche, maximal 15 Sekunden und 16 KiB je Stream. Sitzungen gehören einer Verbindung; keine beliebigen Befehle, Shell, externe PID oder interaktive Eingabe. Widerruf bei beobachteter Richtlinienänderung; kein HTTP. Build 50 bleibt öffentlich Windows x64; Build 55 nicht veröffentlicht.
+
+- **neurolatch_process_profiles** — {}. Freigegebene feste Profile und Verbindungslimits.
+- **neurolatch_process_start** — profile. Startet Kindprozess für version oder system; undurchsichtige Sitzungs-ID.
+- **neurolatch_process_list** — {}. Listet eigene Sitzungen ohne Ausgabe oder System-PID.
+- **neurolatch_process_status** — session_id. Status, Exitcode und Erfassungszähler einer eigenen Sitzung.
+- **neurolatch_process_output** — session_id, stream, offset, length. Liest stdout oder stderr als Base64 bis 16 KiB, exakte Bytes und Kürzungsstatus.
+- **neurolatch_process_cancel** — session_id, confirm=true. Bricht nur eigene Sitzung ab, behält erfasste Ausgabe.
+- **neurolatch_process_forget** — session_id, confirm=true. Entfernt abgeschlossene Sitzung aus Speicher, keine Datei.
+
+**0.1.53 - Build 54**
 
 Zehn neue MCP-Werkzeuge: ZIP- und USTAR-Erstellung, Eintrags-Hashes, binäre Bereichslesung ohne Extraktion, Binärkopie und -patch, bedingtes Löschen und Entfernen leerer Ordner. Der Entwicklungskatalog wächst von 64 auf 74 Definitionen (4 Lese- und 6 Schreibwerkzeuge).
 
@@ -105,7 +119,7 @@ OAuth-Härtung: Wiederherstellung ohne Änderungen prüft auch am letzten Kontro
 
 Nicht veröffentlichter Entwicklungsbuild. Windows-Rust-Tests: 118 bestanden, 6 ignoriert, keine Fehler. Öffentliche Version bleibt Build 50. Grafische Oberfläche unverändert: Build-50-Vorschauen bleiben repräsentativ; keine neue Unix-Distribution.
 
-<!-- development-54:end -->
+<!-- development-55:end -->
 
 ## Warum NeuroLatch?
 

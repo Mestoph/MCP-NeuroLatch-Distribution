@@ -45,10 +45,24 @@ Windows x64: 117 Rust tests passed, 6 ignored, no failures. Engine tested on Lin
 
 <!-- project-status:end -->
 
-<!-- development-54:start -->
-## Development — Build 54 (not distributed)
+<!-- development-55:start -->
+## Development — Build 55 (not distributed)
 
 <!-- preview-build:50 -->
+
+Seven new MCP internal supervision tools: profiles, start, list, status, binary output, cancel and forget. The development catalogue grows from 74 to 81 definitions. Owner restrictions are now inherited transitively by dependent tools.
+
+Local STDIO only, Full policy, valid workspace and explicit --internal-process-check --internal-process-sessions flags. The system profile also requires --system-info. Eight retained sessions, 32 launch attempts, maximum 15 seconds and 16 KiB per stream. Sessions belong to one connection; no arbitrary command, shell, external PID or interactive input. Revocation occurs on observed policy change; no HTTP access. Build 50 remains the public Windows x64 release; Build 55 is not distributed.
+
+- **neurolatch_process_profiles** — {}. Approved fixed profiles and connection limits.
+- **neurolatch_process_start** — profile. Start the child engine for version or system; opaque session ID.
+- **neurolatch_process_list** — {}. List sessions owned by the connection, without output or system PIDs.
+- **neurolatch_process_status** — session_id. State, exit code and capture counters of an owned session.
+- **neurolatch_process_output** — session_id, stream, offset, length. Read stdout or stderr as Base64, up to 16 KiB, exact bytes and truncation flags.
+- **neurolatch_process_cancel** — session_id, confirm=true. Cancel only an owned session, retain captured output.
+- **neurolatch_process_forget** — session_id, confirm=true. Forget a completed session from memory, never a file.
+
+**0.1.53 - Build 54**
 
 Ten new MCP tools: ZIP and USTAR creation, member hashes, binary range reads without extraction, binary copying and patching, conditional deletion and empty directory removal. The development catalogue grows from 64 to 74 definitions (4 read and 6 write additions).
 
@@ -105,7 +119,7 @@ OAuth hardening: recovery with no changes also checks authorization at the final
 
 Undistributed development build. Windows Rust tests: 118 passed, 6 ignored, no failures. Public release remains Build 50. Graphical interface unchanged: previews labelled Build 50 remain representative; no new Unix binary is distributed.
 
-<!-- development-54:end -->
+<!-- development-55:end -->
 
 ## Why NeuroLatch?
 

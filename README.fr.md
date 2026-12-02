@@ -45,10 +45,24 @@ Windows x64 : 117 tests Rust réussis, 6 ignorés, aucun échec. Moteur testé s
 
 <!-- project-status:end -->
 
-<!-- development-54:start -->
-## Développement — Build 54 (non distribué)
+<!-- development-55:start -->
+## Développement — Build 55 (non distribué)
 
 <!-- preview-build:50 -->
+
+Sept nouveaux outils MCP de supervision interne : profils, démarrage, inventaire, état, sortie binaire, annulation et oubli de session. Le catalogue de développement passe de 74 à 81 définitions. Les restrictions du propriétaire sont désormais héritées transitivement par les outils dépendants.
+
+STDIO local uniquement, profil Full, répertoire valide et options --internal-process-check --internal-process-sessions explicites. Le profil system exige aussi --system-info. Huit sessions conservées, 32 tentatives de lancement, durée maximale 15 secondes et 16 Kio par flux. Les sessions appartiennent à une seule connexion ; aucune commande arbitraire, aucun shell, PID externe ou entrée interactive. La révocation survient lors d'un changement de politique observé ; aucun accès HTTP. Le Build 50 reste la distribution publique Windows x64 ; le Build 55 n'est pas distribué.
+
+- **neurolatch_process_profiles** — {}. Profils fixes autorisés et limites de la connexion.
+- **neurolatch_process_start** — profile. Démarre le moteur enfant pour version ou system ; identifiant opaque de session.
+- **neurolatch_process_list** — {}. Liste les sessions de la connexion sans sortie ni PID système.
+- **neurolatch_process_status** — session_id. État, code de sortie et compteurs de capture d'une session possédée.
+- **neurolatch_process_output** — session_id, stream, offset, length. Lecture Base64 de stdout ou stderr, maximum 16 Kio, octets exacts et indicateurs de troncature.
+- **neurolatch_process_cancel** — session_id, confirm=true. Annule exclusivement une session possédée, conserve la sortie capturée.
+- **neurolatch_process_forget** — session_id, confirm=true. Efface la session terminée de la mémoire, jamais un fichier.
+
+**0.1.53 - Build 54**
 
 Dix nouveaux outils MCP : création d'archives ZIP et USTAR, empreintes des membres, lecture binaire par plages sans extraction, copie et modification binaires, suppression conditionnelle et suppression de répertoires vides. Le catalogue de développement passe de 64 à 74 définitions (4 lectures et 6 écritures supplémentaires).
 
@@ -105,7 +119,7 @@ Renforcement du contrôle OAuth : une récupération sans modification vérifie 
 
 Build de développement non distribué. Tests Rust Windows : 118 réussis, 6 ignorés, aucun échec. La distribution publique reste le Build 50. Interface graphique inchangée : les captures identifiées Build 50 restent représentatives ; aucun nouveau binaire Unix n’est distribué.
 
-<!-- development-54:end -->
+<!-- development-55:end -->
 
 ## Pourquoi NeuroLatch ?
 
