@@ -45,10 +45,25 @@ Windows x64: 117 testów Rust zaliczonych, 6 pominiętych, bez błędów. Silnik
 
 <!-- project-status:end -->
 
-<!-- development-59:start -->
-## Rozwój — Build 59 (bez dystrybucji)
+<!-- development-60:start -->
+## Rozwój — Build 60 (bez dystrybucji)
 
 <!-- preview-build:50 -->
+
+Osiem narzędzi MCP: walidacja CSV, stronicowany odczyt wierszy i odczyt komórek, zamiana komórki, dodawanie i usuwanie wierszy, odcisk i weryfikacja widocznego katalogu. Z 102 do 110 definicji. Prostokątny literalny CSV z przecinkami, podwójnymi cudzysłowami i komórkami wielowierszowymi, bez domyślnego nagłówka i obliczania formuł. Zmiany zachowują pozostałe bajty i kodowanie.
+
+CSV: 4 MiB na dysku, 8192 wiersze, 128 kolumn, 65536 komórek, 16 KiB na komórkę, 64 wiersze na stronę i limit odpowiedzi; SHA-256 dla odczytu celowanego i edycji. Odciski katalogów obejmują widoczne nazwy, foldery i zawartość zwykłych plików, odrzucają częściowe skany i nie są atomowymi migawkami. Programy zewnętrzne Windows mają limit 256 MiB pamięci zadeklarowanej na Job Object, bez limitu CPU i izolacji plików/sieci. Build 50 pozostaje publiczny Windows x64; Build 60 bez dystrybucji.
+
+- **neurolatch_validate_csv** — path, encoding?. Walidacja CSV i wymiary bez wartości.
+- **neurolatch_read_csv_rows** — path, expected_sha256, offset?, limit?, encoding?. Stronicowany odczyt wierszy od indeksu zero.
+- **neurolatch_read_csv_cell** — path, expected_sha256, row, column, encoding?. Odczyt literalnej komórki, indeksy od zera.
+- **neurolatch_replace_csv_cell** — path, expected_sha256, row, column, value, encoding?. Zamiana komórki, zachowanie pozostałych bajtów.
+- **neurolatch_append_csv_row** — path, expected_sha256, json_text, encoding?. Dodanie wiersza z tablicy JSON ciągów znaków.
+- **neurolatch_remove_csv_row** — path, expected_sha256, row, confirm=true, encoding?. Usuń potwierdzony wiersz, nigdy ostatni pozostały.
+- **neurolatch_directory_fingerprint** — path, depth?. Odcisk ograniczonego widocznego spisu; odrzuca częściowe skany.
+- **neurolatch_verify_directory_fingerprint** — path, depth?, expected_sha256. Przelicz widoczny odcisk i porównaj bez zmiany.
+
+**0.1.58 - Build 59**
 
 Pierwsze uruchamianie zatwierdzonych programów zewnętrznych Windows i nowa weryfikacja profilu. Z 101 do 102 definicji. Atomowe przypisanie Job Object przy tworzeniu, start wstrzymany, jawne uchwyty strumieni i zakończenie grupy po anulowaniu, limicie czasu, wyjściu rodzica lub zatrzymaniu silnika.
 
@@ -168,7 +183,7 @@ Wzmocnienie OAuth: odzyskiwanie bez zmian również sprawdza uprawnienie na koń
 
 Build rozwojowy bez dystrybucji. Testy Rust Windows: 118 zaliczonych, 6 pominiętych, bez błędów. Wydanie publiczne pozostaje Build 50. Interfejs graficzny bez zmian: podglądy Build 50 pozostają reprezentatywne; bez nowej dystrybucji Unix.
 
-<!-- development-59:end -->
+<!-- development-60:end -->
 
 ## Dlaczego NeuroLatch?
 

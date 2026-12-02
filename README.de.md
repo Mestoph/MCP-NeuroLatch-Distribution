@@ -45,10 +45,25 @@ Windows x64: 117 Rust-Tests bestanden, 6 ignoriert, keine Fehler. Engine unter L
 
 <!-- project-status:end -->
 
-<!-- development-59:start -->
-## Entwicklung — Build 59 (nicht veröffentlicht)
+<!-- development-60:start -->
+## Entwicklung — Build 60 (nicht veröffentlicht)
 
 <!-- preview-build:50 -->
+
+Acht neue MCP-Werkzeuge: CSV-Prüfung, seitenweises Zeilenlesen, Zelle lesen und ersetzen, Zeile hinzufügen und entfernen, sichtbarer Verzeichnisfingerabdruck und Prüfung. Von 102 auf 110 Definitionen. Rechteckige literale CSV-Tabellen mit Kommas, doppelten Anführungszeichen und mehrzeiligen Zellen, ohne implizite Kopfzeile oder Formelauswertung. Änderungen erhalten übrige Bytes und Kodierung.
+
+CSV: 4 MiB auf Datenträger, 8192 Zeilen, 128 Spalten, 65536 Zellen, 16 KiB je Zelle, 64 Zeilen je Seite und Antwortbudget; SHA-256 für gezielte Zugriffe und Änderungen. Verzeichnisfingerabdrücke umfassen sichtbare Namen, Ordner und reguläre Dateiinhalte, verweigern Teilsuchen und sind keine atomaren Snapshots. Externe Windows-Programme erhalten 256 MiB zugesicherten Speicher je Job Object, keine CPU-Grenze oder Datei-/Netzwerksandbox. Build 50 bleibt öffentlich Windows x64; Build 60 unveröffentlicht.
+
+- **neurolatch_validate_csv** — path, encoding?. Literalen CSV und Maße ohne Werte prüfen.
+- **neurolatch_read_csv_rows** — path, expected_sha256, offset?, limit?, encoding?. Zeilen seitenweise lesen, Index ab null.
+- **neurolatch_read_csv_cell** — path, expected_sha256, row, column, encoding?. Literale Zelle lesen, Indizes ab null.
+- **neurolatch_replace_csv_cell** — path, expected_sha256, row, column, value, encoding?. Eine Zelle ersetzen, übrige Bytes erhalten.
+- **neurolatch_append_csv_row** — path, expected_sha256, json_text, encoding?. Zeile aus JSON-Array von Zeichenketten anhängen.
+- **neurolatch_remove_csv_row** — path, expected_sha256, row, confirm=true, encoding?. Bestätigte Zeile entfernen, nie letzte verbleibende.
+- **neurolatch_directory_fingerprint** — path, depth?. Begrenztes sichtbares Inventar hashen; Teilsuchen ablehnen.
+- **neurolatch_verify_directory_fingerprint** — path, depth?, expected_sha256. Sichtbaren Fingerabdruck neu berechnen und ohne Änderung vergleichen.
+
+**0.1.58 - Build 59**
 
 Erster Start vorab genehmigter externer Windows-Programme und neue Profilprüfung. Von 101 auf 102 Definitionen. Atomare Job-Object-Zuordnung bei Erstellung, suspendierter Start, explizite Standardhandles und Gruppenende bei Abbruch, Zeitlimit, Elternende oder Motorstopp.
 
@@ -168,7 +183,7 @@ OAuth-Härtung: Wiederherstellung ohne Änderungen prüft auch am letzten Kontro
 
 Nicht veröffentlichter Entwicklungsbuild. Windows-Rust-Tests: 118 bestanden, 6 ignoriert, keine Fehler. Öffentliche Version bleibt Build 50. Grafische Oberfläche unverändert: Build-50-Vorschauen bleiben repräsentativ; keine neue Unix-Distribution.
 
-<!-- development-59:end -->
+<!-- development-60:end -->
 
 ## Warum NeuroLatch?
 
