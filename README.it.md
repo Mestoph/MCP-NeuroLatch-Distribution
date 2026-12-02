@@ -45,10 +45,19 @@ Windows x64: 117 test Rust superati, 6 ignorati, nessun errore. Motore testato s
 
 <!-- project-status:end -->
 
-<!-- development-62:start -->
-## Sviluppo - Build 62 (non distribuita)
+<!-- development-63:start -->
+## Sviluppo - Build 63 (non distribuita)
 
 <!-- preview-build:50 -->
+
+Due nuovi strumenti JSON Lines portano il catalogo a 120 definizioni: sostituzione e rimozione tramite JSON Pointer RFC 6901.
+
+SHA-256 originale richiesto, codifica preservata, rimozione confermata e rimozione della radice vietata. Build 50 resta pubblico.
+
+- **neurolatch_replace_jsonl_pointer** — path, expected_sha256, record, pointer, json_text, encoding?. Sostituire un valore mirato.
+- **neurolatch_remove_jsonl_pointer** — path, expected_sha256, record, pointer, confirm=true, encoding?. Rimuovere un membro o elemento dopo conferma.
+
+**0.1.61 - Build 62**
 
 Due strumenti JSON Lines, 118 definizioni: lettura JSON Pointer RFC 6901 e inserimento prima di un record.
 
@@ -205,7 +214,7 @@ Rafforzamento OAuth: il recupero senza modifiche controlla anche l’autorizzazi
 
 Build di sviluppo non distribuita. Test Rust Windows: 118 superati, 6 ignorati, nessun errore. La versione pubblica resta Build 50. Interfaccia grafica invariata: le anteprime Build 50 restano rappresentative; nessun nuovo binario Unix distribuito.
 
-<!-- development-62:end -->
+<!-- development-63:end -->
 
 ## Perché NeuroLatch?
 
