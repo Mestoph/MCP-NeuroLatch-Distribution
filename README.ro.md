@@ -45,10 +45,21 @@ Windows x64: 117 teste Rust reușite, 6 ignorate, fără eșecuri. Motor testat 
 
 <!-- project-status:end -->
 
-<!-- development-67:start -->
-## Dezvoltare - Build 67 (nedistribuit)
+<!-- development-68:start -->
+## Dezvoltare - Build 68 (nedistribuit)
 
 <!-- preview-build:50 -->
+
+Patru instrumente noi de integritate extind catalogul la 140 de definiții MCP.
+
+Doar citire: hash-uri de intervale, manifeste de maximum 16 fișiere și verificare ZIP/USTAR fără extragere. 130 teste Rust și 46 de refuzuri HTTP reușite. Build 50 rămâne public.
+
+- **neurolatch_hash_file_range** — path, expected_sha256, offset, length. Calculează SHA-256 pentru un interval exact.
+- **neurolatch_create_sha256_manifest** — paths. Generează un manifest sortat fără scriere.
+- **neurolatch_verify_zip_members** — path, expected_sha256, json_text. Verifică hash-urile membrilor ZIP fără extragere.
+- **neurolatch_verify_tar_members** — path, expected_sha256, json_text. Verifică hash-urile membrilor USTAR fără extragere.
+
+**0.1.66 - Build 67**
 
 Patru instrumente de comparare a conținutului, verificare în lot și sincronizare extind catalogul la 136 de definiții.
 
@@ -258,7 +269,7 @@ Consolidare OAuth: recuperarea fără modificări verifică și autorizarea fina
 
 Build de dezvoltare nedistribuit. Teste Rust Windows: 118 reușite, 6 ignorate, fără eșecuri. Versiunea publică rămâne Build 50. Interfața grafică neschimbată: capturile Build 50 rămân reprezentative; niciun binar Unix nou distribuit.
 
-<!-- development-67:end -->
+<!-- development-68:end -->
 
 ## De ce NeuroLatch?
 

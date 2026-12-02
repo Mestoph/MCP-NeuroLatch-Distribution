@@ -45,10 +45,21 @@ Windows x64: 117 Rust tests passed, 6 ignored, no failures. Engine tested on Lin
 
 <!-- project-status:end -->
 
-<!-- development-67:start -->
-## Development - Build 67 (not distributed)
+<!-- development-68:start -->
+## Development - Build 68 (not distributed)
 
 <!-- preview-build:50 -->
+
+Four new integrity tools bring the catalogue to 140 MCP definitions.
+
+Read-only: range hashes, manifests of up to 16 files and ZIP/USTAR verification without extraction. 130 Rust tests and 46 HTTP denials passed. Build 50 remains public.
+
+- **neurolatch_hash_file_range** — path, expected_sha256, offset, length. Hash an exact byte range.
+- **neurolatch_create_sha256_manifest** — paths. Generate a sorted manifest without writing.
+- **neurolatch_verify_zip_members** — path, expected_sha256, json_text. Verify ZIP member hashes without extraction.
+- **neurolatch_verify_tar_members** — path, expected_sha256, json_text. Verify USTAR member hashes without extraction.
+
+**0.1.66 - Build 67**
 
 Four content comparison, batch verification and synchronization tools bring the catalogue to 136 definitions.
 
@@ -258,7 +269,7 @@ OAuth hardening: recovery with no changes also checks authorization at the final
 
 Undistributed development build. Windows Rust tests: 118 passed, 6 ignored, no failures. Public release remains Build 50. Graphical interface unchanged: previews labelled Build 50 remain representative; no new Unix binary is distributed.
 
-<!-- development-67:end -->
+<!-- development-68:end -->
 
 ## Why NeuroLatch?
 
