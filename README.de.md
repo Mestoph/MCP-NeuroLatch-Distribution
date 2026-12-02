@@ -45,10 +45,27 @@ Windows x64: 117 Rust-Tests bestanden, 6 ignoriert, keine Fehler. Engine unter L
 
 <!-- project-status:end -->
 
-<!-- development-52:start -->
-## Entwicklung — Build 52 (nicht veröffentlicht)
+<!-- development-53:start -->
+## Entwicklung — Build 53 (nicht veröffentlicht)
 
 <!-- preview-build:50 -->
+
+Zehn zusätzliche MCP-Werkzeuge: reguläre Ausdrücke in Dateien und Bäumen, Platzhalter, Sammellesen und Metadaten, Ordner-Hashes, Synchronisationsplan, Trefferzählung und zwei bedingte Editoren. Der Entwicklungskatalog wächst von 54 auf 64 Definitionen (8 Lese- und 2 Schreibwerkzeuge).
+
+Suchen sind begrenzt; der Synchronisationsplan ist unverbindlich und enthält bei unvollständiger Traversierung keine Aktionen. Ausgeschlossene Dateien fehlen. Mehrere Fragmente werden vor einem bedingten Ersatz validiert; Schreiben erfordert SHA-256 und bewahrt Kodierung. Keine automatische Ausführung oder garantierte Isolation von externen Prozessen. Build 50 bleibt die öffentliche Windows-x64-Version; Build 53 nicht veröffentlicht.
+
+- **neurolatch_search_file_regex** — path, query, encoding?. Regex pro Zeile ohne Zeilenende; maximal 128 Treffer und 64 KiB Text.
+- **neurolatch_search_workspace_regex** — path, query, depth?. Regex im sichtbaren Baum, 16 MiB Lesebudget, Teilergebnisse markiert.
+- **neurolatch_glob_files** — path, query, depth?. Dateinamensmuster * und ?, mit Groß-/Kleinschreibung.
+- **neurolatch_batch_file_info** — paths[]. Metadaten für 1 bis 16 verschiedene Dateien; alle zugänglich.
+- **neurolatch_batch_read_files** — paths[], encoding?. 1–16 Texte, zusammen 64 KiB; gesamter Aufruf scheitert bei Ablehnung.
+- **neurolatch_directory_hashes** — path, depth?. Sichtbares Inventar mit SHA-256, 4 MiB je Datei und 16 MiB gesamt; Teilstatus.
+- **neurolatch_plan_directory_sync** — path, destination, depth?. Unverbindlicher Plan sichtbarer Unterschiede, Konflikte und Kopierkandidaten; keine Ausführung.
+- **neurolatch_count_file_occurrences** — path, query, encoding?. Literale Zählung ohne Überlappung oder Textausgabe, Groß-/Kleinschreibung.
+- **neurolatch_edit_file_fragments** — path, expected_sha256, edits[{old_text, content}], encoding?. 1–16 eindeutige disjunkte Originalfragmente, ein bedingter Ersatz, 256 KiB.
+- **neurolatch_replace_all_file_text** — path, expected_sha256, query, content, expected_count, encoding?. Literaler Ersatz nur bei passender SHA-256 und exakter Anzahl (1–4096).
+
+**0.1.51 - Build 52**
 
 Zehn neue MCP-Werkzeuge: Textstatistik, Zeilenlesen, Zeilensuche, Datei- und Ordnervergleich, Erweiterungsübersicht, Duplikatsuche, Text voranstellen oder anhängen und Zeilen ersetzen. Der Entwicklungskatalog wächst von 44 auf 54 Definitionen: sieben Lese- und drei Schreibwerkzeuge.
 
@@ -71,7 +88,7 @@ OAuth-Härtung: Wiederherstellung ohne Änderungen prüft auch am letzten Kontro
 
 Nicht veröffentlichter Entwicklungsbuild. Windows-Rust-Tests: 118 bestanden, 6 ignoriert, keine Fehler. Öffentliche Version bleibt Build 50. Grafische Oberfläche unverändert: Build-50-Vorschauen bleiben repräsentativ; keine neue Unix-Distribution.
 
-<!-- development-52:end -->
+<!-- development-53:end -->
 
 ## Warum NeuroLatch?
 

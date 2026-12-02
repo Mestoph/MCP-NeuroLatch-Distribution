@@ -45,10 +45,27 @@ Windows x64: 117 testów Rust zaliczonych, 6 pominiętych, bez błędów. Silnik
 
 <!-- project-status:end -->
 
-<!-- development-52:start -->
-## Rozwój — Build 52 (bez dystrybucji)
+<!-- development-53:start -->
+## Rozwój — Build 53 (bez dystrybucji)
 
 <!-- preview-build:50 -->
+
+Dziesięć dodatkowych narzędzi MCP: wyrażenia regularne w plikach i drzewach, wzorce nazw, odczyt grupowy i metadane, skróty katalogów, plan synchronizacji, zliczanie i dwa edytory warunkowe. Katalog rozwojowy rośnie z 54 do 64 definicji (8 odczytu i 2 zapisu).
+
+Wyszukiwanie jest ograniczone; plan ma charakter informacyjny i nie zwraca operacji przy niepełnym przebiegu. Wykluczone pliki nie są reprezentowane. Edycja wielu fragmentów sprawdza wszystkie dopasowania przed jedną warunkową zamianą; zapis wymaga SHA-256 i zachowuje kodowanie. Bez automatycznego wykonania ani gwarantowanej izolacji od procesów zewnętrznych. Build 50 pozostaje publicznym wydaniem Windows x64; Build 53 bez dystrybucji.
+
+- **neurolatch_search_file_regex** — path, query, encoding?. Regex dla wiersza bez terminatorów; do 128 wyników i 64 KiB tekstu.
+- **neurolatch_search_workspace_regex** — path, query, depth?. Regex w widocznym drzewie, budżet 16 MiB, wyniki częściowe oznaczone.
+- **neurolatch_glob_files** — path, query, depth?. Wzorce nazw * i ?, z uwzględnieniem wielkości liter.
+- **neurolatch_batch_file_info** — paths[]. Metadane 1–16 różnych plików; wszystkie dostępne.
+- **neurolatch_batch_read_files** — paths[], encoding?. Odczyt 1–16 tekstów, łącznie 64 KiB; pełny błąd przy odmowie.
+- **neurolatch_directory_hashes** — path, depth?. Widoczny spis z SHA-256, 4 MiB na plik i 16 MiB łącznie; wskaźnik częściowy.
+- **neurolatch_plan_directory_sync** — path, destination, depth?. Plan informacyjny widocznych różnic, konfliktów i kandydatów do kopii; bez wykonania.
+- **neurolatch_count_file_occurrences** — path, query, encoding?. Zliczanie literalne z uwzględnieniem wielkości liter, bez nakładania ani tekstu.
+- **neurolatch_edit_file_fragments** — path, expected_sha256, edits[{old_text, content}], encoding?. 1–16 unikatowych rozłącznych fragmentów, jedna warunkowa zamiana, 256 KiB.
+- **neurolatch_replace_all_file_text** — path, expected_sha256, query, content, expected_count, encoding?. Zamiana literalna tylko przy zgodności SHA-256 i dokładnej liczby (1–4096).
+
+**0.1.51 - Build 52**
 
 Dziesięć nowych narzędzi MCP: statystyki, odczyt i wyszukiwanie wierszy, porównanie plików i katalogów, podsumowanie rozszerzeń, duplikaty, dopisywanie tekstu na początku lub końcu i zamiana wierszy. Katalog rozwojowy rośnie z 44 do 54 definicji: siedem odczytu i trzy zapisu.
 
@@ -71,7 +88,7 @@ Wzmocnienie OAuth: odzyskiwanie bez zmian również sprawdza uprawnienie na koń
 
 Build rozwojowy bez dystrybucji. Testy Rust Windows: 118 zaliczonych, 6 pominiętych, bez błędów. Wydanie publiczne pozostaje Build 50. Interfejs graficzny bez zmian: podglądy Build 50 pozostają reprezentatywne; bez nowej dystrybucji Unix.
 
-<!-- development-52:end -->
+<!-- development-53:end -->
 
 ## Dlaczego NeuroLatch?
 

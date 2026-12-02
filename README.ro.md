@@ -45,10 +45,27 @@ Windows x64: 117 teste Rust reușite, 6 ignorate, fără eșecuri. Motor testat 
 
 <!-- project-status:end -->
 
-<!-- development-52:start -->
-## Dezvoltare — Build 52 (nedistribuit)
+<!-- development-53:start -->
+## Dezvoltare — Build 53 (nedistribuit)
 
 <!-- preview-build:50 -->
+
+Zece instrumente MCP suplimentare: expresii regulate în fișiere și arbori, metacaractere, citire și metadate grupate, hash-uri de directoare, plan de sincronizare, numărare și două editoare condiționale. Catalogul de dezvoltare crește de la 54 la 64 definiții (8 de citire și 2 de scriere).
+
+Căutările sunt limitate; planul este consultativ și nu returnează operații dacă parcurgerea este incompletă. Fișierele excluse nu sunt reprezentate. Editarea multiplă validează toate potrivirile înainte de o înlocuire condiționată; scrierea necesită SHA-256 original și păstrează codarea. Fără execuție automată sau izolare garantată față de procese externe. Build 50 rămâne versiunea publică Windows x64; Build 53 nedistribuit.
+
+- **neurolatch_search_file_regex** — path, query, encoding?. Regex pe linie fără terminatori; maximum 128 rezultate și 64 KiB.
+- **neurolatch_search_workspace_regex** — path, query, depth?. Regex în arbore vizibil, 16 MiB citire, rezultate parțiale marcate.
+- **neurolatch_glob_files** — path, query, depth?. Modele de nume * și ?, sensibile la majuscule.
+- **neurolatch_batch_file_info** — paths[]. Metadate pentru 1–16 fișiere distincte, toate accesibile.
+- **neurolatch_batch_read_files** — paths[], encoding?. Citește 1–16 texte, 64 KiB cumulat; apelul eșuează la refuz.
+- **neurolatch_directory_hashes** — path, depth?. Inventar vizibil cu SHA-256, 4 MiB per fișier și 16 MiB total; indicator parțial.
+- **neurolatch_plan_directory_sync** — path, destination, depth?. Plan consultativ al diferențelor vizibile, conflictelor și candidaților la copiere; fără execuție.
+- **neurolatch_count_file_occurrences** — path, query, encoding?. Numărare literală sensibilă la majuscule, fără suprapunere sau text.
+- **neurolatch_edit_file_fragments** — path, expected_sha256, edits[{old_text, content}], encoding?. 1–16 fragmente originale unice și disjuncte, o înlocuire condiționată, 256 KiB.
+- **neurolatch_replace_all_file_text** — path, expected_sha256, query, content, expected_count, encoding?. Înlocuire literală doar dacă SHA-256 și numărul exact (1–4096) coincid.
+
+**0.1.51 - Build 52**
 
 Zece instrumente MCP noi: statistici, citire și căutare pe linii, comparare fișiere și directoare, rezumat pe extensii, duplicate, adăugare text la început sau sfârșit și înlocuire linii. Catalogul de dezvoltare crește de la 44 la 54 definiții: șapte de citire și trei de scriere.
 
@@ -71,7 +88,7 @@ Consolidare OAuth: recuperarea fără modificări verifică și autorizarea fina
 
 Build de dezvoltare nedistribuit. Teste Rust Windows: 118 reușite, 6 ignorate, fără eșecuri. Versiunea publică rămâne Build 50. Interfața grafică neschimbată: capturile Build 50 rămân reprezentative; niciun binar Unix nou distribuit.
 
-<!-- development-52:end -->
+<!-- development-53:end -->
 
 ## De ce NeuroLatch?
 
