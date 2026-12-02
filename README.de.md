@@ -45,10 +45,18 @@ Windows x64: 117 Rust-Tests bestanden, 6 ignoriert, keine Fehler. Engine unter L
 
 <!-- project-status:end -->
 
-<!-- development-58:start -->
-## Entwicklung — Build 58 (nicht veröffentlicht)
+<!-- development-59:start -->
+## Entwicklung — Build 59 (nicht veröffentlicht)
 
 <!-- preview-build:50 -->
+
+Erster Start vorab genehmigter externer Windows-Programme und neue Profilprüfung. Von 101 auf 102 Definitionen. Atomare Job-Object-Zuordnung bei Erstellung, suspendierter Start, explizite Standardhandles und Gruppenende bei Abbruch, Zeitlimit, Elternende oder Motorstopp.
+
+Nur lokales Full-STDIO, zusätzliche Einwilligung --approved-external-processes und SHA-256-gepinntes Manifest. Private EXE in process-programs bis 64 MiB, SHA-256 vor Start, maximal 16 feste Argumente. Keine MCP-Pfade, Argumente oder PIDs, keine Shellinterpretation, kein HTTP. Acht aktive Prozesse je Job Object; bestehende Zeit- und Ausgabelimits. EXE und Abhängigkeiten müssen vertrauenswürdig sein: keine Datei- oder Netzwerksandbox. Externe Ausführung auf anderen OS abgelehnt. Build 50 bleibt öffentlich Windows x64; Build 59 unveröffentlicht.
+
+- **neurolatch_process_profile_verify** — profile. Freigegebenes Profil ohne Start prüfen; Hash externer Windows-EXE.
+
+**0.1.57 - Build 58**
 
 Vier neue MCP-Werkzeuge: Profildetails, begrenztes Warten, Sammelabbruch und Vergessen abgeschlossener Sitzungen. Von 97 auf 101 Definitionen. Der Eigentümer konfiguriert interne Profile in process-profiles.json neben den lokalen Einstellungen.
 
@@ -160,7 +168,7 @@ OAuth-Härtung: Wiederherstellung ohne Änderungen prüft auch am letzten Kontro
 
 Nicht veröffentlichter Entwicklungsbuild. Windows-Rust-Tests: 118 bestanden, 6 ignoriert, keine Fehler. Öffentliche Version bleibt Build 50. Grafische Oberfläche unverändert: Build-50-Vorschauen bleiben repräsentativ; keine neue Unix-Distribution.
 
-<!-- development-58:end -->
+<!-- development-59:end -->
 
 ## Warum NeuroLatch?
 

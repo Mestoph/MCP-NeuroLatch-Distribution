@@ -45,10 +45,18 @@ Windows x64: 117 Rust-tests geslaagd, 6 overgeslagen, geen fouten. Engine getest
 
 <!-- project-status:end -->
 
-<!-- development-58:start -->
-## Ontwikkeling — Build 58 (niet verspreid)
+<!-- development-59:start -->
+## Ontwikkeling — Build 59 (niet verspreid)
 
 <!-- preview-build:50 -->
+
+Eerste start van vooraf goedgekeurde externe Windows-programma's en nieuwe profielcontrole. Van 101 naar 102 definities. Atomische Job Object-toewijzing bij aanmaak, geschorste start, expliciete standaardhandles en groepsbeëindiging bij annulering, timeout, ouderexit of motorstop.
+
+Alleen lokaal Full STDIO, extra toestemming --approved-external-processes en SHA-256-vastgezet manifest. Privé-EXE in process-programs, maximaal 64 MiB, SHA-256 voor start, maximaal 16 vaste argumenten. Geen MCP-pad, argument of PID, geen shellinterpretatie of HTTP. Acht actieve processen per Job Object; bestaande tijd- en uitvoerlimieten. Vertrouw EXE en afhankelijkheden: geen bestands- of netwerksandbox. Externe uitvoering geweigerd op andere OS'en. Build 50 blijft openbaar Windows x64; Build 59 niet verspreid.
+
+- **neurolatch_process_profile_verify** — profile. Controleer toegestaan profiel zonder start; hash externe Windows-EXE.
+
+**0.1.57 - Build 58**
 
 Vier nieuwe MCP-tools: profieldetails, begrensd wachten, groepsannulering en vergeten van voltooide sessies. Van 97 naar 101 definities. De eigenaar kan interne profielen configureren in process-profiles.json naast de lokale instellingen.
 
@@ -160,7 +168,7 @@ OAuth-versterking: herstel zonder wijzigingen controleert ook bij de laatste sta
 
 Niet verspreide ontwikkelbuild. Windows Rust-tests: 118 geslaagd, 6 overgeslagen, geen fouten. Openbare release blijft Build 50. Grafische interface ongewijzigd: previews met Build 50 blijven representatief; geen nieuwe Unix-binary verspreid.
 
-<!-- development-58:end -->
+<!-- development-59:end -->
 
 ## Waarom NeuroLatch?
 

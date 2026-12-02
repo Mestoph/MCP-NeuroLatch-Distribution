@@ -45,10 +45,18 @@ Windows x64: 117 pruebas Rust correctas, 6 omitidas, sin fallos. Motor probado e
 
 <!-- project-status:end -->
 
-<!-- development-58:start -->
-## Desarrollo — Build 58 (no distribuido)
+<!-- development-59:start -->
+## Desarrollo — Build 59 (no distribuido)
 
 <!-- preview-build:50 -->
+
+Primer lanzamiento de programas externos preaprobados en Windows y nueva verificación de perfil. De 101 a 102 definiciones. Asociación atómica Job Object al crear, inicio suspendido, herencia explícita de flujos y fin del grupo por cancelación, tiempo, salida del padre o parada del motor.
+
+Solo STDIO Full local, consentimiento adicional --approved-external-processes y manifiesto fijado SHA-256. EXE privado en process-programs hasta 64 MiB, SHA-256 antes de lanzar, hasta 16 argumentos fijos. Sin ruta, argumento ni PID de MCP, sin interpretación shell ni HTTP. Ocho procesos activos por Job Object; límites existentes de tiempo y captura. Confiar en EXE y dependencias: sin aislamiento de archivos o red. Ejecución externa rechazada en otros SO. Build 50 sigue público Windows x64; Build 59 no distribuido.
+
+- **neurolatch_process_profile_verify** — profile. Verifica perfil autorizado sin lanzar; hash de EXE externo Windows.
+
+**0.1.57 - Build 58**
 
 Cuatro herramientas MCP nuevas: detalles de perfil, espera limitada, cancelación agrupada y olvido de sesiones terminadas. De 97 a 101 definiciones. El propietario configura perfiles internos en process-profiles.json junto a la configuración local.
 
@@ -160,7 +168,7 @@ Refuerzo OAuth: la recuperación sin cambios comprueba también la autorización
 
 Build de desarrollo no distribuido. Pruebas Rust Windows: 118 correctas, 6 omitidas, sin fallos. La versión pública sigue siendo Build 50. Interfaz gráfica sin cambios: las capturas Build 50 siguen siendo representativas; no se distribuye ningún binario Unix nuevo.
 
-<!-- development-58:end -->
+<!-- development-59:end -->
 
 ## ¿Por qué NeuroLatch?
 

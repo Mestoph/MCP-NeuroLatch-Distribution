@@ -45,10 +45,18 @@ Windows x64 : 117 tests Rust réussis, 6 ignorés, aucun échec. Moteur testé s
 
 <!-- project-status:end -->
 
-<!-- development-58:start -->
-## Développement — Build 58 (non distribué)
+<!-- development-59:start -->
+## Développement — Build 59 (non distribué)
 
 <!-- preview-build:50 -->
+
+Premier lancement de programmes externes préapprouvés sous Windows et nouvel outil de vérification de profil. Le catalogue passe de 101 à 102 définitions. Job Object associé atomiquement à la création, lancement suspendu, héritage limité aux flux standard, arrêt du groupe sur annulation, expiration, sortie du parent ou arrêt du moteur.
+
+STDIO Full local uniquement, consentement supplémentaire --approved-external-processes et manifeste épinglé SHA-256. EXE privé dans process-programs, 64 Mio maximum, SHA-256 vérifié avant lancement, 16 arguments fixes au maximum. Aucun chemin, argument ou PID fourni par MCP, aucune interprétation shell, pas de HTTP. Huit processus actifs maximum par Job Object ; limites existantes de durée et de capture. Le propriétaire doit faire confiance à l'EXE et ses dépendances : aucun bac à sable de fichiers ou réseau. Exécution externe refusée sur les autres OS. Build 50 reste public Windows x64 ; Build 59 non distribué.
+
+- **neurolatch_process_profile_verify** — profile. Vérifie un profil autorisé sans lancement ; empreinte de l'EXE externe Windows.
+
+**0.1.57 - Build 58**
 
 Quatre nouveaux outils MCP : détails d'un profil, attente bornée, annulation groupée et oubli des sessions terminées. Le catalogue passe de 97 à 101 définitions. Les profils internes sont désormais configurables par le propriétaire dans process-profiles.json à côté de la configuration locale.
 
@@ -160,7 +168,7 @@ Renforcement du contrôle OAuth : une récupération sans modification vérifie 
 
 Build de développement non distribué. Tests Rust Windows : 118 réussis, 6 ignorés, aucun échec. La distribution publique reste le Build 50. Interface graphique inchangée : les captures identifiées Build 50 restent représentatives ; aucun nouveau binaire Unix n’est distribué.
 
-<!-- development-58:end -->
+<!-- development-59:end -->
 
 ## Pourquoi NeuroLatch ?
 
