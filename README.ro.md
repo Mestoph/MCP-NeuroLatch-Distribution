@@ -45,10 +45,19 @@ Windows x64: 117 teste Rust reușite, 6 ignorate, fără eșecuri. Motor testat 
 
 <!-- project-status:end -->
 
-<!-- development-61:start -->
-## Dezvoltare — Build 61 (nedistribuit)
+<!-- development-62:start -->
+## Dezvoltare - Build 62 (nedistribuit)
 
 <!-- preview-build:50 -->
+
+Două instrumente JSON Lines, 118 definiții: citire JSON Pointer RFC 6901 și inserare înaintea unei înregistrări.
+
+SHA-256 original necesar, permisiuni păstrate. Testele STDIO Windows si 24 refuzuri HTTP au trecut. Build 50 rămâne public.
+
+- **neurolatch_read_jsonl_pointer** — path, expected_sha256, record, pointer, encoding?. Citește valoarea JSON exactă.
+- **neurolatch_insert_jsonl_record** — path, expected_sha256, record, json_text, encoding?. Inserează înaintea unei înregistrări.
+
+**0.1.60 - Build 61**
 
 Șase instrumente JSON Lines: validare, listare paginată de metadate, citire, înlocuire, adăugare și eliminare înregistrări. De la 110 la 116 definiții. O valoare JSON strictă per linie fizică, fără chei duplicate sau linii goale, păstrând lexemele numerice și codarea.
 
@@ -196,7 +205,7 @@ Consolidare OAuth: recuperarea fără modificări verifică și autorizarea fina
 
 Build de dezvoltare nedistribuit. Teste Rust Windows: 118 reușite, 6 ignorate, fără eșecuri. Versiunea publică rămâne Build 50. Interfața grafică neschimbată: capturile Build 50 rămân reprezentative; niciun binar Unix nou distribuit.
 
-<!-- development-61:end -->
+<!-- development-62:end -->
 
 ## De ce NeuroLatch?
 
