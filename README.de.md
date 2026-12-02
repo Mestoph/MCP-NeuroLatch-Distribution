@@ -45,10 +45,21 @@ Windows x64: 117 Rust-Tests bestanden, 6 ignoriert, keine Fehler. Engine unter L
 
 <!-- project-status:end -->
 
-<!-- development-63:start -->
-## Entwicklung - Build 63 (nicht veröffentlicht)
+<!-- development-64:start -->
+## Entwicklung - Build 64 (nicht veröffentlicht)
 
 <!-- preview-build:50 -->
+
+Vier CSV-Werkzeuge erweitern den Katalog auf 124 Definitionen: Spalten lesen, exakt suchen, Zeilen einfügen und ersetzen.
+
+Originale SHA-256 erforderlich, begrenzte Seitennavigation, Breite und Kodierung bleiben erhalten. Zellen bleiben literal, ohne Formelauswertung. Build 50 bleibt öffentlich.
+
+- **neurolatch_read_csv_column** — path, expected_sha256, column, offset?, limit?, encoding?. Spalte seitenweise lesen.
+- **neurolatch_search_csv_rows** — path, expected_sha256, column, value, offset?, limit?, encoding?. Zeilenindizes nach exaktem Wert finden.
+- **neurolatch_insert_csv_row** — path, expected_sha256, row, json_text, encoding?. Vor vorhandener Zeile einfügen.
+- **neurolatch_replace_csv_row** — path, expected_sha256, row, json_text, encoding?. Ganze Zeile ersetzen.
+
+**0.1.62 - Build 63**
 
 Zwei neue JSON-Lines-Werkzeuge erweitern den Katalog auf 120 Definitionen: gezieltes Ersetzen und Entfernen per RFC 6901 JSON Pointer.
 
@@ -214,7 +225,7 @@ OAuth-Härtung: Wiederherstellung ohne Änderungen prüft auch am letzten Kontro
 
 Nicht veröffentlichter Entwicklungsbuild. Windows-Rust-Tests: 118 bestanden, 6 ignoriert, keine Fehler. Öffentliche Version bleibt Build 50. Grafische Oberfläche unverändert: Build-50-Vorschauen bleiben repräsentativ; keine neue Unix-Distribution.
 
-<!-- development-63:end -->
+<!-- development-64:end -->
 
 ## Warum NeuroLatch?
 

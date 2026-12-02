@@ -45,10 +45,21 @@ Windows x64: 117 teste Rust reușite, 6 ignorate, fără eșecuri. Motor testat 
 
 <!-- project-status:end -->
 
-<!-- development-63:start -->
-## Dezvoltare - Build 63 (nedistribuit)
+<!-- development-64:start -->
+## Dezvoltare - Build 64 (nedistribuit)
 
 <!-- preview-build:50 -->
+
+Patru instrumente CSV extind catalogul la 124 de definiții: citirea coloanelor, căutare exactă, inserarea și înlocuirea rândurilor.
+
+SHA-256 original obligatoriu, paginare limitată, lățime și codificare păstrate. Celule literale, fără evaluarea formulelor. Build 50 rămâne public.
+
+- **neurolatch_read_csv_column** — path, expected_sha256, column, offset?, limit?, encoding?. Citește o coloană paginat.
+- **neurolatch_search_csv_rows** — path, expected_sha256, column, value, offset?, limit?, encoding?. Găsește indicii rândurilor după valoarea exactă.
+- **neurolatch_insert_csv_row** — path, expected_sha256, row, json_text, encoding?. Inserează înaintea unui rând existent.
+- **neurolatch_replace_csv_row** — path, expected_sha256, row, json_text, encoding?. Înlocuiește un rând complet.
+
+**0.1.62 - Build 63**
 
 Două instrumente JSON Lines extind catalogul la 120 de definiții: înlocuire și eliminare prin JSON Pointer RFC 6901.
 
@@ -214,7 +225,7 @@ Consolidare OAuth: recuperarea fără modificări verifică și autorizarea fina
 
 Build de dezvoltare nedistribuit. Teste Rust Windows: 118 reușite, 6 ignorate, fără eșecuri. Versiunea publică rămâne Build 50. Interfața grafică neschimbată: capturile Build 50 rămân reprezentative; niciun binar Unix nou distribuit.
 
-<!-- development-63:end -->
+<!-- development-64:end -->
 
 ## De ce NeuroLatch?
 
