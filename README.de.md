@@ -45,10 +45,21 @@ Windows x64: 117 Rust-Tests bestanden, 6 ignoriert, keine Fehler. Engine unter L
 
 <!-- project-status:end -->
 
-<!-- development-65:start -->
-## Entwicklung - Build 65 (nicht veröffentlicht)
+<!-- development-66:start -->
+## Entwicklung - Build 66 (nicht veröffentlicht)
 
 <!-- preview-build:50 -->
+
+Vier transaktionale CSV- und JSON-Lines-Werkzeuge erweitern den Katalog auf 132 Definitionen: Stapelvorschau und Anwendung je Format.
+
+Bis zu 32 sequenzielle Operationen, ursprüngliche SHA-256 erforderlich, erhaltene Kodierung und ein bedingter Schreibvorgang. STDIO-Tests und 38 HTTP-Ablehnungen bestanden. Build 50 bleibt öffentlich.
+
+- **neurolatch_preview_csv_edits** — path, expected_sha256, json_text, encoding?. CSV-Stapel ohne Schreiben simulieren.
+- **neurolatch_apply_csv_edits** — path, expected_sha256, json_text, confirm, encoding?. Validierten CSV-Stapel mit einem bestätigten bedingten Schreibvorgang anwenden.
+- **neurolatch_preview_jsonl_edits** — path, expected_sha256, json_text, encoding?. JSON Lines-Stapel ohne Schreiben simulieren.
+- **neurolatch_apply_jsonl_edits** — path, expected_sha256, json_text, confirm, encoding?. Validierten JSON Lines-Stapel mit einem bestätigten bedingten Schreibvorgang anwenden.
+
+**0.1.64 - Build 65**
 
 Vier JSON-Stapelwerkzeuge erweitern den Katalog auf 128 Definitionen: Lesen, Prüfen, Vorschau und Änderungen anwenden.
 
@@ -236,7 +247,7 @@ OAuth-Härtung: Wiederherstellung ohne Änderungen prüft auch am letzten Kontro
 
 Nicht veröffentlichter Entwicklungsbuild. Windows-Rust-Tests: 118 bestanden, 6 ignoriert, keine Fehler. Öffentliche Version bleibt Build 50. Grafische Oberfläche unverändert: Build-50-Vorschauen bleiben repräsentativ; keine neue Unix-Distribution.
 
-<!-- development-65:end -->
+<!-- development-66:end -->
 
 ## Warum NeuroLatch?
 

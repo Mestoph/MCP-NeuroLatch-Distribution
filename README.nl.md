@@ -45,10 +45,21 @@ Windows x64: 117 Rust-tests geslaagd, 6 overgeslagen, geen fouten. Engine getest
 
 <!-- project-status:end -->
 
-<!-- development-65:start -->
-## Ontwikkeling - Build 65 (niet verspreid)
+<!-- development-66:start -->
+## Ontwikkeling - Build 66 (niet verspreid)
 
 <!-- preview-build:50 -->
+
+Vier transactionele CSV- en JSON Lines-tools brengen de catalogus op 132 definities: batches voorvertonen en toepassen per formaat.
+
+Tot 32 opeenvolgende bewerkingen, originele SHA-256 vereist, behouden codering en één voorwaardelijke schrijfactie. STDIO-tests en 38 HTTP-weigeringen geslaagd. Build 50 blijft openbaar.
+
+- **neurolatch_preview_csv_edits** — path, expected_sha256, json_text, encoding?. Simuleer een CSV-batch zonder schrijven.
+- **neurolatch_apply_csv_edits** — path, expected_sha256, json_text, confirm, encoding?. Pas een gevalideerde CSV-batch toe met één bevestigde voorwaardelijke schrijfactie.
+- **neurolatch_preview_jsonl_edits** — path, expected_sha256, json_text, encoding?. Simuleer een JSON Lines-batch zonder schrijven.
+- **neurolatch_apply_jsonl_edits** — path, expected_sha256, json_text, confirm, encoding?. Pas een gevalideerde JSON Lines-batch toe met één bevestigde voorwaardelijke schrijfactie.
+
+**0.1.64 - Build 65**
 
 Vier JSON-batchtools brengen de catalogus op 128 definities: lezen, verifiëren, voorvertonen en wijzigingen toepassen.
 
@@ -236,7 +247,7 @@ OAuth-versterking: herstel zonder wijzigingen controleert ook bij de laatste sta
 
 Niet verspreide ontwikkelbuild. Windows Rust-tests: 118 geslaagd, 6 overgeslagen, geen fouten. Openbare release blijft Build 50. Grafische interface ongewijzigd: previews met Build 50 blijven representatief; geen nieuwe Unix-binary verspreid.
 
-<!-- development-65:end -->
+<!-- development-66:end -->
 
 ## Waarom NeuroLatch?
 
