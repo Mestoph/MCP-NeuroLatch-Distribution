@@ -45,10 +45,21 @@ Windows x64: 117 Rust tests passed, 6 ignored, no failures. Engine tested on Lin
 
 <!-- project-status:end -->
 
-<!-- development-64:start -->
-## Development - Build 64 (not distributed)
+<!-- development-65:start -->
+## Development - Build 65 (not distributed)
 
 <!-- preview-build:50 -->
+
+Four JSON batch tools bring the catalogue to 128 definitions: read, verify, preview and apply edits.
+
+Up to 32 operations, original SHA-256 required, exact text comparisons and a single conditional write. STDIO tests and 34 HTTP denials passed. Build 50 remains public.
+
+- **neurolatch_read_json_pointers** — path, expected_sha256, json_text, encoding?. Read several exact JSON values.
+- **neurolatch_verify_json_values** — path, expected_sha256, json_text, encoding?. Verify several values by exact text comparison.
+- **neurolatch_preview_json_edits** — path, expected_sha256, json_text, encoding?. Preview replacements and removals without writing.
+- **neurolatch_apply_json_edits** — path, expected_sha256, json_text, confirm, encoding?. Apply a validated batch with one confirmed conditional write.
+
+**0.1.63 - Build 64**
 
 Four CSV tools bring the catalogue to 124 definitions: column reads, exact search, row insertion and replacement.
 
@@ -225,7 +236,7 @@ OAuth hardening: recovery with no changes also checks authorization at the final
 
 Undistributed development build. Windows Rust tests: 118 passed, 6 ignored, no failures. Public release remains Build 50. Graphical interface unchanged: previews labelled Build 50 remain representative; no new Unix binary is distributed.
 
-<!-- development-64:end -->
+<!-- development-65:end -->
 
 ## Why NeuroLatch?
 

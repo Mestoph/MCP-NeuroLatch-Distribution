@@ -45,10 +45,21 @@ Windows x64: 117 testów Rust zaliczonych, 6 pominiętych, bez błędów. Silnik
 
 <!-- project-status:end -->
 
-<!-- development-64:start -->
-## Rozwój - Build 64 (bez dystrybucji)
+<!-- development-65:start -->
+## Rozwój - Build 65 (bez dystrybucji)
 
 <!-- preview-build:50 -->
+
+Cztery narzędzia wsadowe JSON rozszerzają katalog do 128 definicji: odczyt, weryfikacja, podgląd i stosowanie zmian.
+
+Do 32 operacji, wymagany oryginalny SHA-256, dokładne porównania tekstowe i jeden zapis warunkowy. Testy STDIO i 34 odmowy HTTP zaliczone. Build 50 pozostaje publiczny.
+
+- **neurolatch_read_json_pointers** — path, expected_sha256, json_text, encoding?. Odczytaj wiele dokładnych wartości JSON.
+- **neurolatch_verify_json_values** — path, expected_sha256, json_text, encoding?. Sprawdź wiele wartości przez dokładne porównanie tekstu.
+- **neurolatch_preview_json_edits** — path, expected_sha256, json_text, encoding?. Symuluj zastąpienia i usunięcia bez zapisu.
+- **neurolatch_apply_json_edits** — path, expected_sha256, json_text, confirm, encoding?. Zastosuj sprawdzony pakiet jednym potwierdzonym zapisem warunkowym.
+
+**0.1.63 - Build 64**
 
 Cztery narzędzia CSV rozszerzają katalog do 124 definicji: odczyt kolumn, dokładne wyszukiwanie, wstawianie i zastępowanie wierszy.
 
@@ -225,7 +236,7 @@ Wzmocnienie OAuth: odzyskiwanie bez zmian również sprawdza uprawnienie na koń
 
 Build rozwojowy bez dystrybucji. Testy Rust Windows: 118 zaliczonych, 6 pominiętych, bez błędów. Wydanie publiczne pozostaje Build 50. Interfejs graficzny bez zmian: podglądy Build 50 pozostają reprezentatywne; bez nowej dystrybucji Unix.
 
-<!-- development-64:end -->
+<!-- development-65:end -->
 
 ## Dlaczego NeuroLatch?
 
