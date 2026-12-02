@@ -45,10 +45,27 @@ Windows x64: 117 Rust-tests geslaagd, 6 overgeslagen, geen fouten. Engine getest
 
 <!-- project-status:end -->
 
-<!-- development-53:start -->
-## Ontwikkeling — Build 53 (niet verspreid)
+<!-- development-54:start -->
+## Ontwikkeling — Build 54 (niet verspreid)
 
 <!-- preview-build:50 -->
+
+Tien nieuwe MCP-tools: ZIP- en USTAR-aanmaak, hashes van leden, binaire bereiklezing zonder extractie, binair kopiëren en aanpassen, voorwaardelijk verwijderen en lege mappen verwijderen. De ontwikkelcatalogus groeit van 64 naar 74 definities (4 lees- en 6 schrijftools).
+
+Archieven gebruiken een expliciet manifest van 1–16 relatieve ASCII-bestandspaden en SHA-256, samen 32 MiB; uitvoer wordt vóór exclusieve publicatie gecontroleerd. Bestaande extracties krijgen ook publicatie zonder overschrijven (hardlinks vereist). Binaire patches behouden grootte, verwijderen controleert de hash en niet-lege mappen, ook met verborgen inhoud, worden niet verwijderd. Geen gegarandeerde isolatie van externe processen. Build 50 blijft openbaar Windows x64; Build 54 niet verspreid.
+
+- **neurolatch_zip_member_hashes** — path. Strikte ZIP-validatie en SHA-256 van elk gedecodeerd bestand.
+- **neurolatch_tar_member_hashes** — path. Validatie ongecomprimeerde USTAR en SHA-256 per bestand.
+- **neurolatch_read_zip_member_range** — path, member, expected_sha256, offset, length?. Lees ZIP-lid als Base64 tot 1 MiB, geverifieerd archief, geen extractie.
+- **neurolatch_read_tar_member_range** — path, member, expected_sha256, offset, length?. Lees USTAR-lid als Base64 tot 1 MiB, geverifieerd archief, geen extractie.
+- **neurolatch_create_zip** — path, files[{path, expected_sha256}]. Maak deflate-ZIP, manifest 1–16 bestanden, 32 MiB totaal, niet overschrijven.
+- **neurolatch_create_tar** — path, files[{path, expected_sha256}]. Maak ongecomprimeerde USTAR, manifest 1–16 bestanden, 32 MiB totaal, niet overschrijven.
+- **neurolatch_copy_binary_file** — path, destination, expected_sha256. Exacte kopie tot 32 MiB met SHA-256, exclusieve publicatie.
+- **neurolatch_patch_binary_file** — path, expected_sha256, offset, base64, chunk_sha256. Patch tot 1 MiB in bestand tot 32 MiB, grootte onveranderd, twee SHA-256-hashes.
+- **neurolatch_delete_binary_file** — path, expected_sha256. Gewoon bestand tot 32 MiB definitief verwijderen na SHA-256-controle.
+- **neurolatch_remove_empty_directory** — path, confirm=true. Niet-recursief verwijderen van echt lege map, bevestiging vereist.
+
+**0.1.52 - Build 53**
 
 Tien extra MCP-tools: reguliere expressies in bestanden en bomen, jokertekens, groepslezing en metadata, map-hashes, synchronisatieplan, telling en twee voorwaardelijke bewerkingen. De ontwikkelcatalogus groeit van 54 naar 64 definities (8 lees- en 2 schrijftools).
 
@@ -88,7 +105,7 @@ OAuth-versterking: herstel zonder wijzigingen controleert ook bij de laatste sta
 
 Niet verspreide ontwikkelbuild. Windows Rust-tests: 118 geslaagd, 6 overgeslagen, geen fouten. Openbare release blijft Build 50. Grafische interface ongewijzigd: previews met Build 50 blijven representatief; geen nieuwe Unix-binary verspreid.
 
-<!-- development-53:end -->
+<!-- development-54:end -->
 
 ## Waarom NeuroLatch?
 

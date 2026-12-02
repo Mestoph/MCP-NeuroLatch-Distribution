@@ -45,10 +45,27 @@ Windows x64: 117 teste Rust reușite, 6 ignorate, fără eșecuri. Motor testat 
 
 <!-- project-status:end -->
 
-<!-- development-53:start -->
-## Dezvoltare — Build 53 (nedistribuit)
+<!-- development-54:start -->
+## Dezvoltare — Build 54 (nedistribuit)
 
 <!-- preview-build:50 -->
+
+Zece instrumente MCP noi: creare ZIP și USTAR, hash-uri ale membrilor, citire binară pe intervale fără extragere, copiere și modificare binară, ștergere condiționată și directoare goale. Catalogul de dezvoltare crește de la 64 la 74 definiții (4 de citire și 6 de scriere).
+
+Arhivele folosesc un manifest explicit de 1–16 căi relative ASCII și SHA-256, 32 MiB cumulat; ieșirea este validată înainte de publicare exclusivă. Extragerile existente nu suprascriu (necesită legături fizice). Modificările binare păstrează dimensiunea, ștergerea verifică hash-ul, iar directoarele ne-goale, inclusiv cu intrări ascunse, nu sunt eliminate. Fără izolare garantată față de procese externe. Build 50 rămâne public Windows x64; Build 54 nedistribuit.
+
+- **neurolatch_zip_member_hashes** — path. Validare ZIP strictă și SHA-256 pentru fiecare fișier decodat.
+- **neurolatch_tar_member_hashes** — path. Validare USTAR necomprimat și SHA-256 pentru fiecare fișier.
+- **neurolatch_read_zip_member_range** — path, member, expected_sha256, offset, length?. Citește membru ZIP ca Base64, maximum 1 MiB, arhivă verificată, fără extragere.
+- **neurolatch_read_tar_member_range** — path, member, expected_sha256, offset, length?. Citește membru USTAR ca Base64, maximum 1 MiB, arhivă verificată, fără extragere.
+- **neurolatch_create_zip** — path, files[{path, expected_sha256}]. Creează ZIP deflate, manifest 1–16 fișiere, 32 MiB cumulat, fără suprascriere.
+- **neurolatch_create_tar** — path, files[{path, expected_sha256}]. Creează USTAR necomprimat, manifest 1–16 fișiere, 32 MiB cumulat, fără suprascriere.
+- **neurolatch_copy_binary_file** — path, destination, expected_sha256. Copiere exactă până la 32 MiB cu SHA-256, publicare exclusivă.
+- **neurolatch_patch_binary_file** — path, expected_sha256, offset, base64, chunk_sha256. Modifică până la 1 MiB în fișier până la 32 MiB, dimensiune neschimbată, două SHA-256.
+- **neurolatch_delete_binary_file** — path, expected_sha256. Șterge definitiv fișier obișnuit până la 32 MiB după verificare SHA-256.
+- **neurolatch_remove_empty_directory** — path, confirm=true. Elimină director cu adevărat gol, nerecursiv, confirmare obligatorie.
+
+**0.1.52 - Build 53**
 
 Zece instrumente MCP suplimentare: expresii regulate în fișiere și arbori, metacaractere, citire și metadate grupate, hash-uri de directoare, plan de sincronizare, numărare și două editoare condiționale. Catalogul de dezvoltare crește de la 54 la 64 definiții (8 de citire și 2 de scriere).
 
@@ -88,7 +105,7 @@ Consolidare OAuth: recuperarea fără modificări verifică și autorizarea fina
 
 Build de dezvoltare nedistribuit. Teste Rust Windows: 118 reușite, 6 ignorate, fără eșecuri. Versiunea publică rămâne Build 50. Interfața grafică neschimbată: capturile Build 50 rămân reprezentative; niciun binar Unix nou distribuit.
 
-<!-- development-53:end -->
+<!-- development-54:end -->
 
 ## De ce NeuroLatch?
 
