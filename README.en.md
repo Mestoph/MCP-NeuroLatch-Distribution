@@ -45,10 +45,27 @@ Windows x64: 117 Rust tests passed, 6 ignored, no failures. Engine tested on Lin
 
 <!-- project-status:end -->
 
-<!-- development-53:start -->
-## Development — Build 53 (not distributed)
+<!-- development-54:start -->
+## Development — Build 54 (not distributed)
 
 <!-- preview-build:50 -->
+
+Ten new MCP tools: ZIP and USTAR creation, member hashes, binary range reads without extraction, binary copying and patching, conditional deletion and empty directory removal. The development catalogue grows from 64 to 74 definitions (4 read and 6 write additions).
+
+Archives use an explicit manifest of 1–16 relative ASCII file paths and their SHA-256, 32 MiB aggregate; output is validated before exclusive publication. Existing extractions also gain no-overwrite publication (hard-link support required). Binary patches keep file size, deletions verify the hash, and no nonempty directory, including hidden entries, is removed. No guaranteed isolation from external processes. Build 50 remains the public Windows x64 release; Build 54 is not distributed.
+
+- **neurolatch_zip_member_hashes** — path. Strict ZIP validation and SHA-256 of every decoded file.
+- **neurolatch_tar_member_hashes** — path. Uncompressed USTAR validation and SHA-256 of every file.
+- **neurolatch_read_zip_member_range** — path, member, expected_sha256, offset, length?. Read a ZIP member as Base64, up to 1 MiB, verified archive, no extraction.
+- **neurolatch_read_tar_member_range** — path, member, expected_sha256, offset, length?. Read a USTAR member as Base64, up to 1 MiB, verified archive, no extraction.
+- **neurolatch_create_zip** — path, files[{path, expected_sha256}]. Create deflated ZIP, manifest of 1–16 files, 32 MiB aggregate, no overwrite.
+- **neurolatch_create_tar** — path, files[{path, expected_sha256}]. Create uncompressed USTAR, manifest of 1–16 files, 32 MiB aggregate, no overwrite.
+- **neurolatch_copy_binary_file** — path, destination, expected_sha256. Exact copy up to 32 MiB with SHA-256, exclusive publication.
+- **neurolatch_patch_binary_file** — path, expected_sha256, offset, base64, chunk_sha256. Patch up to 1 MiB in a file up to 32 MiB, unchanged size, two SHA-256 hashes.
+- **neurolatch_delete_binary_file** — path, expected_sha256. Permanently delete an ordinary file up to 32 MiB after SHA-256 verification.
+- **neurolatch_remove_empty_directory** — path, confirm=true. Nonrecursive removal of a truly empty directory, confirmation required.
+
+**0.1.52 - Build 53**
 
 Ten additional MCP tools: file and tree regular expressions, filename wildcards, batch text and metadata reads, directory hashes, synchronization planning, occurrence counts and two conditional editors. The development catalogue grows from 54 to 64 definitions (8 read and 2 write additions).
 
@@ -88,7 +105,7 @@ OAuth hardening: recovery with no changes also checks authorization at the final
 
 Undistributed development build. Windows Rust tests: 118 passed, 6 ignored, no failures. Public release remains Build 50. Graphical interface unchanged: previews labelled Build 50 remain representative; no new Unix binary is distributed.
 
-<!-- development-53:end -->
+<!-- development-54:end -->
 
 ## Why NeuroLatch?
 
