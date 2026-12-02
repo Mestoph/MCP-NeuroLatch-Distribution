@@ -45,10 +45,25 @@ Windows x64: 117 testów Rust zaliczonych, 6 pominiętych, bez błędów. Silnik
 
 <!-- project-status:end -->
 
-<!-- development-56:start -->
-## Rozwój — Build 56 (bez dystrybucji)
+<!-- development-57:start -->
+## Rozwój — Build 57 (bez dystrybucji)
 
 <!-- preview-build:50 -->
+
+Osiem narzędzi MCP: walidacja, inwentaryzacja i odczyt INI, zamiana, dodawanie i usuwanie kluczy, dodawanie elementów JSON. Z 89 do 97 definicji (3 odczytu, 5 zapisu).
+
+Ścisły literalny dialekt INI: identyfikatory ASCII, =, komentarze całowierszowe, bez interpolacji, duplikaty kluczy lub sekcji odrzucane bez względu na wielkość liter; dokładny wybór rozróżnia wielkość liter. Do 4 MiB, 8192 kluczy, 1023 nazwanych sekcji, 64 wyniki na stronę. SHA-256 przy celowanym dostępie i zmianach; zachowane kodowanie i pozostałe bajty. Wstawianie JSON bez nadpisywania. Build 50 pozostaje publiczny Windows x64; Build 57 bez dystrybucji.
+
+- **neurolatch_validate_ini** — path, encoding?. Walidacja dialektu i metadane bez wartości.
+- **neurolatch_list_ini_keys** — path, expected_sha256, offset?, limit?, encoding?. Stronicowany spis kluczy bez wartości.
+- **neurolatch_read_ini_value** — path, section, key, expected_sha256, encoding?. Odczyt wartości; pusta sekcja oznacza korzeń.
+- **neurolatch_replace_ini_value** — path, section, key, expected_sha256, value, encoding?. Zamiana wartości bez formatowania reszty.
+- **neurolatch_add_ini_key** — path, section, key, expected_sha256, value, encoding?. Dodanie klucza do istniejącej sekcji bez nadpisania.
+- **neurolatch_remove_ini_key** — path, section, key, expected_sha256, confirm=true, encoding?. Usuwanie wiersza klucza po potwierdzeniu.
+- **neurolatch_insert_json_member** — path, pointer, key, expected_sha256, json_text, encoding?. Dodanie elementu obiektu JSON bez nadpisania.
+- **neurolatch_append_json_element** — path, pointer, expected_sha256, json_text, encoding?. Dodanie elementu do istniejącej tablicy JSON.
+
+**0.1.55 - Build 56**
 
 Osiem nowych narzędzi MCP: ścisła walidacja JSON, odczyt i stronicowanie JSON Pointer, celowana zamiana i usuwanie, kontrola kodowania, wyszukiwanie bajtów i tworzenie plików binarnych. Katalog rozwojowy rośnie z 81 do 89 definicji (5 odczytu i 3 zapisu).
 
@@ -134,7 +149,7 @@ Wzmocnienie OAuth: odzyskiwanie bez zmian również sprawdza uprawnienie na koń
 
 Build rozwojowy bez dystrybucji. Testy Rust Windows: 118 zaliczonych, 6 pominiętych, bez błędów. Wydanie publiczne pozostaje Build 50. Interfejs graficzny bez zmian: podglądy Build 50 pozostają reprezentatywne; bez nowej dystrybucji Unix.
 
-<!-- development-56:end -->
+<!-- development-57:end -->
 
 ## Dlaczego NeuroLatch?
 

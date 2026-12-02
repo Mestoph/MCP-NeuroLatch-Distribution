@@ -45,10 +45,25 @@ Windows x64: 117 Rust-Tests bestanden, 6 ignoriert, keine Fehler. Engine unter L
 
 <!-- project-status:end -->
 
-<!-- development-56:start -->
-## Entwicklung — Build 56 (nicht veröffentlicht)
+<!-- development-57:start -->
+## Entwicklung — Build 57 (nicht veröffentlicht)
 
 <!-- preview-build:50 -->
+
+Acht neue MCP-Werkzeuge: INI-Prüfung, Inventar und Lesen, Schlüssel ersetzen, hinzufügen und entfernen, JSON-Mitglieder und Array-Elemente hinzufügen. Von 89 auf 97 Definitionen (3 Lese-, 5 Schreibwerkzeuge).
+
+Strikter literaler INI-Dialekt: ASCII-Bezeichner, =, Ganzzeilenkommentare, keine Interpolation, doppelte Schlüssel oder Abschnitte ohne Beachtung der Großschreibung abgelehnt; exakte Auswahl unterscheidet Großschreibung. Maximal 4 MiB, 8192 Schlüssel, 1023 benannte Abschnitte, 64 Ergebnisse pro Seite. SHA-256 für gezielte Zugriffe und Änderungen; Kodierung und übrige Bytes bleiben erhalten. JSON-Einfügungen überschreiben keine Mitglieder. Build 50 bleibt öffentlich Windows x64; Build 57 unveröffentlicht.
+
+- **neurolatch_validate_ini** — path, encoding?. Literalen Dialekt und Metadaten ohne Werte prüfen.
+- **neurolatch_list_ini_keys** — path, expected_sha256, offset?, limit?, encoding?. Seitennavigation der Schlüssel ohne Werte.
+- **neurolatch_read_ini_value** — path, section, key, expected_sha256, encoding?. Literalen Wert lesen; leerer Abschnitt ist Wurzel.
+- **neurolatch_replace_ini_value** — path, section, key, expected_sha256, value, encoding?. Vorhandenen Wert ohne Neuformatierung ersetzen.
+- **neurolatch_add_ini_key** — path, section, key, expected_sha256, value, encoding?. Schlüssel zu bestehendem Abschnitt ohne Überschreiben hinzufügen.
+- **neurolatch_remove_ini_key** — path, section, key, expected_sha256, confirm=true, encoding?. Vorhandene Schlüsselzeile nach Bestätigung entfernen.
+- **neurolatch_insert_json_member** — path, pointer, key, expected_sha256, json_text, encoding?. Mitglied ohne Überschreiben zu bestehendem JSON-Objekt hinzufügen.
+- **neurolatch_append_json_element** — path, pointer, expected_sha256, json_text, encoding?. Element an vorhandenes JSON-Array anhängen.
+
+**0.1.55 - Build 56**
 
 Acht neue MCP-Werkzeuge: strikte JSON-Prüfung, Lesen und Seitennavigation via JSON Pointer, gezieltes Ersetzen und Entfernen, Kodierungsprüfung, Bytesuche und Binärdateierstellung. Der Entwicklungskatalog wächst von 81 auf 89 Definitionen (5 Lese- und 3 Schreibwerkzeuge).
 
@@ -134,7 +149,7 @@ OAuth-Härtung: Wiederherstellung ohne Änderungen prüft auch am letzten Kontro
 
 Nicht veröffentlichter Entwicklungsbuild. Windows-Rust-Tests: 118 bestanden, 6 ignoriert, keine Fehler. Öffentliche Version bleibt Build 50. Grafische Oberfläche unverändert: Build-50-Vorschauen bleiben repräsentativ; keine neue Unix-Distribution.
 
-<!-- development-56:end -->
+<!-- development-57:end -->
 
 ## Warum NeuroLatch?
 

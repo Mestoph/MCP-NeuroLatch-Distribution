@@ -45,10 +45,25 @@ Windows x64: 117 Rust-tests geslaagd, 6 overgeslagen, geen fouten. Engine getest
 
 <!-- project-status:end -->
 
-<!-- development-56:start -->
-## Ontwikkeling — Build 56 (niet verspreid)
+<!-- development-57:start -->
+## Ontwikkeling — Build 57 (niet verspreid)
 
 <!-- preview-build:50 -->
+
+Acht nieuwe MCP-tools: INI-validatie, inventaris en lezen, sleutels vervangen, toevoegen en verwijderen, JSON-leden invoegen en array-elementen toevoegen. Van 89 naar 97 definities (3 lezen, 5 schrijven).
+
+Strikt letterlijk INI-dialect: ASCII-identificatoren, =, commentaar op hele regels, geen interpolatie, dubbele sleutels of secties geweigerd ongeacht hoofdletters; exacte selectie hoofdlettergevoelig. Maximaal 4 MiB, 8192 sleutels, 1023 benoemde secties, 64 resultaten per pagina. SHA-256 voor gerichte toegang en wijzigingen; codering en overige bytes behouden. JSON-invoegingen overschrijven niets. Build 50 blijft openbaar Windows x64; Build 57 niet verspreid.
+
+- **neurolatch_validate_ini** — path, encoding?. Valideer letterlijk dialect en metadata zonder waarden.
+- **neurolatch_list_ini_keys** — path, expected_sha256, offset?, limit?, encoding?. Gepagineerde sleutelinventaris zonder waarden.
+- **neurolatch_read_ini_value** — path, section, key, expected_sha256, encoding?. Lees letterlijke waarde; lege sectie is wortel.
+- **neurolatch_replace_ini_value** — path, section, key, expected_sha256, value, encoding?. Vervang bestaande waarde zonder overige tekst te formatteren.
+- **neurolatch_add_ini_key** — path, section, key, expected_sha256, value, encoding?. Voeg sleutel toe aan bestaande sectie zonder overschrijven.
+- **neurolatch_remove_ini_key** — path, section, key, expected_sha256, confirm=true, encoding?. Verwijder bestaande sleutelregel na bevestiging.
+- **neurolatch_insert_json_member** — path, pointer, key, expected_sha256, json_text, encoding?. Voeg lid toe aan bestaand JSON-object zonder overschrijven.
+- **neurolatch_append_json_element** — path, pointer, expected_sha256, json_text, encoding?. Voeg element toe aan bestaande JSON-array.
+
+**0.1.55 - Build 56**
 
 Acht nieuwe MCP-tools: strikte JSON-validatie, lezen en paginering via JSON Pointer, gericht vervangen en verwijderen, coderingscontrole, bytezoeken en binaire bestandsaanmaak. De ontwikkelcatalogus groeit van 81 naar 89 definities (5 lezen en 3 schrijven).
 
@@ -134,7 +149,7 @@ OAuth-versterking: herstel zonder wijzigingen controleert ook bij de laatste sta
 
 Niet verspreide ontwikkelbuild. Windows Rust-tests: 118 geslaagd, 6 overgeslagen, geen fouten. Openbare release blijft Build 50. Grafische interface ongewijzigd: previews met Build 50 blijven representatief; geen nieuwe Unix-binary verspreid.
 
-<!-- development-56:end -->
+<!-- development-57:end -->
 
 ## Waarom NeuroLatch?
 
