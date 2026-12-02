@@ -45,10 +45,24 @@ Windows x64: 117 Rust-tests geslaagd, 6 overgeslagen, geen fouten. Engine getest
 
 <!-- project-status:end -->
 
-<!-- development-54:start -->
-## Ontwikkeling — Build 54 (niet verspreid)
+<!-- development-55:start -->
+## Ontwikkeling — Build 55 (niet verspreid)
 
 <!-- preview-build:50 -->
+
+Zeven nieuwe MCP-tools voor interne supervisie: profielen, starten, lijst, status, binaire uitvoer, annuleren en vergeten. De ontwikkelcatalogus groeit van 74 naar 81 definities. Eigenaarsbeperkingen worden transitief geërfd.
+
+Alleen lokaal STDIO, Full-profiel, geldige werkruimte en expliciete --internal-process-check --internal-process-sessions. Profiel system vereist ook --system-info. Acht bewaarde sessies, 32 startpogingen, maximaal 15 seconden en 16 KiB per stroom. Sessies behoren tot één verbinding; geen willekeurige opdracht, shell, externe PID of interactieve invoer. Intrekking bij waargenomen beleidswijziging; geen HTTP. Build 50 blijft openbaar Windows x64; Build 55 niet verspreid.
+
+- **neurolatch_process_profiles** — {}. Goedgekeurde vaste profielen en verbindingslimieten.
+- **neurolatch_process_start** — profile. Start onderliggend proces voor version of system; ondoorzichtig sessie-ID.
+- **neurolatch_process_list** — {}. Toon eigen sessies zonder uitvoer of systeem-PID.
+- **neurolatch_process_status** — session_id. Status, afsluitcode en uitvoertellers van eigen sessie.
+- **neurolatch_process_output** — session_id, stream, offset, length. Lees stdout of stderr als Base64 tot 16 KiB, exacte bytes en afkapstatus.
+- **neurolatch_process_cancel** — session_id, confirm=true. Annuleer alleen eigen sessie, bewaar uitvoer.
+- **neurolatch_process_forget** — session_id, confirm=true. Vergeet voltooide sessie uit geheugen, nooit bestand.
+
+**0.1.53 - Build 54**
 
 Tien nieuwe MCP-tools: ZIP- en USTAR-aanmaak, hashes van leden, binaire bereiklezing zonder extractie, binair kopiëren en aanpassen, voorwaardelijk verwijderen en lege mappen verwijderen. De ontwikkelcatalogus groeit van 64 naar 74 definities (4 lees- en 6 schrijftools).
 
@@ -105,7 +119,7 @@ OAuth-versterking: herstel zonder wijzigingen controleert ook bij de laatste sta
 
 Niet verspreide ontwikkelbuild. Windows Rust-tests: 118 geslaagd, 6 overgeslagen, geen fouten. Openbare release blijft Build 50. Grafische interface ongewijzigd: previews met Build 50 blijven representatief; geen nieuwe Unix-binary verspreid.
 
-<!-- development-54:end -->
+<!-- development-55:end -->
 
 ## Waarom NeuroLatch?
 
