@@ -45,10 +45,21 @@ Windows x64: 117 teste Rust reușite, 6 ignorate, fără eșecuri. Motor testat 
 
 <!-- project-status:end -->
 
-<!-- development-66:start -->
-## Dezvoltare - Build 66 (nedistribuit)
+<!-- development-67:start -->
+## Dezvoltare - Build 67 (nedistribuit)
 
 <!-- preview-build:50 -->
+
+Patru instrumente de comparare a conținutului, verificare în lot și sincronizare extind catalogul la 136 de definiții.
+
+Copierea exclusivă a maximum 32 de fișiere necesită hash-ul planului și confirmare. Fără suprascriere sau ștergere; lotul nu este atomic. Testele STDIO și 42 de refuzuri HTTP au reușit. Build 50 rămâne public.
+
+- **neurolatch_compare_directory_contents** — path, destination, depth?, offset?, limit?. Compară conținutul prin SHA-256 cu paginare.
+- **neurolatch_verify_files** — json_text. Verifică hash-urile mai multor fișiere.
+- **neurolatch_preview_directory_sync** — path, destination, depth?. Previzualizează un plan de copiere exclusivă fără scriere.
+- **neurolatch_apply_directory_sync** — path, destination, depth?, expected_sha256, confirm. Aplică un plan confirmat fără suprascriere sau ștergere.
+
+**0.1.65 - Build 66**
 
 Patru instrumente tranzacționale CSV și JSON Lines extind catalogul la 132 de definiții: previzualizarea și aplicarea loturilor pentru fiecare format.
 
@@ -247,7 +258,7 @@ Consolidare OAuth: recuperarea fără modificări verifică și autorizarea fina
 
 Build de dezvoltare nedistribuit. Teste Rust Windows: 118 reușite, 6 ignorate, fără eșecuri. Versiunea publică rămâne Build 50. Interfața grafică neschimbată: capturile Build 50 rămân reprezentative; niciun binar Unix nou distribuit.
 
-<!-- development-66:end -->
+<!-- development-67:end -->
 
 ## De ce NeuroLatch?
 

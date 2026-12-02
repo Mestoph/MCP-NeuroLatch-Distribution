@@ -45,10 +45,21 @@ Windows x64: 117 Rust-Tests bestanden, 6 ignoriert, keine Fehler. Engine unter L
 
 <!-- project-status:end -->
 
-<!-- development-66:start -->
-## Entwicklung - Build 66 (nicht veröffentlicht)
+<!-- development-67:start -->
+## Entwicklung - Build 67 (nicht veröffentlicht)
 
 <!-- preview-build:50 -->
+
+Vier Werkzeuge für Inhaltsvergleich, Stapelprüfung und Synchronisierung erweitern den Katalog auf 136 Definitionen.
+
+Exklusives Kopieren von bis zu 32 Dateien erfordert Plan-Hash und Bestätigung. Kein Überschreiben oder Löschen; der Stapel ist nicht atomar. STDIO-Tests und 42 HTTP-Ablehnungen bestanden. Build 50 bleibt öffentlich.
+
+- **neurolatch_compare_directory_contents** — path, destination, depth?, offset?, limit?. Inhalte per SHA-256 mit Seitennavigation vergleichen.
+- **neurolatch_verify_files** — json_text. Mehrere Datei-Hashes prüfen.
+- **neurolatch_preview_directory_sync** — path, destination, depth?. Exklusiven Kopierplan ohne Schreiben anzeigen.
+- **neurolatch_apply_directory_sync** — path, destination, depth?, expected_sha256, confirm. Bestätigten Plan ohne Überschreiben oder Löschen anwenden.
+
+**0.1.65 - Build 66**
 
 Vier transaktionale CSV- und JSON-Lines-Werkzeuge erweitern den Katalog auf 132 Definitionen: Stapelvorschau und Anwendung je Format.
 
@@ -247,7 +258,7 @@ OAuth-Härtung: Wiederherstellung ohne Änderungen prüft auch am letzten Kontro
 
 Nicht veröffentlichter Entwicklungsbuild. Windows-Rust-Tests: 118 bestanden, 6 ignoriert, keine Fehler. Öffentliche Version bleibt Build 50. Grafische Oberfläche unverändert: Build-50-Vorschauen bleiben repräsentativ; keine neue Unix-Distribution.
 
-<!-- development-66:end -->
+<!-- development-67:end -->
 
 ## Warum NeuroLatch?
 
