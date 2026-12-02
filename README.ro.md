@@ -45,10 +45,23 @@ Windows x64: 117 teste Rust reușite, 6 ignorate, fără eșecuri. Motor testat 
 
 <!-- project-status:end -->
 
-<!-- development-60:start -->
-## Dezvoltare — Build 60 (nedistribuit)
+<!-- development-61:start -->
+## Dezvoltare — Build 61 (nedistribuit)
 
 <!-- preview-build:50 -->
+
+Șase instrumente JSON Lines: validare, listare paginată de metadate, citire, înlocuire, adăugare și eliminare înregistrări. De la 110 la 116 definiții. O valoare JSON strictă per linie fizică, fără chei duplicate sau linii goale, păstrând lexemele numerice și codarea.
+
+JSONL: 4 MiB pe disc, 8192 înregistrări, 256 KiB per linie UTF-8 decodată, 65536 noduri în total, adâncime 64, pagini de 64 intrări; SHA-256 pentru acces țintit și editări. Programele externe Windows necesită limită CPU strictă de 25% per Job Object, verificată înainte de pornire, pe lângă 256 MiB memorie angajată. Fără izolare fișiere/rețea. Execuție externă Linux dezactivată. Build 50 rămâne public Windows x64; Build 61 nedistribuit.
+
+- **neurolatch_validate_jsonl** — path, encoding?. Validează JSON Lines și întoarce contoare.
+- **neurolatch_list_jsonl_records** — path, expected_sha256, offset?, limit?, encoding?. Listează metadate paginate de la zero.
+- **neurolatch_read_jsonl_record** — path, expected_sha256, record, encoding?. Citește textul JSON exact al înregistrării.
+- **neurolatch_replace_jsonl_record** — path, expected_sha256, record, json_text, encoding?. Înlocuiește valoare fără reformatarea altor linii.
+- **neurolatch_append_jsonl_record** — path, expected_sha256, json_text, encoding?. Adaugă valoare JSON pe o linie fizică.
+- **neurolatch_remove_jsonl_record** — path, expected_sha256, record, confirm=true, encoding?. Elimină înregistrare confirmată, exceptând ultima rămasă.
+
+**0.1.59 - Build 60**
 
 Opt instrumente MCP: validare CSV, citire paginată de rânduri și celule, înlocuire celulă, adăugare și eliminare rânduri, amprentă și verificare director vizibil. De la 102 la 110 definiții. CSV literal dreptunghiular cu virgule, ghilimele dublate și celule multilinie, fără antet implicit sau evaluarea formulelor. Editările păstrează octeții neafectați și codarea.
 
@@ -183,7 +196,7 @@ Consolidare OAuth: recuperarea fără modificări verifică și autorizarea fina
 
 Build de dezvoltare nedistribuit. Teste Rust Windows: 118 reușite, 6 ignorate, fără eșecuri. Versiunea publică rămâne Build 50. Interfața grafică neschimbată: capturile Build 50 rămân reprezentative; niciun binar Unix nou distribuit.
 
-<!-- development-60:end -->
+<!-- development-61:end -->
 
 ## De ce NeuroLatch?
 

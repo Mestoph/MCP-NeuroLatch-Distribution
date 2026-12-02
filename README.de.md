@@ -45,10 +45,23 @@ Windows x64: 117 Rust-Tests bestanden, 6 ignoriert, keine Fehler. Engine unter L
 
 <!-- project-status:end -->
 
-<!-- development-60:start -->
-## Entwicklung — Build 60 (nicht veröffentlicht)
+<!-- development-61:start -->
+## Entwicklung — Build 61 (nicht veröffentlicht)
 
 <!-- preview-build:50 -->
+
+Sechs neue JSON-Lines-Werkzeuge: Validierung, seitenweise Metadaten, Lesen, Ersetzen, Anhängen und Entfernen von Datensätzen. Von 110 auf 116 Definitionen. Ein strikter JSON-Wert je physischer Zeile, keine doppelten Schlüssel oder Leerzeilen, Erhalt numerischer Lexeme und Kodierung.
+
+JSONL: 4 MiB auf Datenträger, 8192 Datensätze, 256 KiB je dekodierter UTF-8-Zeile, insgesamt 65536 Knoten, Tiefe 64, 64 Einträge je Seite; SHA-256 für gezielte Zugriffe und Änderungen. Externe Windows-Programme erfordern eine harte CPU-Grenze von 25% je Job Object, vor Start geprüft, zusätzlich zu 256 MiB zugesichertem Speicher. Keine Datei-/Netzwerksandbox. Externe Ausführung Linux bleibt deaktiviert. Build 50 bleibt öffentlich Windows x64; Build 61 unveröffentlicht.
+
+- **neurolatch_validate_jsonl** — path, encoding?. JSON Lines prüfen und Zähler liefern.
+- **neurolatch_list_jsonl_records** — path, expected_sha256, offset?, limit?, encoding?. Metadaten seitenweise ab null auflisten.
+- **neurolatch_read_jsonl_record** — path, expected_sha256, record, encoding?. Exakten JSON-Datensatztext lesen.
+- **neurolatch_replace_jsonl_record** — path, expected_sha256, record, json_text, encoding?. Wert ersetzen ohne andere Zeilen neu zu formatieren.
+- **neurolatch_append_jsonl_record** — path, expected_sha256, json_text, encoding?. JSON-Wert auf einer physischen Zeile anhängen.
+- **neurolatch_remove_jsonl_record** — path, expected_sha256, record, confirm=true, encoding?. Bestätigten Datensatz entfernen außer letztem verbleibenden.
+
+**0.1.59 - Build 60**
 
 Acht neue MCP-Werkzeuge: CSV-Prüfung, seitenweises Zeilenlesen, Zelle lesen und ersetzen, Zeile hinzufügen und entfernen, sichtbarer Verzeichnisfingerabdruck und Prüfung. Von 102 auf 110 Definitionen. Rechteckige literale CSV-Tabellen mit Kommas, doppelten Anführungszeichen und mehrzeiligen Zellen, ohne implizite Kopfzeile oder Formelauswertung. Änderungen erhalten übrige Bytes und Kodierung.
 
@@ -183,7 +196,7 @@ OAuth-Härtung: Wiederherstellung ohne Änderungen prüft auch am letzten Kontro
 
 Nicht veröffentlichter Entwicklungsbuild. Windows-Rust-Tests: 118 bestanden, 6 ignoriert, keine Fehler. Öffentliche Version bleibt Build 50. Grafische Oberfläche unverändert: Build-50-Vorschauen bleiben repräsentativ; keine neue Unix-Distribution.
 
-<!-- development-60:end -->
+<!-- development-61:end -->
 
 ## Warum NeuroLatch?
 

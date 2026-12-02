@@ -45,10 +45,23 @@ Windows x64: 117 Rust-tests geslaagd, 6 overgeslagen, geen fouten. Engine getest
 
 <!-- project-status:end -->
 
-<!-- development-60:start -->
-## Ontwikkeling — Build 60 (niet verspreid)
+<!-- development-61:start -->
+## Ontwikkeling — Build 61 (niet verspreid)
 
 <!-- preview-build:50 -->
+
+Zes nieuwe JSON Lines-tools: validatie, gepagineerde metadata, lezen, vervangen, toevoegen en verwijderen van records. Van 110 naar 116 definities. Eén strikte JSON-waarde per fysieke regel, geen dubbele sleutels of lege regels, behoud van numerieke lexemen en codering.
+
+JSONL: 4 MiB op schijf, 8192 records, 256 KiB per gedecodeerde UTF-8-regel, 65536 knopen totaal, diepte 64, 64 items per pagina; SHA-256 voor gerichte toegang en wijzigingen. Externe Windows-programma's vereisen een harde CPU-limiet van 25% per Job Object, gecontroleerd voor start, naast 256 MiB gecommitteerd geheugen. Geen bestands-/netwerksandbox. Externe uitvoering Linux blijft uitgeschakeld. Build 50 blijft openbaar Windows x64; Build 61 niet verspreid.
+
+- **neurolatch_validate_jsonl** — path, encoding?. Valideer JSON Lines en geef aantallen.
+- **neurolatch_list_jsonl_records** — path, expected_sha256, offset?, limit?, encoding?. Lijst gepagineerde metadata vanaf nul.
+- **neurolatch_read_jsonl_record** — path, expected_sha256, record, encoding?. Lees exacte JSON-recordtekst.
+- **neurolatch_replace_jsonl_record** — path, expected_sha256, record, json_text, encoding?. Vervang waarde zonder andere regels te herformatteren.
+- **neurolatch_append_jsonl_record** — path, expected_sha256, json_text, encoding?. Voeg JSON-waarde toe op één fysieke regel.
+- **neurolatch_remove_jsonl_record** — path, expected_sha256, record, confirm=true, encoding?. Verwijder bevestigd record behalve laatste resterende.
+
+**0.1.59 - Build 60**
 
 Acht nieuwe MCP-tools: CSV-validatie, rijen per pagina, cel lezen en vervangen, rij toevoegen en verwijderen, zichtbare mapvingerafdruk en verificatie. Van 102 naar 110 definities. Rechthoekige letterlijke CSV-tabellen met komma's, dubbele aanhalingstekens en meerregelige cellen, zonder impliciete kopregel of formule-evaluatie. Bewerkingen behouden overige bytes en codering.
 
@@ -183,7 +196,7 @@ OAuth-versterking: herstel zonder wijzigingen controleert ook bij de laatste sta
 
 Niet verspreide ontwikkelbuild. Windows Rust-tests: 118 geslaagd, 6 overgeslagen, geen fouten. Openbare release blijft Build 50. Grafische interface ongewijzigd: previews met Build 50 blijven representatief; geen nieuwe Unix-binary verspreid.
 
-<!-- development-60:end -->
+<!-- development-61:end -->
 
 ## Waarom NeuroLatch?
 
