@@ -45,6 +45,17 @@ Windows x64: 117 Rust-tests geslaagd, 6 overgeslagen, geen fouten. Engine getest
 
 <!-- project-status:end -->
 
+<!-- development-51:start -->
+## Ontwikkeling — Build 51 (niet verspreid)
+
+<!-- preview-build:50 -->
+
+OAuth-versterking: herstel zonder wijzigingen controleert ook bij de laatste stap de machtiging. De desktopopdracht --version identificeert het programma zonder UI of engine te starten; een Unix-binary zonder native UI meldt dit. Cross-kwalificatie van de Unix-desktop vereist desktop-unix.
+
+Niet verspreide ontwikkelbuild. Windows Rust-tests: 118 geslaagd, 6 overgeslagen, geen fouten. Openbare release blijft Build 50. Grafische interface ongewijzigd: previews met Build 50 blijven representatief; geen nieuwe Unix-binary verspreid.
+
+<!-- development-51:end -->
+
 ## Waarom NeuroLatch?
 
 AI-assistenten zijn krachtig, maar toegang tot lokale bestanden mag niet betekenen dat je de controle verliest. NeuroLatch streeft naar een transparante, configureerbare en lokale verbinding.

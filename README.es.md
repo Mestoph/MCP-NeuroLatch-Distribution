@@ -45,6 +45,17 @@ Windows x64: 117 pruebas Rust correctas, 6 omitidas, sin fallos. Motor probado e
 
 <!-- project-status:end -->
 
+<!-- development-51:start -->
+## Desarrollo — Build 51 (no distribuido)
+
+<!-- preview-build:50 -->
+
+Refuerzo OAuth: la recuperación sin cambios comprueba también la autorización final. El comando de escritorio --version identifica el ejecutable sin iniciar interfaz ni motor; los binarios Unix sin interfaz nativa se identifican. La cualificación cruzada del escritorio Unix exige desktop-unix.
+
+Build de desarrollo no distribuido. Pruebas Rust Windows: 118 correctas, 6 omitidas, sin fallos. La versión pública sigue siendo Build 50. Interfaz gráfica sin cambios: las capturas Build 50 siguen siendo representativas; no se distribuye ningún binario Unix nuevo.
+
+<!-- development-51:end -->
+
 ## ¿Por qué NeuroLatch?
 
 Los asistentes de IA son potentes, pero conectarlos a archivos locales no debería implicar perder el control. NeuroLatch busca una conexión transparente, configurable y local.

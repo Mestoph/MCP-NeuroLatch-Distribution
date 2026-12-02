@@ -45,6 +45,17 @@ Windows x64: 117 Rust-Tests bestanden, 6 ignoriert, keine Fehler. Engine unter L
 
 <!-- project-status:end -->
 
+<!-- development-51:start -->
+## Entwicklung — Build 51 (nicht veröffentlicht)
+
+<!-- preview-build:50 -->
+
+OAuth-Härtung: Wiederherstellung ohne Änderungen prüft auch am letzten Kontrollpunkt die Berechtigung. Der Desktop-Befehl --version meldet die Version ohne Oberfläche oder Engine zu starten; Unix-Binärdateien ohne native UI kennzeichnen sich. Unix-Desktop-Cross-Qualifikation erfordert desktop-unix.
+
+Nicht veröffentlichter Entwicklungsbuild. Windows-Rust-Tests: 118 bestanden, 6 ignoriert, keine Fehler. Öffentliche Version bleibt Build 50. Grafische Oberfläche unverändert: Build-50-Vorschauen bleiben repräsentativ; keine neue Unix-Distribution.
+
+<!-- development-51:end -->
+
 ## Warum NeuroLatch?
 
 KI-Assistenten sind leistungsfähig, doch der Zugriff auf lokale Dateien sollte keinen Kontrollverlust bedeuten. NeuroLatch soll diese Verbindung transparent, konfigurierbar und lokal gestalten.
