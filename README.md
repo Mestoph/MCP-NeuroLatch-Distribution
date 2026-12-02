@@ -45,16 +45,33 @@ Windows x64: 117 Rust tests passed, 6 ignored, no failures. Engine tested on Lin
 
 <!-- project-status:end -->
 
-<!-- development-51:start -->
-## Development — Build 51 (not distributed)
+<!-- development-52:start -->
+## Development — Build 52 (not distributed)
 
 <!-- preview-build:50 -->
+
+Ten new MCP tools: text statistics, numbered line reads, matching lines, file and directory comparison, extension summaries, duplicate detection, text append/prepend and line replacement. The development catalogue grows from 44 to 54 definitions, with seven additional read and three write tools.
+
+Tools are confined to the authorized workspace and integrated into the permission manager. Writes require the original SHA-256 and preserve encoding and BOM without implicit conversion. Bounded results expose their limits; directory metadata comparison does not prove equal contents. Build 52 is not distributed; Build 50 remains the public Windows x64 release.
+
+- **neurolatch_text_stats** — path, encoding?. Line, word, character and byte statistics, encoding and SHA-256, without returning text.
+- **neurolatch_read_file_lines** — path, start_line, line_count, encoding?. Numbered reads, up to 200 lines and 64 KiB of text, preserving line endings.
+- **neurolatch_find_file_lines** — path, query, encoding?. Case-sensitive literal search, up to 128 matching lines and 64 KiB of text.
+- **neurolatch_compare_files** — path, destination. Exact byte comparison, two files up to 4 MiB each, first difference and SHA-256.
+- **neurolatch_directory_summary** — path, depth?. Count files and bytes by extension in a bounded tree; partial results flagged.
+- **neurolatch_compare_directories** — path, destination, depth?. Compare relative names, types and sizes only; no guarantee of identical contents.
+- **neurolatch_find_duplicates** — path, depth?. Group files by equal size and SHA-256; bounded read budget, no deletion.
+- **neurolatch_append_file_text** — path, expected_sha256, content, encoding?. Append text without implicit newline; conditional replacement preserving encoding.
+- **neurolatch_prepend_file_text** — path, expected_sha256, content, encoding?. Prepend text without implicit newline; conditional replacement preserving encoding.
+- **neurolatch_replace_file_lines** — path, expected_sha256, start_line, line_count, content, encoding?. Replace 1 to 200 complete physical lines including terminators; SHA-256 required.
+
+**0.1.50 - Build 51**
 
 OAuth hardening: recovery with no changes also checks authorization at the final guard. The desktop --version command identifies the executable without starting the UI or engine; a Unix binary without native UI identifies itself explicitly. Unix desktop cross-qualification now requires the desktop-unix feature.
 
 Undistributed development build. Windows Rust tests: 118 passed, 6 ignored, no failures. Public release remains Build 50. Graphical interface unchanged: previews labelled Build 50 remain representative; no new Unix binary is distributed.
 
-<!-- development-51:end -->
+<!-- development-52:end -->
 
 ## Why NeuroLatch?
 

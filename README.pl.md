@@ -45,16 +45,33 @@ Windows x64: 117 testów Rust zaliczonych, 6 pominiętych, bez błędów. Silnik
 
 <!-- project-status:end -->
 
-<!-- development-51:start -->
-## Rozwój — Build 51 (bez dystrybucji)
+<!-- development-52:start -->
+## Rozwój — Build 52 (bez dystrybucji)
 
 <!-- preview-build:50 -->
+
+Dziesięć nowych narzędzi MCP: statystyki, odczyt i wyszukiwanie wierszy, porównanie plików i katalogów, podsumowanie rozszerzeń, duplikaty, dopisywanie tekstu na początku lub końcu i zamiana wierszy. Katalog rozwojowy rośnie z 44 do 54 definicji: siedem odczytu i trzy zapisu.
+
+Narzędzia są ograniczone do autoryzowanego obszaru i zintegrowane z zarządzaniem uprawnieniami. Zapis wymaga oryginalnego SHA-256 i zachowuje kodowanie i BOM. Ograniczone wyniki wskazują limity; porównanie metadanych katalogów nie dowodzi równości treści. Build 52 bez dystrybucji; Build 50 pozostaje publicznym wydaniem Windows x64.
+
+- **neurolatch_text_stats** — path, encoding?. Statystyki wierszy, słów, znaków, bajtów, kodowania i SHA-256, bez tekstu.
+- **neurolatch_read_file_lines** — path, start_line, line_count, encoding?. Numerowane wiersze, do 200 wierszy i 64 KiB tekstu, zachowane zakończenia.
+- **neurolatch_find_file_lines** — path, query, encoding?. Wyszukiwanie literalne z uwzględnieniem wielkości liter, do 128 wierszy i 64 KiB.
+- **neurolatch_compare_files** — path, destination. Dokładne porównanie bajtów, dwa pliki do 4 MiB, pierwsza różnica i SHA-256.
+- **neurolatch_directory_summary** — path, depth?. Liczba plików i bajtów według rozszerzeń; wyniki częściowe oznaczone.
+- **neurolatch_compare_directories** — path, destination, depth?. Porównuje wyłącznie nazwy względne, typy i rozmiary; bez gwarancji zgodności treści.
+- **neurolatch_find_duplicates** — path, depth?. Grupy o tym samym rozmiarze i SHA-256; ograniczony budżet odczytu, bez usuwania.
+- **neurolatch_append_file_text** — path, expected_sha256, content, encoding?. Dopisuje tekst na końcu bez niejawnego nowego wiersza; zamiana warunkowa z zachowaniem kodowania.
+- **neurolatch_prepend_file_text** — path, expected_sha256, content, encoding?. Dopisuje tekst na początku bez niejawnego nowego wiersza; zamiana warunkowa z zachowaniem kodowania.
+- **neurolatch_replace_file_lines** — path, expected_sha256, start_line, line_count, content, encoding?. Zamienia od 1 do 200 pełnych wierszy z terminatorami; SHA-256 wymagany.
+
+**0.1.50 - Build 51**
 
 Wzmocnienie OAuth: odzyskiwanie bez zmian również sprawdza uprawnienie na końcu. Polecenie pulpitu --version identyfikuje program bez uruchamiania interfejsu ani silnika; plik Unix bez natywnego UI sygnalizuje to. Kwalifikacja krzyżowa pulpitu Unix wymaga desktop-unix.
 
 Build rozwojowy bez dystrybucji. Testy Rust Windows: 118 zaliczonych, 6 pominiętych, bez błędów. Wydanie publiczne pozostaje Build 50. Interfejs graficzny bez zmian: podglądy Build 50 pozostają reprezentatywne; bez nowej dystrybucji Unix.
 
-<!-- development-51:end -->
+<!-- development-52:end -->
 
 ## Dlaczego NeuroLatch?
 

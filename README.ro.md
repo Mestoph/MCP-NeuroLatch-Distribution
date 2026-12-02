@@ -45,16 +45,33 @@ Windows x64: 117 teste Rust reușite, 6 ignorate, fără eșecuri. Motor testat 
 
 <!-- project-status:end -->
 
-<!-- development-51:start -->
-## Dezvoltare — Build 51 (nedistribuit)
+<!-- development-52:start -->
+## Dezvoltare — Build 52 (nedistribuit)
 
 <!-- preview-build:50 -->
+
+Zece instrumente MCP noi: statistici, citire și căutare pe linii, comparare fișiere și directoare, rezumat pe extensii, duplicate, adăugare text la început sau sfârșit și înlocuire linii. Catalogul de dezvoltare crește de la 44 la 54 definiții: șapte de citire și trei de scriere.
+
+Instrumentele sunt limitate la spațiul autorizat și integrate în gestionarea permisiunilor. Scrierea necesită SHA-256 original și păstrează codarea și BOM. Rezultatele limitate își indică limitele; compararea metadatelor directoarelor nu dovedește conținut egal. Build 52 nedistribuit; Build 50 rămâne versiunea publică Windows x64.
+
+- **neurolatch_text_stats** — path, encoding?. Statistici linii, cuvinte, caractere, octeți, codare și SHA-256, fără text.
+- **neurolatch_read_file_lines** — path, start_line, line_count, encoding?. Citire numerotată, maximum 200 linii și 64 KiB text, terminatori păstrați.
+- **neurolatch_find_file_lines** — path, query, encoding?. Căutare literală sensibilă la majuscule, maximum 128 linii și 64 KiB.
+- **neurolatch_compare_files** — path, destination. Comparare exactă a octeților, două fișiere de maximum 4 MiB, prima diferență și SHA-256.
+- **neurolatch_directory_summary** — path, depth?. Număr de fișiere și octeți pe extensii, arbore limitat; rezultate parțiale marcate.
+- **neurolatch_compare_directories** — path, destination, depth?. Compară doar nume relative, tipuri și dimensiuni; fără garanția conținutului identic.
+- **neurolatch_find_duplicates** — path, depth?. Grupe după dimensiune și SHA-256 egale; buget de citire limitat, fără ștergere.
+- **neurolatch_append_file_text** — path, expected_sha256, content, encoding?. Adaugă text la sfârșit fără linie nouă implicită; înlocuire condiționată cu păstrarea codării.
+- **neurolatch_prepend_file_text** — path, expected_sha256, content, encoding?. Adaugă text la început fără linie nouă implicită; înlocuire condiționată cu păstrarea codării.
+- **neurolatch_replace_file_lines** — path, expected_sha256, start_line, line_count, content, encoding?. Înlocuiește 1–200 linii complete inclusiv terminatori; SHA-256 obligatoriu.
+
+**0.1.50 - Build 51**
 
 Consolidare OAuth: recuperarea fără modificări verifică și autorizarea finală. Comanda desktop --version identifică executabilul fără pornirea interfeței sau motorului; un binar Unix fără UI nativă se identifică explicit. Calificarea încrucișată desktop Unix necesită desktop-unix.
 
 Build de dezvoltare nedistribuit. Teste Rust Windows: 118 reușite, 6 ignorate, fără eșecuri. Versiunea publică rămâne Build 50. Interfața grafică neschimbată: capturile Build 50 rămân reprezentative; niciun binar Unix nou distribuit.
 
-<!-- development-51:end -->
+<!-- development-52:end -->
 
 ## De ce NeuroLatch?
 
