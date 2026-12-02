@@ -45,10 +45,19 @@ Windows x64 : 117 tests Rust réussis, 6 ignorés, aucun échec. Moteur testé s
 
 <!-- project-status:end -->
 
-<!-- development-61:start -->
-## Développement — Build 61 (non distribué)
+<!-- development-62:start -->
+## Développement - Build 62 (non distribué)
 
 <!-- preview-build:50 -->
+
+Deux outils JSON Lines, 118 définitions : lecture JSON Pointer RFC 6901 et insertion avant un enregistrement.
+
+SHA-256 original requis, permissions conservées. Tests STDIO Windows et 24 refus HTTP validés. Build 50 reste public.
+
+- **neurolatch_read_jsonl_pointer** — path, expected_sha256, record, pointer, encoding?. Lit une valeur JSON exacte.
+- **neurolatch_insert_jsonl_record** — path, expected_sha256, record, json_text, encoding?. Insère avant un enregistrement.
+
+**0.1.60 - Build 61**
 
 Six nouveaux outils JSON Lines : validation, liste paginée des métadonnées, lecture, remplacement, ajout et suppression d'un enregistrement. Le catalogue passe de 110 à 116 définitions. Une valeur JSON stricte par ligne physique, sans clés dupliquées ni lignes vides, conservation des lexèmes numériques et de l'encodage.
 
@@ -196,7 +205,7 @@ Renforcement du contrôle OAuth : une récupération sans modification vérifie 
 
 Build de développement non distribué. Tests Rust Windows : 118 réussis, 6 ignorés, aucun échec. La distribution publique reste le Build 50. Interface graphique inchangée : les captures identifiées Build 50 restent représentatives ; aucun nouveau binaire Unix n’est distribué.
 
-<!-- development-61:end -->
+<!-- development-62:end -->
 
 ## Pourquoi NeuroLatch ?
 
