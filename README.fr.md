@@ -45,10 +45,25 @@ Windows x64 : 117 tests Rust réussis, 6 ignorés, aucun échec. Moteur testé s
 
 <!-- project-status:end -->
 
-<!-- development-55:start -->
-## Développement — Build 55 (non distribué)
+<!-- development-56:start -->
+## Développement — Build 56 (non distribué)
 
 <!-- preview-build:50 -->
+
+Huit nouveaux outils MCP : validation JSON stricte, lecture et pagination par JSON Pointer, remplacement et suppression ciblés, contrôle d'encodage, recherche d'octets et création de fichiers binaires. Le catalogue de développement passe de 81 à 89 définitions (5 lectures et 3 écritures).
+
+Les éditions JSON préservent les textes, nombres et encodages non concernés ; les clés dupliquées et documents excessifs sont refusés (4 Mio sur disque, 64 niveaux, 65 536 nœuds, plage numérique prise en charge par le parseur). SHA-256 obligatoire pour les éditions et les lectures ciblées. Recherche binaire chevauchante jusqu'à 32 Mio, motif de 256 octets, 128 résultats par page ; création exclusive jusqu'à 1 Mio avec SHA-256 et liens physiques requis. Aucun accès automatique supplémentaire. Le Build 50 reste la distribution publique Windows x64 ; le Build 56 n'est pas distribué.
+
+- **neurolatch_validate_json** — path, encoding?. Validation stricte, métadonnées et SHA-256 sans contenu.
+- **neurolatch_read_json_pointer** — path, pointer, expected_sha256, encoding?. Valeur JSON exacte par pointeur RFC 6901, 64 Kio maximum.
+- **neurolatch_list_json_children** — path, pointer, expected_sha256, offset?, limit?, encoding?. Liste paginée des enfants sans leurs valeurs, 64 entrées maximum.
+- **neurolatch_replace_json_pointer** — path, pointer, expected_sha256, json_text, encoding?. Remplace une valeur existante par un texte JSON valide, 256 Kio maximum.
+- **neurolatch_remove_json_pointer** — path, pointer, expected_sha256, confirm=true, encoding?. Supprime un membre ou élément existant, jamais la racine.
+- **neurolatch_text_encoding_info** — path, encoding?. BOM, fins de ligne et aller-retour exact, sans exposer le contenu.
+- **neurolatch_search_binary_pattern** — path, expected_sha256, pattern_base64, offset. Recherche exacte chevauchante de 1 à 256 octets, pagination des positions.
+- **neurolatch_create_binary_file** — path, base64, expected_sha256. Création binaire exclusive jusqu'à 1 Mio, SHA-256 vérifié.
+
+**0.1.54 - Build 55**
 
 Sept nouveaux outils MCP de supervision interne : profils, démarrage, inventaire, état, sortie binaire, annulation et oubli de session. Le catalogue de développement passe de 74 à 81 définitions. Les restrictions du propriétaire sont désormais héritées transitivement par les outils dépendants.
 
@@ -119,7 +134,7 @@ Renforcement du contrôle OAuth : une récupération sans modification vérifie 
 
 Build de développement non distribué. Tests Rust Windows : 118 réussis, 6 ignorés, aucun échec. La distribution publique reste le Build 50. Interface graphique inchangée : les captures identifiées Build 50 restent représentatives ; aucun nouveau binaire Unix n’est distribué.
 
-<!-- development-55:end -->
+<!-- development-56:end -->
 
 ## Pourquoi NeuroLatch ?
 

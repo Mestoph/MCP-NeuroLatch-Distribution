@@ -45,10 +45,25 @@ Windows x64: 117 teste Rust reușite, 6 ignorate, fără eșecuri. Motor testat 
 
 <!-- project-status:end -->
 
-<!-- development-55:start -->
-## Dezvoltare — Build 55 (nedistribuit)
+<!-- development-56:start -->
+## Dezvoltare — Build 56 (nedistribuit)
 
 <!-- preview-build:50 -->
+
+Opt instrumente MCP noi: validare JSON strictă, citire și paginare JSON Pointer, înlocuire și eliminare țintite, inspecție codare, căutare octeți și creare binară. Catalogul de dezvoltare crește de la 81 la 89 definiții (5 de citire și 3 de scriere).
+
+Editările JSON păstrează textul, numerele și codarea neafectate; resping chei duplicate și documente excesive (4 MiB pe disc, 64 niveluri, 65.536 noduri, interval numeric suportat). SHA-256 obligatoriu pentru editări și citiri țintite. Căutare binară suprapusă până la 32 MiB, model 256 octeți, 128 rezultate pe pagină; creare exclusivă până la 1 MiB cu SHA-256 și legături fizice. Fără acces suplimentar automat. Build 50 rămâne public Windows x64; Build 56 nedistribuit.
+
+- **neurolatch_validate_json** — path, encoding?. Validare strictă, metadate și SHA-256 fără conținut.
+- **neurolatch_read_json_pointer** — path, pointer, expected_sha256, encoding?. Valoare JSON exactă prin pointer RFC 6901, până la 64 KiB.
+- **neurolatch_list_json_children** — path, pointer, expected_sha256, offset?, limit?, encoding?. Metadate paginate ale copiilor fără valori, până la 64 intrări.
+- **neurolatch_replace_json_pointer** — path, pointer, expected_sha256, json_text, encoding?. Înlocuiește valoare existentă cu text JSON valid, până la 256 KiB.
+- **neurolatch_remove_json_pointer** — path, pointer, expected_sha256, confirm=true, encoding?. Elimină membru sau element existent, niciodată rădăcina.
+- **neurolatch_text_encoding_info** — path, encoding?. BOM, terminatoare și conversie reversibilă exactă, fără conținut.
+- **neurolatch_search_binary_pattern** — path, expected_sha256, pattern_base64, offset. Căutare exactă suprapusă de 1–256 octeți, poziții paginate.
+- **neurolatch_create_binary_file** — path, base64, expected_sha256. Creare binară exclusivă până la 1 MiB, SHA-256 verificat.
+
+**0.1.54 - Build 55**
 
 Șapte instrumente MCP noi de supraveghere internă: profiluri, pornire, listă, stare, ieșire binară, anulare și uitare sesiune. Catalogul de dezvoltare crește de la 74 la 81 definiții. Restricțiile proprietarului sunt moștenite tranzitiv.
 
@@ -119,7 +134,7 @@ Consolidare OAuth: recuperarea fără modificări verifică și autorizarea fina
 
 Build de dezvoltare nedistribuit. Teste Rust Windows: 118 reușite, 6 ignorate, fără eșecuri. Versiunea publică rămâne Build 50. Interfața grafică neschimbată: capturile Build 50 rămân reprezentative; niciun binar Unix nou distribuit.
 
-<!-- development-55:end -->
+<!-- development-56:end -->
 
 ## De ce NeuroLatch?
 
