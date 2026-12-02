@@ -45,10 +45,25 @@ Windows x64: 117 test Rust superati, 6 ignorati, nessun errore. Motore testato s
 
 <!-- project-status:end -->
 
-<!-- development-59:start -->
-## Sviluppo — Build 59 (non distribuita)
+<!-- development-60:start -->
+## Sviluppo — Build 60 (non distribuita)
 
 <!-- preview-build:50 -->
+
+Otto strumenti MCP: validazione CSV, lettura paginata e di celle, sostituzione cella, aggiunta e rimozione righe, impronta e verifica directory visibili. Da 102 a 110 definizioni. CSV letterale rettangolare con virgole, virgolette raddoppiate e celle multilinea, senza intestazione implicita né valutazione formule. Le modifiche preservano byte non interessati e codifica.
+
+CSV: 4 MiB su disco, 8192 righe, 128 colonne, 65536 celle, 16 KiB per cella, 64 righe per pagina e limite risposta; SHA-256 per accessi mirati e modifiche. Impronte directory coprono nomi, cartelle e contenuti regolari visibili, rifiutano scansioni parziali e non sono snapshot atomici. Programmi esterni Windows hanno 256 MiB di memoria impegnata per Job Object, senza limite CPU o sandbox file/rete. Build 50 resta pubblico Windows x64; Build 60 non distribuita.
+
+- **neurolatch_validate_csv** — path, encoding?. Validare CSV letterale e dimensioni senza valori.
+- **neurolatch_read_csv_rows** — path, expected_sha256, offset?, limit?, encoding?. Leggere righe paginate, indice da zero.
+- **neurolatch_read_csv_cell** — path, expected_sha256, row, column, encoding?. Leggere cella letterale, indici da zero.
+- **neurolatch_replace_csv_cell** — path, expected_sha256, row, column, value, encoding?. Sostituire cella, preservare byte non interessati.
+- **neurolatch_append_csv_row** — path, expected_sha256, json_text, encoding?. Aggiungere riga da array JSON di stringhe.
+- **neurolatch_remove_csv_row** — path, expected_sha256, row, confirm=true, encoding?. Rimuovere riga confermata, mai ultima rimanente.
+- **neurolatch_directory_fingerprint** — path, depth?. Hash inventario visibile limitato; rifiutare scansioni parziali.
+- **neurolatch_verify_directory_fingerprint** — path, depth?, expected_sha256. Ricalcolare impronta visibile e confrontare senza modifiche.
+
+**0.1.58 - Build 59**
 
 Primo avvio di programmi esterni preapprovati su Windows e nuova verifica del profilo. Da 101 a 102 definizioni. Associazione atomica Job Object alla creazione, avvio sospeso, ereditarietà esplicita dei flussi e arresto gruppo per annullamento, scadenza, uscita padre o arresto motore.
 
@@ -168,7 +183,7 @@ Rafforzamento OAuth: il recupero senza modifiche controlla anche l’autorizzazi
 
 Build di sviluppo non distribuita. Test Rust Windows: 118 superati, 6 ignorati, nessun errore. La versione pubblica resta Build 50. Interfaccia grafica invariata: le anteprime Build 50 restano rappresentative; nessun nuovo binario Unix distribuito.
 
-<!-- development-59:end -->
+<!-- development-60:end -->
 
 ## Perché NeuroLatch?
 

@@ -45,10 +45,25 @@ Windows x64: 117 teste Rust reușite, 6 ignorate, fără eșecuri. Motor testat 
 
 <!-- project-status:end -->
 
-<!-- development-59:start -->
-## Dezvoltare — Build 59 (nedistribuit)
+<!-- development-60:start -->
+## Dezvoltare — Build 60 (nedistribuit)
 
 <!-- preview-build:50 -->
+
+Opt instrumente MCP: validare CSV, citire paginată de rânduri și celule, înlocuire celulă, adăugare și eliminare rânduri, amprentă și verificare director vizibil. De la 102 la 110 definiții. CSV literal dreptunghiular cu virgule, ghilimele dublate și celule multilinie, fără antet implicit sau evaluarea formulelor. Editările păstrează octeții neafectați și codarea.
+
+CSV: 4 MiB pe disc, 8192 rânduri, 128 coloane, 65536 celule, 16 KiB per celulă, 64 rânduri per pagină și buget de răspuns; SHA-256 pentru acces țintit și editări. Amprentele acoperă numele, directoarele și conținutul regulat vizibil, refuză scanările parțiale și nu sunt instantanee atomice. Programele externe Windows au plafon de 256 MiB memorie angajată per Job Object, fără limită CPU sau izolare fișiere/rețea. Build 50 rămâne public Windows x64; Build 60 nedistribuit.
+
+- **neurolatch_validate_csv** — path, encoding?. Validare CSV literal și dimensiuni fără valori.
+- **neurolatch_read_csv_rows** — path, expected_sha256, offset?, limit?, encoding?. Citire paginată a rândurilor, index de la zero.
+- **neurolatch_read_csv_cell** — path, expected_sha256, row, column, encoding?. Citește celulă literală, indici de la zero.
+- **neurolatch_replace_csv_cell** — path, expected_sha256, row, column, value, encoding?. Înlocuiește celulă, păstrează octeții neafectați.
+- **neurolatch_append_csv_row** — path, expected_sha256, json_text, encoding?. Adaugă rând din tablou JSON de șiruri.
+- **neurolatch_remove_csv_row** — path, expected_sha256, row, confirm=true, encoding?. Elimină rând confirmat, niciodată ultimul rămas.
+- **neurolatch_directory_fingerprint** — path, depth?. Amprentă inventar vizibil limitat; refuză scanări parțiale.
+- **neurolatch_verify_directory_fingerprint** — path, depth?, expected_sha256. Recalculează amprenta vizibilă și compară fără modificare.
+
+**0.1.58 - Build 59**
 
 Prima lansare de programe externe preaprobate în Windows și verificare nouă de profil. De la 101 la 102 definiții. Asociere atomică Job Object la creare, lansare suspendată, moștenire explicită a fluxurilor și oprire grup la anulare, expirare, ieșirea părintelui sau oprirea motorului.
 
@@ -168,7 +183,7 @@ Consolidare OAuth: recuperarea fără modificări verifică și autorizarea fina
 
 Build de dezvoltare nedistribuit. Teste Rust Windows: 118 reușite, 6 ignorate, fără eșecuri. Versiunea publică rămâne Build 50. Interfața grafică neschimbată: capturile Build 50 rămân reprezentative; niciun binar Unix nou distribuit.
 
-<!-- development-59:end -->
+<!-- development-60:end -->
 
 ## De ce NeuroLatch?
 

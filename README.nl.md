@@ -45,10 +45,25 @@ Windows x64: 117 Rust-tests geslaagd, 6 overgeslagen, geen fouten. Engine getest
 
 <!-- project-status:end -->
 
-<!-- development-59:start -->
-## Ontwikkeling — Build 59 (niet verspreid)
+<!-- development-60:start -->
+## Ontwikkeling — Build 60 (niet verspreid)
 
 <!-- preview-build:50 -->
+
+Acht nieuwe MCP-tools: CSV-validatie, rijen per pagina, cel lezen en vervangen, rij toevoegen en verwijderen, zichtbare mapvingerafdruk en verificatie. Van 102 naar 110 definities. Rechthoekige letterlijke CSV-tabellen met komma's, dubbele aanhalingstekens en meerregelige cellen, zonder impliciete kopregel of formule-evaluatie. Bewerkingen behouden overige bytes en codering.
+
+CSV: 4 MiB op schijf, 8192 rijen, 128 kolommen, 65536 cellen, 16 KiB per cel, 64 rijen per pagina en antwoordbudget; SHA-256 voor gerichte toegang en wijzigingen. Mapvingerafdrukken omvatten zichtbare namen, mappen en gewone bestandsinhoud, weigeren gedeeltelijke scans en zijn geen atomaire snapshots. Windows-programma's krijgen 256 MiB gecommitteerd geheugen per Job Object, geen CPU-limiet of bestands-/netwerksandbox. Build 50 blijft openbaar Windows x64; Build 60 niet verspreid.
+
+- **neurolatch_validate_csv** — path, encoding?. Valideer letterlijk CSV en afmetingen zonder waarden.
+- **neurolatch_read_csv_rows** — path, expected_sha256, offset?, limit?, encoding?. Lees rijen per pagina, index vanaf nul.
+- **neurolatch_read_csv_cell** — path, expected_sha256, row, column, encoding?. Lees letterlijke cel, indices vanaf nul.
+- **neurolatch_replace_csv_cell** — path, expected_sha256, row, column, value, encoding?. Vervang cel, behoud overige bytes.
+- **neurolatch_append_csv_row** — path, expected_sha256, json_text, encoding?. Voeg rij toe uit JSON-array met strings.
+- **neurolatch_remove_csv_row** — path, expected_sha256, row, confirm=true, encoding?. Verwijder bevestigde rij, nooit laatste resterende rij.
+- **neurolatch_directory_fingerprint** — path, depth?. Hash begrensde zichtbare inventaris; weiger deelscans.
+- **neurolatch_verify_directory_fingerprint** — path, depth?, expected_sha256. Herbereken zichtbare vingerafdruk en vergelijk zonder wijziging.
+
+**0.1.58 - Build 59**
 
 Eerste start van vooraf goedgekeurde externe Windows-programma's en nieuwe profielcontrole. Van 101 naar 102 definities. Atomische Job Object-toewijzing bij aanmaak, geschorste start, expliciete standaardhandles en groepsbeëindiging bij annulering, timeout, ouderexit of motorstop.
 
@@ -168,7 +183,7 @@ OAuth-versterking: herstel zonder wijzigingen controleert ook bij de laatste sta
 
 Niet verspreide ontwikkelbuild. Windows Rust-tests: 118 geslaagd, 6 overgeslagen, geen fouten. Openbare release blijft Build 50. Grafische interface ongewijzigd: previews met Build 50 blijven representatief; geen nieuwe Unix-binary verspreid.
 
-<!-- development-59:end -->
+<!-- development-60:end -->
 
 ## Waarom NeuroLatch?
 

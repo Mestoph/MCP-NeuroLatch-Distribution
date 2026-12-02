@@ -45,10 +45,25 @@ Windows x64: 117 Rust tests passed, 6 ignored, no failures. Engine tested on Lin
 
 <!-- project-status:end -->
 
-<!-- development-59:start -->
-## Development — Build 59 (not distributed)
+<!-- development-60:start -->
+## Development — Build 60 (not distributed)
 
 <!-- preview-build:50 -->
+
+Eight new MCP tools: CSV validation, paginated row and targeted cell reading, cell replacement, row append and removal, visible directory fingerprint and verification. The catalogue grows from 102 to 110 definitions. CSV uses rectangular literal comma-separated tables, doubled quotes and multiline cells, with no implicit header or formula evaluation. Edits preserve unaffected bytes and encoding.
+
+CSV: 4 MiB on disk, 8,192 rows, 128 columns, 65,536 cells, 16 KiB per cell, 64-row pagination and response budget; SHA-256 required for targeted access and edits. Directory fingerprints cover visible names, directories and regular file contents, reject partial scans and are not atomic snapshots. Windows external programs now have a 256 MiB committed-memory cap per Job Object, not a CPU cap or filesystem/network sandbox. Build 50 remains public Windows x64; Build 60 undistributed.
+
+- **neurolatch_validate_csv** — path, encoding?. Validate literal CSV and dimensions without values.
+- **neurolatch_read_csv_rows** — path, expected_sha256, offset?, limit?, encoding?. Read paginated rows, zero-based offset.
+- **neurolatch_read_csv_cell** — path, expected_sha256, row, column, encoding?. Read a literal cell, zero-based indices.
+- **neurolatch_replace_csv_cell** — path, expected_sha256, row, column, value, encoding?. Replace one cell, preserve unaffected bytes.
+- **neurolatch_append_csv_row** — path, expected_sha256, json_text, encoding?. Append a row from a JSON array of strings.
+- **neurolatch_remove_csv_row** — path, expected_sha256, row, confirm=true, encoding?. Remove a confirmed row, never the final remaining row.
+- **neurolatch_directory_fingerprint** — path, depth?. Hash bounded visible inventory; reject partial scans.
+- **neurolatch_verify_directory_fingerprint** — path, depth?, expected_sha256. Recompute visible fingerprint and compare, without mutation.
+
+**0.1.58 - Build 59**
 
 First launch of preapproved external programs on Windows and new profile verification tool. The catalogue grows from 101 to 102 definitions. Atomic Job Object assignment at creation, suspended launch, explicit standard-handle inheritance, group termination on cancellation, timeout, parent exit or engine shutdown.
 
@@ -168,7 +183,7 @@ OAuth hardening: recovery with no changes also checks authorization at the final
 
 Undistributed development build. Windows Rust tests: 118 passed, 6 ignored, no failures. Public release remains Build 50. Graphical interface unchanged: previews labelled Build 50 remain representative; no new Unix binary is distributed.
 
-<!-- development-59:end -->
+<!-- development-60:end -->
 
 ## Why NeuroLatch?
 
