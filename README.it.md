@@ -45,6 +45,41 @@ Test Windows: 107 superati, 6 ignorati. Si distribuisce solo Windows x64; Linux 
 
 <!-- project-status:end -->
 
+<!-- development-50:start -->
+## Sviluppo — Build 50 (non distribuita)
+
+Recupero OAuth opzionale e separato: conferma e revisione esatta, attività in corso marcate interrotte senza avviare o fermare processi. Tre permessi revocabili; revocare un requisito rimuove i dipendenti.
+
+Build di sviluppo non distribuita. Test Rust Windows: 117 superati, 6 ignorati, nessun errore. La versione pubblica resta Build 45. Provider OAuth esterno e tunnel ospitato non qualificati per queste funzioni.
+
+Motore testato su Linux x64 WSL e Linux ARM64 QEMU; nessuna qualifica ARM64 nativa o desktop Unix. Provider OAuth esterno non qualificato.
+
+**0.1.48 - Build 49**
+
+Scrittura OAuth opzionale per creare attività e registrare cambi di stato. Consenso e scope separati, controllo revisione prima della sostituzione atomica. Revoca indipendente della scrittura.
+
+Build di sviluppo non distribuita. Test Rust Windows: 115 superati, 6 ignorati, nessun errore. La versione pubblica resta Build 45. Provider OAuth esterno e tunnel ospitato non qualificati per queste funzioni.
+
+**0.1.47 - Build 48**
+
+Revoca rafforzata dopo variazione rilevata della chiave o archiviazione/ripristino del progetto. Motore Linux ARM64 eseguito in QEMU; non è qualificazione nativa.
+
+Build di sviluppo non distribuita. Test Rust Windows: 113 superati, 6 ignorati, nessun errore. La versione pubblica resta Build 45. Provider OAuth esterno e tunnel ospitato non qualificati per queste funzioni.
+
+**0.1.46 - Build 47**
+
+Lettura progetto via MCP HTTP con OAuth rigoroso, consenso locale e scope dedicato. Catalogo isolato e revoca in amministrazione protetta. Nessuna scrittura o recupero HTTP.
+
+Build di sviluppo non distribuita. Test Rust Windows: 113 superati, 6 ignorati, nessun errore. La versione pubblica resta Build 45. Provider OAuth esterno e tunnel ospitato non qualificati per queste funzioni.
+
+**0.1.45 - Build 46**
+
+Validazione OAuth più rigorosa e gestione dei segreti. Permessi interni di lettura preparati, senza attivazione HTTP. Pacchettizzazione e promozione pubblica separate.
+
+Build di sviluppo non distribuita. Test Rust Windows: 111 superati, 6 ignorati, nessun errore. La versione pubblica resta Build 45. Provider OAuth esterno e tunnel ospitato non qualificati per queste funzioni.
+
+<!-- development-50:end -->
+
 ## Perché NeuroLatch?
 
 Gli assistenti IA sono potenti, ma collegarli ai file locali non dovrebbe significare perdere il controllo. NeuroLatch mira a rendere la connessione trasparente, configurabile e locale.
@@ -367,6 +402,17 @@ Amministrazione rapida, menu di notifica e amministrazione web.
 [overview](assets/previews/candidate/overview-it-light.png) | [connections](assets/previews/candidate/connections-it-light.png) | [settings](assets/previews/candidate/settings-it-light.png) | [logs](assets/previews/candidate/logs-it-light.png) | [tools](assets/previews/candidate/tools-it-light.png) | [clients](assets/previews/candidate/clients-it-light.png)
 
 <!-- candidate-gallery-end -->
+
+[Autorizzazioni OAuth del progetto — esempio fittizio](https://mcp.mestoph.net/docs/?lang=it#development-50-preview)
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/help/development-50/oauth-it-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="assets/help/development-50/oauth-it-light.png">
+  <img src="assets/help/development-50/oauth-it-light.png" alt="Autorizzazioni OAuth del progetto — esempio fittizio" width="100%">
+</picture>
+
+[Tema chiaro](assets/help/development-50/oauth-it-light.png) | [Tema scuro](assets/help/development-50/oauth-it-dark.png)
+
 
 
 **0.1.44 — Build 45**

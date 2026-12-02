@@ -45,6 +45,41 @@ Pruebas Windows: 107 correctas, 6 omitidas. Solo se distribuye Windows x64; Linu
 
 <!-- project-status:end -->
 
+<!-- development-50:start -->
+## Desarrollo — Build 50 (no distribuido)
+
+Recuperación OAuth opcional y separada: confirmación y revisión exacta, marcar tareas en curso como interrumpidas sin iniciar ni detener procesos. Tres permisos revocables; revocar un requisito retira los dependientes.
+
+Build de desarrollo no distribuido. Pruebas Rust Windows: 117 correctas, 6 omitidas, sin fallos. La versión pública sigue siendo Build 45. Proveedor OAuth externo y túnel alojado no cualificados para estas funciones.
+
+Motor probado en Linux x64 WSL y Linux ARM64 QEMU; sin cualificación ARM64 nativa ni escritorio Unix. Proveedor OAuth externo no cualificado.
+
+**0.1.48 - Build 49**
+
+Escritura OAuth opcional para crear tareas y registrar cambios de estado. Consentimiento y ámbito separados, revisión y nueva comprobación antes del reemplazo atómico. Revocación independiente de escritura.
+
+Build de desarrollo no distribuido. Pruebas Rust Windows: 115 correctas, 6 omitidas, sin fallos. La versión pública sigue siendo Build 45. Proveedor OAuth externo y túnel alojado no cualificados para estas funciones.
+
+**0.1.47 - Build 48**
+
+Revocación reforzada ante cambios observados de clave o archivo/restauración del proyecto autorizado. Motor Linux ARM64 ejecutado bajo QEMU; no es cualificación nativa.
+
+Build de desarrollo no distribuido. Pruebas Rust Windows: 113 correctas, 6 omitidas, sin fallos. La versión pública sigue siendo Build 45. Proveedor OAuth externo y túnel alojado no cualificados para estas funciones.
+
+**0.1.46 - Build 47**
+
+Lectura de proyecto mediante MCP HTTP con OAuth estricto, consentimiento local y ámbito dedicado. Catálogo aislado y revocación en administración protegida. Sin escritura ni recuperación HTTP.
+
+Build de desarrollo no distribuido. Pruebas Rust Windows: 113 correctas, 6 omitidas, sin fallos. La versión pública sigue siendo Build 45. Proveedor OAuth externo y túnel alojado no cualificados para estas funciones.
+
+**0.1.45 - Build 46**
+
+Validación OAuth más estricta y mejor gestión de secretos. Permisos internos de lectura preparados, sin activación HTTP todavía. Empaquetado y promoción pública separados.
+
+Build de desarrollo no distribuido. Pruebas Rust Windows: 111 correctas, 6 omitidas, sin fallos. La versión pública sigue siendo Build 45. Proveedor OAuth externo y túnel alojado no cualificados para estas funciones.
+
+<!-- development-50:end -->
+
 ## ¿Por qué NeuroLatch?
 
 Los asistentes de IA son potentes, pero conectarlos a archivos locales no debería implicar perder el control. NeuroLatch busca una conexión transparente, configurable y local.
@@ -138,6 +173,17 @@ Administración rápida, menú de notificación y administración web.
 [overview](assets/previews/candidate/overview-es-light.png) | [connections](assets/previews/candidate/connections-es-light.png) | [settings](assets/previews/candidate/settings-es-light.png) | [logs](assets/previews/candidate/logs-es-light.png) | [tools](assets/previews/candidate/tools-es-light.png) | [clients](assets/previews/candidate/clients-es-light.png)
 
 <!-- candidate-gallery-end -->
+
+[Permisos OAuth de proyecto — ejemplo ficticio](https://mcp.mestoph.net/docs/?lang=es#development-50-preview)
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/help/development-50/oauth-es-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="assets/help/development-50/oauth-es-light.png">
+  <img src="assets/help/development-50/oauth-es-light.png" alt="Permisos OAuth de proyecto — ejemplo ficticio" width="100%">
+</picture>
+
+[Tema claro](assets/help/development-50/oauth-es-light.png) | [Tema oscuro](assets/help/development-50/oauth-es-dark.png)
+
 
 
 ## Funciones actuales

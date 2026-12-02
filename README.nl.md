@@ -45,6 +45,41 @@ Windows-tests: 107 geslaagd, 6 overgeslagen. Alleen Windows x64 wordt verspreid;
 
 <!-- project-status:end -->
 
+<!-- development-50:start -->
+## Ontwikkeling — Build 50 (niet verspreid)
+
+Optioneel afzonderlijk OAuth-herstel: bevestiging en exacte revisie, lopende taken als onderbroken markeren zonder processen te starten of stoppen. Drie rechten intrekbaar via beheer; intrekking van een voorwaarde verwijdert afhankelijke rechten.
+
+Niet verspreide ontwikkelbuild. Windows Rust-tests: 117 geslaagd, 6 overgeslagen, geen fouten. Openbare release blijft Build 45. Externe OAuth-provider en gehoste tunnel niet gekwalificeerd voor deze functies.
+
+Engine getest op Linux x64 WSL en Linux ARM64 QEMU; geen native ARM64- of Unix-desktopkwalificatie. Externe OAuth-provider niet gekwalificeerd.
+
+**0.1.48 - Build 49**
+
+Optioneel OAuth-schrijven maakt taken aan en registreert statuswijzigingen. Aparte toestemming en scope, revisiecontrole en hercontrole vóór atomische vervanging. Schrijven kan apart worden ingetrokken.
+
+Niet verspreide ontwikkelbuild. Windows Rust-tests: 115 geslaagd, 6 overgeslagen, geen fouten. Openbare release blijft Build 45. Externe OAuth-provider en gehoste tunnel niet gekwalificeerd voor deze functies.
+
+**0.1.47 - Build 48**
+
+Sterkere intrekking bij waargenomen sleutelwijziging of archivering/herstel van het toegestane project. Linux ARM64-engine draait onder QEMU; geen native kwalificatie.
+
+Niet verspreide ontwikkelbuild. Windows Rust-tests: 113 geslaagd, 6 overgeslagen, geen fouten. Openbare release blijft Build 45. Externe OAuth-provider en gehoste tunnel niet gekwalificeerd voor deze functies.
+
+**0.1.46 - Build 47**
+
+Projectlezen via HTTP MCP met strikte OAuth, lokale toestemming en eigen scope. Geïsoleerde tools en intrekking via beveiligd beheer. Geen HTTP-schrijven of herstel.
+
+Niet verspreide ontwikkelbuild. Windows Rust-tests: 113 geslaagd, 6 overgeslagen, geen fouten. Openbare release blijft Build 45. Externe OAuth-provider en gehoste tunnel niet gekwalificeerd voor deze functies.
+
+**0.1.45 - Build 46**
+
+Striktere OAuth-scopevalidatie en behandeling van geheimen. Interne leesmachtigingen voorbereid, nog zonder HTTP-activering. Verpakking en openbare promotie zijn gescheiden.
+
+Niet verspreide ontwikkelbuild. Windows Rust-tests: 111 geslaagd, 6 overgeslagen, geen fouten. Openbare release blijft Build 45. Externe OAuth-provider en gehoste tunnel niet gekwalificeerd voor deze functies.
+
+<!-- development-50:end -->
+
 ## Waarom NeuroLatch?
 
 AI-assistenten zijn krachtig, maar toegang tot lokale bestanden mag niet betekenen dat je de controle verliest. NeuroLatch streeft naar een transparante, configureerbare en lokale verbinding.
@@ -138,6 +173,17 @@ Snelbeheer, meldingsmenu en webbeheer.
 [overview](assets/previews/candidate/overview-nl-light.png) | [connections](assets/previews/candidate/connections-nl-light.png) | [settings](assets/previews/candidate/settings-nl-light.png) | [logs](assets/previews/candidate/logs-nl-light.png) | [tools](assets/previews/candidate/tools-nl-light.png) | [clients](assets/previews/candidate/clients-nl-light.png)
 
 <!-- candidate-gallery-end -->
+
+[OAuth-projectmachtigingen — fictief voorbeeld](https://mcp.mestoph.net/docs/?lang=nl#development-50-preview)
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/help/development-50/oauth-nl-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="assets/help/development-50/oauth-nl-light.png">
+  <img src="assets/help/development-50/oauth-nl-light.png" alt="OAuth-projectmachtigingen — fictief voorbeeld" width="100%">
+</picture>
+
+[Licht thema](assets/help/development-50/oauth-nl-light.png) | [Donker thema](assets/help/development-50/oauth-nl-dark.png)
+
 
 
 ## Huidige functies
