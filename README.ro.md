@@ -45,10 +45,25 @@ Windows x64: 117 teste Rust reușite, 6 ignorate, fără eșecuri. Motor testat 
 
 <!-- project-status:end -->
 
-<!-- development-56:start -->
-## Dezvoltare — Build 56 (nedistribuit)
+<!-- development-57:start -->
+## Dezvoltare — Build 57 (nedistribuit)
 
 <!-- preview-build:50 -->
+
+Opt instrumente MCP: validare, inventar și citire INI, înlocuire, adăugare și eliminare chei, inserare membri JSON și elemente de tablouri. De la 89 la 97 definiții (3 citire, 5 scriere).
+
+Dialect INI literal strict: identificatori ASCII, =, comentarii pe linie întreagă, fără interpolare, chei sau secțiuni duplicate respinse indiferent de majuscule; selecție exactă sensibilă la majuscule. Maximum 4 MiB, 8192 chei, 1023 secțiuni denumite, 64 rezultate pe pagină. SHA-256 pentru acces țintit și modificări; codarea și octeții neafectați sunt păstrați. Inserări JSON fără suprascriere. Build 50 rămâne public Windows x64; Build 57 nedistribuit.
+
+- **neurolatch_validate_ini** — path, encoding?. Validare dialect literal și metadate fără valori.
+- **neurolatch_list_ini_keys** — path, expected_sha256, offset?, limit?, encoding?. Inventar paginat de chei fără valori.
+- **neurolatch_read_ini_value** — path, section, key, expected_sha256, encoding?. Citește valoare literală; secțiune goală pentru rădăcină.
+- **neurolatch_replace_ini_value** — path, section, key, expected_sha256, value, encoding?. Înlocuiește valoare fără reformatarea restului.
+- **neurolatch_add_ini_key** — path, section, key, expected_sha256, value, encoding?. Adaugă cheie în secțiune existentă fără suprascriere.
+- **neurolatch_remove_ini_key** — path, section, key, expected_sha256, confirm=true, encoding?. Elimină linia cheii existente după confirmare.
+- **neurolatch_insert_json_member** — path, pointer, key, expected_sha256, json_text, encoding?. Inserează membru în obiect JSON existent fără suprascriere.
+- **neurolatch_append_json_element** — path, pointer, expected_sha256, json_text, encoding?. Adaugă element la tablou JSON existent.
+
+**0.1.55 - Build 56**
 
 Opt instrumente MCP noi: validare JSON strictă, citire și paginare JSON Pointer, înlocuire și eliminare țintite, inspecție codare, căutare octeți și creare binară. Catalogul de dezvoltare crește de la 81 la 89 definiții (5 de citire și 3 de scriere).
 
@@ -134,7 +149,7 @@ Consolidare OAuth: recuperarea fără modificări verifică și autorizarea fina
 
 Build de dezvoltare nedistribuit. Teste Rust Windows: 118 reușite, 6 ignorate, fără eșecuri. Versiunea publică rămâne Build 50. Interfața grafică neschimbată: capturile Build 50 rămân reprezentative; niciun binar Unix nou distribuit.
 
-<!-- development-56:end -->
+<!-- development-57:end -->
 
 ## De ce NeuroLatch?
 

@@ -45,10 +45,25 @@ Windows x64: 117 Rust tests passed, 6 ignored, no failures. Engine tested on Lin
 
 <!-- project-status:end -->
 
-<!-- development-56:start -->
-## Development — Build 56 (not distributed)
+<!-- development-57:start -->
+## Development — Build 57 (not distributed)
 
 <!-- preview-build:50 -->
+
+Eight new MCP tools: INI validation, inventory and reading, key replacement, insertion and removal, JSON member insertion and array append. The catalogue grows from 89 to 97 definitions (3 read, 5 write tools).
+
+Strict literal INI dialect: ASCII identifiers, equals separator, whole-line comments, literal values without interpolation, duplicate keys or sections rejected ignoring case; exact case-sensitive selection. Up to 4 MiB, 8,192 keys, 1,023 named sections, 64 results per page. SHA-256 for targeted access and mutations; preserve encoding and unaffected bytes. JSON insertions do not overwrite existing members. Build 50 remains public Windows x64; Build 57 undistributed.
+
+- **neurolatch_validate_ini** — path, encoding?. Validate literal dialect and metadata without values.
+- **neurolatch_list_ini_keys** — path, expected_sha256, offset?, limit?, encoding?. Paginated key inventory without values.
+- **neurolatch_read_ini_value** — path, section, key, expected_sha256, encoding?. Read a literal value; empty section means root.
+- **neurolatch_replace_ini_value** — path, section, key, expected_sha256, value, encoding?. Replace existing value without reformatting the rest.
+- **neurolatch_add_ini_key** — path, section, key, expected_sha256, value, encoding?. Add a key to an existing section without overwrite.
+- **neurolatch_remove_ini_key** — path, section, key, expected_sha256, confirm=true, encoding?. Remove an existing key line after confirmation.
+- **neurolatch_insert_json_member** — path, pointer, key, expected_sha256, json_text, encoding?. Insert a member into an existing JSON object without overwrite.
+- **neurolatch_append_json_element** — path, pointer, expected_sha256, json_text, encoding?. Append an element to an existing JSON array.
+
+**0.1.55 - Build 56**
 
 Eight new MCP tools: strict JSON validation, JSON Pointer reading and pagination, targeted replacement and removal, encoding inspection, byte search and binary file creation. The development catalogue grows from 81 to 89 definitions (5 read and 3 write tools).
 
@@ -134,7 +149,7 @@ OAuth hardening: recovery with no changes also checks authorization at the final
 
 Undistributed development build. Windows Rust tests: 118 passed, 6 ignored, no failures. Public release remains Build 50. Graphical interface unchanged: previews labelled Build 50 remain representative; no new Unix binary is distributed.
 
-<!-- development-56:end -->
+<!-- development-57:end -->
 
 ## Why NeuroLatch?
 

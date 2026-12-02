@@ -45,10 +45,25 @@ Windows x64: 117 testes Rust aprovados, 6 ignorados, sem falhas. Motor testado e
 
 <!-- project-status:end -->
 
-<!-- development-56:start -->
-## Desenvolvimento — Build 56 (não distribuído)
+<!-- development-57:start -->
+## Desenvolvimento — Build 57 (não distribuído)
 
 <!-- preview-build:50 -->
+
+Oito ferramentas MCP: validação, inventário e leitura INI, substituição, adição e remoção de chaves, inserção de membros JSON e elementos de arrays. De 89 para 97 definições (3 leitura, 5 escrita).
+
+Dialeto INI literal estrito: identificadores ASCII, =, comentários de linha inteira, sem interpolação, chaves ou secções duplicadas rejeitadas sem distinguir maiúsculas; seleção exata sensível a maiúsculas. Até 4 MiB, 8192 chaves, 1023 secções nomeadas, 64 resultados por página. SHA-256 para acesso seletivo e alterações; preserva codificação e bytes não afetados. Inserções JSON sem sobrescrever. Build 50 permanece público Windows x64; Build 57 não distribuído.
+
+- **neurolatch_validate_ini** — path, encoding?. Validar dialeto literal e metadados sem valores.
+- **neurolatch_list_ini_keys** — path, expected_sha256, offset?, limit?, encoding?. Inventário paginado de chaves sem valores.
+- **neurolatch_read_ini_value** — path, section, key, expected_sha256, encoding?. Ler valor literal; secção vazia é raiz.
+- **neurolatch_replace_ini_value** — path, section, key, expected_sha256, value, encoding?. Substituir valor sem reformatar o restante.
+- **neurolatch_add_ini_key** — path, section, key, expected_sha256, value, encoding?. Adicionar chave a secção existente sem sobrescrever.
+- **neurolatch_remove_ini_key** — path, section, key, expected_sha256, confirm=true, encoding?. Remover linha de chave existente após confirmação.
+- **neurolatch_insert_json_member** — path, pointer, key, expected_sha256, json_text, encoding?. Inserir membro em objeto JSON existente sem sobrescrever.
+- **neurolatch_append_json_element** — path, pointer, expected_sha256, json_text, encoding?. Adicionar elemento a array JSON existente.
+
+**0.1.55 - Build 56**
 
 Oito ferramentas MCP novas: validação JSON estrita, leitura e paginação por JSON Pointer, substituição e remoção seletivas, inspeção de codificação, pesquisa de bytes e criação binária. O catálogo de desenvolvimento passa de 81 para 89 definições (5 de leitura e 3 de escrita).
 
@@ -134,7 +149,7 @@ Reforço OAuth: a recuperação sem alterações verifica também a autorizaçã
 
 Build de desenvolvimento não distribuído. Testes Rust Windows: 118 aprovados, 6 ignorados, sem falhas. A versão pública permanece Build 50. Interface gráfica inalterada: imagens Build 50 continuam representativas; nenhum novo binário Unix distribuído.
 
-<!-- development-56:end -->
+<!-- development-57:end -->
 
 ## Porquê NeuroLatch?
 
