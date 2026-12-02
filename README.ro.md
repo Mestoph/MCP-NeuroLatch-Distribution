@@ -8,11 +8,11 @@
 
 Un gateway MCP local în Rust, pentru conectarea asistenților IA la un spațiu de lucru controlat.
 
-**v0.1.44 · Build 45** &nbsp; | &nbsp; Rust · MCP · Local-first
+**v0.1.49 · Build 50** &nbsp; | &nbsp; Rust · MCP · Local-first
 
-[![Release](https://img.shields.io/badge/Build-45-9d2434?style=for-the-badge)](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/tag/v0.1.44-build.45)
-[![Windows x64](https://img.shields.io/badge/Windows-x64-454b55?style=for-the-badge)](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/tag/v0.1.44-build.45)
-[![SHA--256](https://img.shields.io/badge/SHA--256-verified-2b7351?style=for-the-badge)](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/tag/v0.1.44-build.45)
+[![Release](https://img.shields.io/badge/Build-50-9d2434?style=for-the-badge)](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/tag/v0.1.49-build.50)
+[![Windows x64](https://img.shields.io/badge/Windows-x64-454b55?style=for-the-badge)](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/tag/v0.1.49-build.50)
+[![SHA--256](https://img.shields.io/badge/SHA--256-verified-2b7351?style=for-the-badge)](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/tag/v0.1.49-build.50)
 
 [**Site oficial**](https://mcp.mestoph.net/?lang=ro) &nbsp; · &nbsp; [Documentație](https://mcp.mestoph.net/docs/?lang=ro) &nbsp; · &nbsp; [Comenzi și instrumente MCP](https://mcp.mestoph.net/docs/mcp-tools.php?lang=ro) &nbsp; · &nbsp; [Foaie de parcurs](https://mcp.mestoph.net/docs/roadmap.php?lang=ro) &nbsp; · &nbsp; [Manager de instrumente](https://mcp.mestoph.net/docs/tools-manager.php?lang=ro) &nbsp; · &nbsp; [Istoric](https://mcp.mestoph.net/docs/changelog.php?lang=ro) &nbsp; · &nbsp; [Harta site-ului](https://mcp.mestoph.net/sitemap.php?lang=ro)
 
@@ -20,7 +20,7 @@ Un gateway MCP local în Rust, pentru conectarea asistenților IA la un spațiu 
 
 **Distribuție oficială de binare**
 
-[**⬇ Descarcă pentru Windows x64**](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v0.1.44-build.45/MCP-NeuroLatch-0.1.44%2Bbuild.45-windows-x64-portable.zip) &nbsp; · &nbsp; [Note de versiune și sume de control](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/tag/v0.1.44-build.45)
+[**⬇ Descarcă pentru Windows x64**](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v0.1.49-build.50/MCP-NeuroLatch-0.1.49%2Bbuild.50-windows-x64-portable.zip) &nbsp; · &nbsp; [Note de versiune și sume de control](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/tag/v0.1.49-build.50)
 
 <a href="https://ko-fi.com/mestoph"><img src="assets/kofi-ro.png" width="220" alt="Ko-fi - Susține MCP-NeuroLatch"></a>
 
@@ -37,48 +37,13 @@ MCP-NeuroLatch este un proiect personal independent, dezvoltat cu pasiune în ti
 <!-- project-status:start -->
 ## Starea proiectului și versiunea următoare
 
-Build 45 (0.1.44): versiune portabilă Windows x64, administrare rapidă și manager local de continuitate. Proiectele și sarcinile acceptă puncte de control, istoric, import/export și arhivare.
+Build 50 (0.1.49): versiune portabilă Windows x64, administrare rapidă și manager local de continuitate. Proiectele și sarcinile acceptă puncte de control, istoric, import/export și arhivare.
 
-Patru instrumente STDIO de continuitate necesită un proiect autorizat explicit; scrierea și recuperarea necesită consimțăminte separate. Fără execuție automată sau continuitate MCP prin HTTP.
+Continuitate MCP prin STDIO și HTTP OAuth strict: selectarea locală a proiectului, consimțăminte și domenii separate pentru citire, scriere și recuperare, controlul reviziei și revocare. Fără executare automată.
 
-Teste Windows: 107 reușite, 6 ignorate. Se distribuie doar Windows x64; Linux și macOS necesită calificare pentru distribuție. Limitele furnizorilor IA rămân neschimbate.
+Windows x64: 117 teste Rust reușite, 6 ignorate, fără eșecuri. Motor testat pe Linux x64 WSL și Linux ARM64 QEMU; fără calificare ARM64 nativă sau desktop Unix. Furnizor OAuth extern și tunel găzduit necalificate. Se distribuie doar Windows x64.
 
 <!-- project-status:end -->
-
-<!-- development-50:start -->
-## Dezvoltare — Build 50 (nedistribuit)
-
-Recuperare OAuth opțională și separată: confirmare și revizie exactă, marcarea sarcinilor în curs ca întrerupte fără pornirea sau oprirea proceselor. Trei permisiuni revocabile; revocarea unei condiții elimină drepturile dependente.
-
-Build de dezvoltare nedistribuit. Teste Rust Windows: 117 reușite, 6 ignorate, fără eșecuri. Versiunea publică rămâne Build 45. Furnizor OAuth extern și tunel găzduit necalificate pentru aceste funcții.
-
-Motor testat pe Linux x64 WSL și Linux ARM64 QEMU; fără calificare ARM64 nativă sau desktop Unix. Furnizor OAuth extern necalificat.
-
-**0.1.48 - Build 49**
-
-Scriere OAuth opțională pentru crearea sarcinilor și schimbarea stării. Consimțământ și domeniu separate, verificarea reviziei înaintea înlocuirii atomice. Revocare independentă a scrierii.
-
-Build de dezvoltare nedistribuit. Teste Rust Windows: 115 reușite, 6 ignorate, fără eșecuri. Versiunea publică rămâne Build 45. Furnizor OAuth extern și tunel găzduit necalificate pentru aceste funcții.
-
-**0.1.47 - Build 48**
-
-Revocare consolidată la schimbarea observată a cheii sau arhivarea/restaurarea proiectului. Motor Linux ARM64 executat în QEMU; nu este calificare nativă.
-
-Build de dezvoltare nedistribuit. Teste Rust Windows: 113 reușite, 6 ignorate, fără eșecuri. Versiunea publică rămâne Build 45. Furnizor OAuth extern și tunel găzduit necalificate pentru aceste funcții.
-
-**0.1.46 - Build 47**
-
-Citire proiect prin MCP HTTP cu OAuth strict, consimțământ local și domeniu dedicat. Catalog izolat și revocare în administrarea protejată. Fără scriere sau recuperare HTTP.
-
-Build de dezvoltare nedistribuit. Teste Rust Windows: 113 reușite, 6 ignorate, fără eșecuri. Versiunea publică rămâne Build 45. Furnizor OAuth extern și tunel găzduit necalificate pentru aceste funcții.
-
-**0.1.45 - Build 46**
-
-Validare OAuth mai strictă și gestionarea secretelor. Permisiuni interne de citire pregătite, fără activare HTTP. Împachetarea și promovarea publică sunt separate.
-
-Build de dezvoltare nedistribuit. Teste Rust Windows: 111 reușite, 6 ignorate, fără eșecuri. Versiunea publică rămâne Build 45. Furnizor OAuth extern și tunel găzduit necalificate pentru aceste funcții.
-
-<!-- development-50:end -->
 
 ## De ce NeuroLatch?
 
@@ -174,6 +139,8 @@ Administrare rapidă, meniu de notificare și administrare web.
 
 <!-- candidate-gallery-end -->
 
+### Interfața Build 50 — exemplu fictiv
+
 [Permisiuni OAuth pentru proiect — exemplu fictiv](https://mcp.mestoph.net/docs/?lang=ro#development-50-preview)
 
 <picture>
@@ -253,10 +220,10 @@ Limitele motorului: text 4 MiB, citire binară 16 MiB, JSON-RPC 64 MiB, arhive 6
 | `neurolatch_transfer_finish` | Manager de transferuri  — Build 44 — Verificare și publicare exclusivă. |
 | `neurolatch_transfer_abort` | Manager de transferuri  — Build 44 — Eliminare fișier temporar. |
 | `neurolatch_transfer_benchmark` | Manager de transferuri  — Build 44 — Test sintetic și sugestie de bloc. |
-| `neurolatch_continuity_add_task` | STDIO: project_id, expected_revision, description; --continuity-write |
-| `neurolatch_continuity_context` | STDIO: project_id, expected_revision?, offset?, limit? |
-| `neurolatch_continuity_recover` | STDIO: project_id, expected_revision, confirm=true; --continuity-write --continuity-recovery |
-| `neurolatch_continuity_transition` | STDIO: project_id, expected_revision, task_id, next, result; --continuity-write |
+| `neurolatch_continuity_add_task` | STDIO: --continuity-write / HTTP OAuth: explicit project write grant; project_id, expected_revision, description |
+| `neurolatch_continuity_context` | STDIO / HTTP OAuth: project_id, expected_revision?, offset?, limit?; explicit project read grant |
+| `neurolatch_continuity_recover` | STDIO: --continuity-write --continuity-recovery / HTTP OAuth: explicit project recovery grant; project_id, expected_revision, confirm=true |
+| `neurolatch_continuity_transition` | STDIO: --continuity-write / HTTP OAuth: explicit project write grant; project_id, expected_revision, task_id, next, result |
 | `neurolatch_transfer_checkpoint_abort` | path, total_bytes, expected_sha256 |
 | `neurolatch_transfer_checkpoint_status` | path, total_bytes, expected_sha256 |
 | `neurolatch_transfer_job_cancel` | HTTP: job_id |
@@ -284,8 +251,8 @@ initialize negociază versiunea; notifications/initialized nu primește răspuns
 
 ## Pornire rapidă
 
-1. [**Descarcă pentru Windows x64**](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v0.1.44-build.45/MCP-NeuroLatch-0.1.44%2Bbuild.45-windows-x64-portable.zip)
-2. [Note de versiune și sume de control](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/tag/v0.1.44-build.45)
+1. [**Descarcă pentru Windows x64**](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v0.1.49-build.50/MCP-NeuroLatch-0.1.49%2Bbuild.50-windows-x64-portable.zip)
+2. [Note de versiune și sume de control](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/tag/v0.1.49-build.50)
 3. Descarcă ZIP-ul portabil, verifică SHA-256, extrage, pornește Start NeuroLatch.cmd și selectează un spațiu autorizat. Activează accesul la fișiere numai când este necesar.
 
 ```text
@@ -421,3 +388,33 @@ Nu expune portul de administrare. Versiunea nu include import nativ de atașamen
 Build 45 (0.1.44): versiune portabilă Windows x64, administrare rapidă și manager local de continuitate. Proiectele și sarcinile acceptă puncte de control, istoric, import/export și arhivare.
 
 Patru instrumente STDIO de continuitate necesită un proiect autorizat explicit; scrierea și recuperarea necesită consimțăminte separate. Fără execuție automată sau continuitate MCP prin HTTP. Teste Windows: 107 reușite, 6 ignorate. Se distribuie doar Windows x64; Linux și macOS necesită calificare pentru distribuție. Limitele furnizorilor IA rămân neschimbate.
+
+**0.1.45 - Build 46**
+
+Validare OAuth mai strictă și gestionarea secretelor. Permisiuni interne de citire pregătite, fără activare HTTP. Împachetarea și promovarea publică sunt separate.
+
+Etapă intermediară înaintea publicării Build 50. Teste Rust Windows: 111 reușite, 6 ignorate, fără eșecuri.
+
+**0.1.46 - Build 47**
+
+Citire proiect prin MCP HTTP cu OAuth strict, consimțământ local și domeniu dedicat. Catalog izolat și revocare în administrarea protejată. Fără scriere sau recuperare HTTP.
+
+Etapă intermediară înaintea publicării Build 50. Teste Rust Windows: 113 reușite, 6 ignorate, fără eșecuri.
+
+**0.1.47 - Build 48**
+
+Revocare consolidată la schimbarea observată a cheii sau arhivarea/restaurarea proiectului. Motor Linux ARM64 executat în QEMU; nu este calificare nativă.
+
+Etapă intermediară înaintea publicării Build 50. Teste Rust Windows: 113 reușite, 6 ignorate, fără eșecuri.
+
+**0.1.48 - Build 49**
+
+Scriere OAuth opțională pentru crearea sarcinilor și schimbarea stării. Consimțământ și domeniu separate, verificarea reviziei înaintea înlocuirii atomice. Revocare independentă a scrierii.
+
+Etapă intermediară înaintea publicării Build 50. Teste Rust Windows: 115 reușite, 6 ignorate, fără eșecuri.
+
+**0.1.49 - Build 50**
+
+Recuperare OAuth opțională și separată: confirmare și revizie exactă, marcarea sarcinilor în curs ca întrerupte fără pornirea sau oprirea proceselor. Trei permisiuni revocabile; revocarea unei condiții elimină drepturile dependente.
+
+Windows x64: 117 teste Rust reușite, 6 ignorate, fără eșecuri. Motor testat pe Linux x64 WSL și Linux ARM64 QEMU; fără calificare ARM64 nativă sau desktop Unix. Furnizor OAuth extern și tunel găzduit necalificate. Se distribuie doar Windows x64.

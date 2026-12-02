@@ -8,11 +8,11 @@
 
 A local-first MCP gateway written in Rust, designed to connect AI assistants to a controlled workspace.
 
-**v0.1.44 · Build 45** &nbsp; | &nbsp; Rust · MCP · Local-first
+**v0.1.49 · Build 50** &nbsp; | &nbsp; Rust · MCP · Local-first
 
-[![Release](https://img.shields.io/badge/Build-45-9d2434?style=for-the-badge)](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/tag/v0.1.44-build.45)
-[![Windows x64](https://img.shields.io/badge/Windows-x64-454b55?style=for-the-badge)](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/tag/v0.1.44-build.45)
-[![SHA--256](https://img.shields.io/badge/SHA--256-verified-2b7351?style=for-the-badge)](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/tag/v0.1.44-build.45)
+[![Release](https://img.shields.io/badge/Build-50-9d2434?style=for-the-badge)](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/tag/v0.1.49-build.50)
+[![Windows x64](https://img.shields.io/badge/Windows-x64-454b55?style=for-the-badge)](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/tag/v0.1.49-build.50)
+[![SHA--256](https://img.shields.io/badge/SHA--256-verified-2b7351?style=for-the-badge)](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/tag/v0.1.49-build.50)
 
 [**Website**](https://mcp.mestoph.net/?lang=en) &nbsp; · &nbsp; [Documentation](https://mcp.mestoph.net/docs/?lang=en) &nbsp; · &nbsp; [MCP commands and tools](https://mcp.mestoph.net/docs/mcp-tools.php?lang=en) &nbsp; · &nbsp; [Roadmap](https://mcp.mestoph.net/docs/roadmap.php?lang=en) &nbsp; · &nbsp; [Tools Manager](https://mcp.mestoph.net/docs/tools-manager.php?lang=en) &nbsp; · &nbsp; [Changelog](https://mcp.mestoph.net/docs/changelog.php?lang=en) &nbsp; · &nbsp; [Sitemap](https://mcp.mestoph.net/sitemap.php?lang=en)
 
@@ -20,7 +20,7 @@ A local-first MCP gateway written in Rust, designed to connect AI assistants to 
 
 **Official binary distribution**
 
-[**⬇ Download for Windows x64**](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v0.1.44-build.45/MCP-NeuroLatch-0.1.44%2Bbuild.45-windows-x64-portable.zip) &nbsp; · &nbsp; [Release notes & checksums](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/tag/v0.1.44-build.45)
+[**⬇ Download for Windows x64**](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v0.1.49-build.50/MCP-NeuroLatch-0.1.49%2Bbuild.50-windows-x64-portable.zip) &nbsp; · &nbsp; [Release notes & checksums](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/tag/v0.1.49-build.50)
 
 <a href="https://ko-fi.com/mestoph"><img src="assets/kofi-en.png" width="220" alt="Ko-fi - Support MCP-NeuroLatch"></a>
 
@@ -37,48 +37,13 @@ MCP-NeuroLatch is an independent personal project developed with passion in my s
 <!-- project-status:start -->
 ## Project status and next release
 
-Build 45 (0.1.44): Windows x64 portable release, quick administration and local continuity manager. Projects and tasks support checkpoints, history, import/export and archiving.
+Build 50 (0.1.49): Windows x64 portable release, quick administration and local continuity manager. Projects and tasks support checkpoints, history, import/export and archiving.
 
-Four continuity STDIO tools require an explicitly authorized project; writing and recovery need separate consents. No automatic execution or HTTP MCP continuity.
+MCP continuity over STDIO and strict OAuth HTTP: local project selection, separate read, write and recovery consents and scopes, revision checks and revocation. No automatic execution.
 
-Windows tests: 107 passed, 6 ignored. Only Windows x64 is distributed; Linux and macOS distribution still requires qualification. AI provider limits remain unchanged.
+Windows x64: 117 Rust tests passed, 6 ignored, no failures. Engine tested on Linux x64 WSL and Linux ARM64 QEMU; no native ARM64 or Unix desktop qualification. External OAuth provider and hosted tunnel not qualified. Only Windows x64 is distributed.
 
 <!-- project-status:end -->
-
-<!-- development-50:start -->
-## Development — Build 50 (not distributed)
-
-Optional separate OAuth recovery: explicit confirmation and exact revision, marking running task records interrupted without executing or stopping processes. All three permissions can be revoked from administration; revoking a prerequisite removes dependent rights.
-
-Undistributed development build. Windows Rust tests: 117 passed, 6 ignored, no failures. Public release remains Build 45. External OAuth provider and hosted tunnel not qualified for these features.
-
-Engine tested on Linux x64 WSL and Linux ARM64 QEMU; no native ARM64 or Unix desktop qualification. External OAuth provider not qualified.
-
-**0.1.48 - Build 49**
-
-Optional OAuth write access creates task records and records state transitions. Separate consent and scope, revision checks and reauthorization before atomic replacement. Write permission can be revoked without read permission.
-
-Undistributed development build. Windows Rust tests: 115 passed, 6 ignored, no failures. Public release remains Build 45. External OAuth provider and hosted tunnel not qualified for these features.
-
-**0.1.47 - Build 48**
-
-Stronger revocation when an administrator key change or archive/restore of the authorized project is observed. Linux ARM64 engine runs under QEMU; this is not native qualification.
-
-Undistributed development build. Windows Rust tests: 113 passed, 6 ignored, no failures. Public release remains Build 45. External OAuth provider and hosted tunnel not qualified for these features.
-
-**0.1.46 - Build 47**
-
-Project reading over HTTP MCP in strict OAuth mode with local consent and a dedicated scope. Isolated tool catalogue and protected administration revocation. No HTTP write or recovery.
-
-Undistributed development build. Windows Rust tests: 113 passed, 6 ignored, no failures. Public release remains Build 45. External OAuth provider and hosted tunnel not qualified for these features.
-
-**0.1.45 - Build 46**
-
-Stricter OAuth scope parsing and secret lifetime handling. Internal project read grants prepared, without HTTP activation at this stage. Packaging and public promotion are now separate.
-
-Undistributed development build. Windows Rust tests: 111 passed, 6 ignored, no failures. Public release remains Build 45. External OAuth provider and hosted tunnel not qualified for these features.
-
-<!-- development-50:end -->
 
 ## Why NeuroLatch?
 
@@ -174,6 +139,8 @@ Quick administration, notification menu and web administration.
 
 <!-- candidate-gallery-end -->
 
+### Build 50 interface — synthetic example
+
 [OAuth project permissions — synthetic example](https://mcp.mestoph.net/docs/?lang=en#development-50-preview)
 
 <picture>
@@ -253,10 +220,10 @@ Engine limits: text 4 MiB, binary ranges 16 MiB, JSON-RPC 64 MiB, archives 64 Mi
 | `neurolatch_transfer_finish` | Transfer manager  — Build 44 — Verification and exclusive publication. |
 | `neurolatch_transfer_abort` | Transfer manager  — Build 44 — Discard staging file. |
 | `neurolatch_transfer_benchmark` | Transfer manager  — Build 44 — Synthetic probe and chunk suggestion. |
-| `neurolatch_continuity_add_task` | STDIO: project_id, expected_revision, description; --continuity-write |
-| `neurolatch_continuity_context` | STDIO: project_id, expected_revision?, offset?, limit? |
-| `neurolatch_continuity_recover` | STDIO: project_id, expected_revision, confirm=true; --continuity-write --continuity-recovery |
-| `neurolatch_continuity_transition` | STDIO: project_id, expected_revision, task_id, next, result; --continuity-write |
+| `neurolatch_continuity_add_task` | STDIO: --continuity-write / HTTP OAuth: explicit project write grant; project_id, expected_revision, description |
+| `neurolatch_continuity_context` | STDIO / HTTP OAuth: project_id, expected_revision?, offset?, limit?; explicit project read grant |
+| `neurolatch_continuity_recover` | STDIO: --continuity-write --continuity-recovery / HTTP OAuth: explicit project recovery grant; project_id, expected_revision, confirm=true |
+| `neurolatch_continuity_transition` | STDIO: --continuity-write / HTTP OAuth: explicit project write grant; project_id, expected_revision, task_id, next, result |
 | `neurolatch_transfer_checkpoint_abort` | path, total_bytes, expected_sha256 |
 | `neurolatch_transfer_checkpoint_status` | path, total_bytes, expected_sha256 |
 | `neurolatch_transfer_job_cancel` | HTTP: job_id |
@@ -284,8 +251,8 @@ initialize negotiates the version; notifications/initialized has no response; pi
 
 ## Quick start
 
-1. [**Download for Windows x64**](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v0.1.44-build.45/MCP-NeuroLatch-0.1.44%2Bbuild.45-windows-x64-portable.zip)
-2. [Release notes & checksums](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/tag/v0.1.44-build.45)
+1. [**Download for Windows x64**](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v0.1.49-build.50/MCP-NeuroLatch-0.1.49%2Bbuild.50-windows-x64-portable.zip)
+2. [Release notes & checksums](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/tag/v0.1.49-build.50)
 3. Download the portable ZIP; verify SHA-256; extract; run Start NeuroLatch.cmd; select an authorized workspace. Keep file access disabled until needed.
 
 ```text
@@ -384,7 +351,7 @@ Preserve supported versions and evaluate newer specifications. Study resources, 
 
 ### Development sequence
 
-1. Stabilize Build 45
+1. Stabilize Build 50
 2. modular catalogue and permissions
 3. protocol
 4. files and search
@@ -421,3 +388,33 @@ Never expose the administration port. This release does not include native provi
 Build 45 (0.1.44): Windows x64 portable release, quick administration and local continuity manager. Projects and tasks support checkpoints, history, import/export and archiving.
 
 Four continuity STDIO tools require an explicitly authorized project; writing and recovery need separate consents. No automatic execution or HTTP MCP continuity. Windows tests: 107 passed, 6 ignored. Only Windows x64 is distributed; Linux and macOS distribution still requires qualification. AI provider limits remain unchanged.
+
+**0.1.45 - Build 46**
+
+Stricter OAuth scope parsing and secret lifetime handling. Internal project read grants prepared, without HTTP activation at this stage. Packaging and public promotion are now separate.
+
+Intermediate milestone before Build 50 publication. Windows Rust tests: 111 passed, 6 ignored, no failures.
+
+**0.1.46 - Build 47**
+
+Project reading over HTTP MCP in strict OAuth mode with local consent and a dedicated scope. Isolated tool catalogue and protected administration revocation. No HTTP write or recovery.
+
+Intermediate milestone before Build 50 publication. Windows Rust tests: 113 passed, 6 ignored, no failures.
+
+**0.1.47 - Build 48**
+
+Stronger revocation when an administrator key change or archive/restore of the authorized project is observed. Linux ARM64 engine runs under QEMU; this is not native qualification.
+
+Intermediate milestone before Build 50 publication. Windows Rust tests: 113 passed, 6 ignored, no failures.
+
+**0.1.48 - Build 49**
+
+Optional OAuth write access creates task records and records state transitions. Separate consent and scope, revision checks and reauthorization before atomic replacement. Write permission can be revoked without read permission.
+
+Intermediate milestone before Build 50 publication. Windows Rust tests: 115 passed, 6 ignored, no failures.
+
+**0.1.49 - Build 50**
+
+Optional separate OAuth recovery: explicit confirmation and exact revision, marking running task records interrupted without executing or stopping processes. All three permissions can be revoked from administration; revoking a prerequisite removes dependent rights.
+
+Windows x64: 117 Rust tests passed, 6 ignored, no failures. Engine tested on Linux x64 WSL and Linux ARM64 QEMU; no native ARM64 or Unix desktop qualification. External OAuth provider and hosted tunnel not qualified. Only Windows x64 is distributed.

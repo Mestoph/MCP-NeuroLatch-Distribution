@@ -8,11 +8,11 @@
 
 Ein lokales MCP-Gateway in Rust, das KI-Assistenten mit einem kontrollierten Arbeitsbereich verbindet.
 
-**v0.1.44 · Build 45** &nbsp; | &nbsp; Rust · MCP · Local-first
+**v0.1.49 · Build 50** &nbsp; | &nbsp; Rust · MCP · Local-first
 
-[![Release](https://img.shields.io/badge/Build-45-9d2434?style=for-the-badge)](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/tag/v0.1.44-build.45)
-[![Windows x64](https://img.shields.io/badge/Windows-x64-454b55?style=for-the-badge)](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/tag/v0.1.44-build.45)
-[![SHA--256](https://img.shields.io/badge/SHA--256-verified-2b7351?style=for-the-badge)](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/tag/v0.1.44-build.45)
+[![Release](https://img.shields.io/badge/Build-50-9d2434?style=for-the-badge)](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/tag/v0.1.49-build.50)
+[![Windows x64](https://img.shields.io/badge/Windows-x64-454b55?style=for-the-badge)](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/tag/v0.1.49-build.50)
+[![SHA--256](https://img.shields.io/badge/SHA--256-verified-2b7351?style=for-the-badge)](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/tag/v0.1.49-build.50)
 
 [**Website**](https://mcp.mestoph.net/?lang=de) &nbsp; · &nbsp; [Dokumentation](https://mcp.mestoph.net/docs/?lang=de) &nbsp; · &nbsp; [MCP-Befehle und Werkzeuge](https://mcp.mestoph.net/docs/mcp-tools.php?lang=de) &nbsp; · &nbsp; [Roadmap](https://mcp.mestoph.net/docs/roadmap.php?lang=de) &nbsp; · &nbsp; [Werkzeugverwaltung](https://mcp.mestoph.net/docs/tools-manager.php?lang=de) &nbsp; · &nbsp; [Änderungen](https://mcp.mestoph.net/docs/changelog.php?lang=de) &nbsp; · &nbsp; [Sitemap](https://mcp.mestoph.net/sitemap.php?lang=de)
 
@@ -20,7 +20,7 @@ Ein lokales MCP-Gateway in Rust, das KI-Assistenten mit einem kontrollierten Arb
 
 **Offizielle Binärdistribution**
 
-[**⬇ Download für Windows x64**](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v0.1.44-build.45/MCP-NeuroLatch-0.1.44%2Bbuild.45-windows-x64-portable.zip) &nbsp; · &nbsp; [Versionshinweise und Prüfsummen](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/tag/v0.1.44-build.45)
+[**⬇ Download für Windows x64**](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v0.1.49-build.50/MCP-NeuroLatch-0.1.49%2Bbuild.50-windows-x64-portable.zip) &nbsp; · &nbsp; [Versionshinweise und Prüfsummen](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/tag/v0.1.49-build.50)
 
 <a href="https://ko-fi.com/mestoph"><img src="assets/kofi-de.png" width="220" alt="Ko-fi - MCP-NeuroLatch unterstützen"></a>
 
@@ -37,48 +37,13 @@ MCP-NeuroLatch ist ein unabhängiges persönliches Projekt, das ich mit Leidensc
 <!-- project-status:start -->
 ## Projektstatus und nächste Version
 
-Build 45 (0.1.44): portable Windows-x64-Version, Schnellverwaltung und lokale Kontinuitätsverwaltung. Projekte und Aufgaben unterstützen Prüfpunkte, Verlauf, Import/Export und Archivierung.
+Build 50 (0.1.49): portable Windows-x64-Version, Schnellverwaltung und lokale Kontinuitätsverwaltung. Projekte und Aufgaben unterstützen Prüfpunkte, Verlauf, Import/Export und Archivierung.
 
-Vier STDIO-Kontinuitätswerkzeuge erfordern ein ausdrücklich autorisiertes Projekt; Schreiben und Wiederherstellung benötigen getrennte Zustimmungen. Keine automatische Ausführung oder MCP-Kontinuität über HTTP.
+MCP-Kontinuität über STDIO und striktes OAuth-HTTP: lokale Projektauswahl, getrennte Zustimmungen und Scopes für Lesen, Schreiben und Wiederherstellung, Revisionsprüfung und Widerruf. Keine automatische Ausführung.
 
-Windows-Tests: 107 bestanden, 6 ignoriert. Nur Windows x64 wird verteilt; Linux und macOS müssen für die Distribution noch qualifiziert werden. KI-Anbietergrenzen bleiben unverändert.
+Windows x64: 117 Rust-Tests bestanden, 6 ignoriert, keine Fehler. Engine unter Linux x64 WSL und Linux ARM64 QEMU getestet; keine native ARM64- oder Unix-Desktopqualifikation. Externer OAuth-Anbieter und gehosteter Tunnel nicht qualifiziert. Nur Windows x64 wird verteilt.
 
 <!-- project-status:end -->
-
-<!-- development-50:start -->
-## Entwicklung — Build 50 (nicht veröffentlicht)
-
-Optionale getrennte OAuth-Wiederherstellung: Bestätigung und genaue Revision, laufende Aufgaben als unterbrochen markieren, ohne Prozesse zu starten oder zu stoppen. Drei Rechte widerrufbar; Widerruf einer Voraussetzung entzieht abhängige Rechte.
-
-Nicht veröffentlichter Entwicklungsbuild. Windows-Rust-Tests: 117 bestanden, 6 ignoriert, keine Fehler. Öffentliche Version bleibt Build 45. Externer OAuth-Anbieter und gehosteter Tunnel hierfür nicht qualifiziert.
-
-Engine unter Linux x64 WSL und Linux ARM64 QEMU getestet; keine native ARM64- oder Unix-Desktopqualifikation. Externer OAuth-Anbieter nicht qualifiziert.
-
-**0.1.48 - Build 49**
-
-Optionales OAuth-Schreiben erstellt Aufgaben und speichert Statuswechsel. Getrennte Zustimmung und Scope, Revisionsprüfung und erneute Prüfung vor atomarem Ersatz. Schreibrecht separat widerrufbar.
-
-Nicht veröffentlichter Entwicklungsbuild. Windows-Rust-Tests: 115 bestanden, 6 ignoriert, keine Fehler. Öffentliche Version bleibt Build 45. Externer OAuth-Anbieter und gehosteter Tunnel hierfür nicht qualifiziert.
-
-**0.1.47 - Build 48**
-
-Verstärkter Widerruf bei erkannter Administratorschlüsseländerung oder Archivierung/Wiederherstellung des Projekts. Linux-ARM64-Engine unter QEMU ausgeführt; keine native Qualifikation.
-
-Nicht veröffentlichter Entwicklungsbuild. Windows-Rust-Tests: 113 bestanden, 6 ignoriert, keine Fehler. Öffentliche Version bleibt Build 45. Externer OAuth-Anbieter und gehosteter Tunnel hierfür nicht qualifiziert.
-
-**0.1.46 - Build 47**
-
-Projektlesen über HTTP-MCP mit strengem OAuth, lokaler Zustimmung und eigenem Scope. Isolierter Werkzeugkatalog und Widerruf in geschützter Verwaltung. Kein HTTP-Schreiben oder Wiederherstellen.
-
-Nicht veröffentlichter Entwicklungsbuild. Windows-Rust-Tests: 113 bestanden, 6 ignoriert, keine Fehler. Öffentliche Version bleibt Build 45. Externer OAuth-Anbieter und gehosteter Tunnel hierfür nicht qualifiziert.
-
-**0.1.45 - Build 46**
-
-Strengere OAuth-Scope-Prüfung und Behandlung von Geheimnissen. Interne Projektleserechte vorbereitet, noch ohne HTTP-Aktivierung. Paketierung und öffentliche Freigabe sind getrennt.
-
-Nicht veröffentlichter Entwicklungsbuild. Windows-Rust-Tests: 111 bestanden, 6 ignoriert, keine Fehler. Öffentliche Version bleibt Build 45. Externer OAuth-Anbieter und gehosteter Tunnel hierfür nicht qualifiziert.
-
-<!-- development-50:end -->
 
 ## Warum NeuroLatch?
 
@@ -142,9 +107,9 @@ Textdateien lesen, Änderungen vorbereiten, freigegebene Arbeitsbereiche prüfen
 
 <!-- candidate-gallery-start -->
 
-### Build-45-Oberfläche
+### Build-50-Oberfläche
 
-Build-45-Oberfläche.
+Build-50-Oberfläche.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/previews/candidate/quick-panel-de-dark.png">
@@ -173,6 +138,8 @@ Build-45-Oberfläche.
 [overview](assets/previews/candidate/overview-de-light.png) | [connections](assets/previews/candidate/connections-de-light.png) | [settings](assets/previews/candidate/settings-de-light.png) | [logs](assets/previews/candidate/logs-de-light.png) | [tools](assets/previews/candidate/tools-de-light.png) | [clients](assets/previews/candidate/clients-de-light.png)
 
 <!-- candidate-gallery-end -->
+
+### Build-50-Oberfläche — fiktives Beispiel
 
 [OAuth-Projektberechtigungen — fiktives Beispiel](https://mcp.mestoph.net/docs/?lang=de#development-50-preview)
 
@@ -253,10 +220,10 @@ Engine-Grenzen: Text 4 MiB, binäre Leseblöcke 16 MiB, JSON-RPC 64 MiB, Archive
 | `neurolatch_transfer_finish` | Transferverwaltung  — Build 44 — Prüfung und exklusive Veröffentlichung. |
 | `neurolatch_transfer_abort` | Transferverwaltung  — Build 44 — Temporäre Datei verwerfen. |
 | `neurolatch_transfer_benchmark` | Transferverwaltung  — Build 44 — Synthetischer Test und Blockempfehlung. |
-| `neurolatch_continuity_add_task` | STDIO: project_id, expected_revision, description; --continuity-write |
-| `neurolatch_continuity_context` | STDIO: project_id, expected_revision?, offset?, limit? |
-| `neurolatch_continuity_recover` | STDIO: project_id, expected_revision, confirm=true; --continuity-write --continuity-recovery |
-| `neurolatch_continuity_transition` | STDIO: project_id, expected_revision, task_id, next, result; --continuity-write |
+| `neurolatch_continuity_add_task` | STDIO: --continuity-write / HTTP OAuth: explicit project write grant; project_id, expected_revision, description |
+| `neurolatch_continuity_context` | STDIO / HTTP OAuth: project_id, expected_revision?, offset?, limit?; explicit project read grant |
+| `neurolatch_continuity_recover` | STDIO: --continuity-write --continuity-recovery / HTTP OAuth: explicit project recovery grant; project_id, expected_revision, confirm=true |
+| `neurolatch_continuity_transition` | STDIO: --continuity-write / HTTP OAuth: explicit project write grant; project_id, expected_revision, task_id, next, result |
 | `neurolatch_transfer_checkpoint_abort` | path, total_bytes, expected_sha256 |
 | `neurolatch_transfer_checkpoint_status` | path, total_bytes, expected_sha256 |
 | `neurolatch_transfer_job_cancel` | HTTP: job_id |
@@ -284,8 +251,8 @@ initialize handelt die Version aus; notifications/initialized bleibt ohne Antwor
 
 ## Schnellstart
 
-1. [**Download für Windows x64**](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v0.1.44-build.45/MCP-NeuroLatch-0.1.44%2Bbuild.45-windows-x64-portable.zip)
-2. [Versionshinweise und Prüfsummen](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/tag/v0.1.44-build.45)
+1. [**Download für Windows x64**](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v0.1.49-build.50/MCP-NeuroLatch-0.1.49%2Bbuild.50-windows-x64-portable.zip)
+2. [Versionshinweise und Prüfsummen](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/tag/v0.1.49-build.50)
 3. Portable ZIP herunterladen, SHA-256 prüfen, entpacken, Start NeuroLatch.cmd starten und einen freigegebenen Arbeitsbereich wählen. Dateizugriff nur bei Bedarf aktivieren.
 
 ```text
@@ -411,7 +378,7 @@ Ich entwickle dieses Projekt in meiner Freizeit. Eine freiwillige Spende hilft m
 
 ## Sicherheit und Datenschutz
 
-Den Verwaltungsport niemals freigeben. Diese Version enthält keine nativen Anhangimporte oder Build-45-Entwicklungsfunktionen. Kompatibilität ist keine Anbieterzertifizierung.
+Den Verwaltungsport niemals freigeben. Diese Version enthält keine nativen Anhangimporte oder Build-50-Entwicklungsfunktionen. Kompatibilität ist keine Anbieterzertifizierung.
 
 [Datenschutz](https://mcp.mestoph.net/docs/privacy.php?lang=de) · [Rechte und Dritthinweise](RIGHTS.md) · [FAQ](https://mcp.mestoph.net/docs/faq.php?lang=de)
 
@@ -421,3 +388,33 @@ Den Verwaltungsport niemals freigeben. Diese Version enthält keine nativen Anha
 Build 45 (0.1.44): portable Windows-x64-Version, Schnellverwaltung und lokale Kontinuitätsverwaltung. Projekte und Aufgaben unterstützen Prüfpunkte, Verlauf, Import/Export und Archivierung.
 
 Vier STDIO-Kontinuitätswerkzeuge erfordern ein ausdrücklich autorisiertes Projekt; Schreiben und Wiederherstellung benötigen getrennte Zustimmungen. Keine automatische Ausführung oder MCP-Kontinuität über HTTP. Windows-Tests: 107 bestanden, 6 ignoriert. Nur Windows x64 wird verteilt; Linux und macOS müssen für die Distribution noch qualifiziert werden. KI-Anbietergrenzen bleiben unverändert.
+
+**0.1.45 - Build 46**
+
+Strengere OAuth-Scope-Prüfung und Behandlung von Geheimnissen. Interne Projektleserechte vorbereitet, noch ohne HTTP-Aktivierung. Paketierung und öffentliche Freigabe sind getrennt.
+
+Zwischenstand vor der Veröffentlichung von Build 50. Windows-Rust-Tests: 111 bestanden, 6 ignoriert, keine Fehler.
+
+**0.1.46 - Build 47**
+
+Projektlesen über HTTP-MCP mit strengem OAuth, lokaler Zustimmung und eigenem Scope. Isolierter Werkzeugkatalog und Widerruf in geschützter Verwaltung. Kein HTTP-Schreiben oder Wiederherstellen.
+
+Zwischenstand vor der Veröffentlichung von Build 50. Windows-Rust-Tests: 113 bestanden, 6 ignoriert, keine Fehler.
+
+**0.1.47 - Build 48**
+
+Verstärkter Widerruf bei erkannter Administratorschlüsseländerung oder Archivierung/Wiederherstellung des Projekts. Linux-ARM64-Engine unter QEMU ausgeführt; keine native Qualifikation.
+
+Zwischenstand vor der Veröffentlichung von Build 50. Windows-Rust-Tests: 113 bestanden, 6 ignoriert, keine Fehler.
+
+**0.1.48 - Build 49**
+
+Optionales OAuth-Schreiben erstellt Aufgaben und speichert Statuswechsel. Getrennte Zustimmung und Scope, Revisionsprüfung und erneute Prüfung vor atomarem Ersatz. Schreibrecht separat widerrufbar.
+
+Zwischenstand vor der Veröffentlichung von Build 50. Windows-Rust-Tests: 115 bestanden, 6 ignoriert, keine Fehler.
+
+**0.1.49 - Build 50**
+
+Optionale getrennte OAuth-Wiederherstellung: Bestätigung und genaue Revision, laufende Aufgaben als unterbrochen markieren, ohne Prozesse zu starten oder zu stoppen. Drei Rechte widerrufbar; Widerruf einer Voraussetzung entzieht abhängige Rechte.
+
+Windows x64: 117 Rust-Tests bestanden, 6 ignoriert, keine Fehler. Engine unter Linux x64 WSL und Linux ARM64 QEMU getestet; keine native ARM64- oder Unix-Desktopqualifikation. Externer OAuth-Anbieter und gehosteter Tunnel nicht qualifiziert. Nur Windows x64 wird verteilt.
