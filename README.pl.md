@@ -45,6 +45,17 @@ Windows x64: 117 testów Rust zaliczonych, 6 pominiętych, bez błędów. Silnik
 
 <!-- project-status:end -->
 
+<!-- development-51:start -->
+## Rozwój — Build 51 (bez dystrybucji)
+
+<!-- preview-build:50 -->
+
+Wzmocnienie OAuth: odzyskiwanie bez zmian również sprawdza uprawnienie na końcu. Polecenie pulpitu --version identyfikuje program bez uruchamiania interfejsu ani silnika; plik Unix bez natywnego UI sygnalizuje to. Kwalifikacja krzyżowa pulpitu Unix wymaga desktop-unix.
+
+Build rozwojowy bez dystrybucji. Testy Rust Windows: 118 zaliczonych, 6 pominiętych, bez błędów. Wydanie publiczne pozostaje Build 50. Interfejs graficzny bez zmian: podglądy Build 50 pozostają reprezentatywne; bez nowej dystrybucji Unix.
+
+<!-- development-51:end -->
+
 ## Dlaczego NeuroLatch?
 
 Asystenci AI są potężni, ale dostęp do lokalnych plików nie powinien oznaczać utraty kontroli. NeuroLatch ma zapewnić przejrzyste, konfigurowalne i lokalne połączenie.

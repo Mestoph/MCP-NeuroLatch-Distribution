@@ -45,6 +45,17 @@ Windows x64: 117 teste Rust reușite, 6 ignorate, fără eșecuri. Motor testat 
 
 <!-- project-status:end -->
 
+<!-- development-51:start -->
+## Dezvoltare — Build 51 (nedistribuit)
+
+<!-- preview-build:50 -->
+
+Consolidare OAuth: recuperarea fără modificări verifică și autorizarea finală. Comanda desktop --version identifică executabilul fără pornirea interfeței sau motorului; un binar Unix fără UI nativă se identifică explicit. Calificarea încrucișată desktop Unix necesită desktop-unix.
+
+Build de dezvoltare nedistribuit. Teste Rust Windows: 118 reușite, 6 ignorate, fără eșecuri. Versiunea publică rămâne Build 50. Interfața grafică neschimbată: capturile Build 50 rămân reprezentative; niciun binar Unix nou distribuit.
+
+<!-- development-51:end -->
+
 ## De ce NeuroLatch?
 
 Asistenții IA sunt puternici, dar accesul la fișierele locale nu ar trebui să însemne pierderea controlului. NeuroLatch urmărește o conexiune transparentă, configurabilă și locală.

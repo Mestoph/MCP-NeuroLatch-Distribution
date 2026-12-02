@@ -45,6 +45,17 @@ Windows x64: 117 Rust tests passed, 6 ignored, no failures. Engine tested on Lin
 
 <!-- project-status:end -->
 
+<!-- development-51:start -->
+## Development — Build 51 (not distributed)
+
+<!-- preview-build:50 -->
+
+OAuth hardening: recovery with no changes also checks authorization at the final guard. The desktop --version command identifies the executable without starting the UI or engine; a Unix binary without native UI identifies itself explicitly. Unix desktop cross-qualification now requires the desktop-unix feature.
+
+Undistributed development build. Windows Rust tests: 118 passed, 6 ignored, no failures. Public release remains Build 50. Graphical interface unchanged: previews labelled Build 50 remain representative; no new Unix binary is distributed.
+
+<!-- development-51:end -->
+
 ## Why NeuroLatch?
 
 AI assistants are powerful, but connecting them to local files should not mean giving up control. NeuroLatch aims to make that connection transparent, configurable and local-first.
