@@ -45,10 +45,23 @@ Windows x64: 117 pruebas Rust correctas, 6 omitidas, sin fallos. Motor probado e
 
 <!-- project-status:end -->
 
-<!-- development-60:start -->
-## Desarrollo — Build 60 (no distribuido)
+<!-- development-61:start -->
+## Desarrollo — Build 61 (no distribuido)
 
 <!-- preview-build:50 -->
+
+Seis herramientas JSON Lines: validación, lista paginada de metadatos, lectura, reemplazo, adición y eliminación de registros. De 110 a 116 definiciones. Un valor JSON estricto por línea física, sin claves duplicadas ni líneas vacías, conservando lexemas numéricos y codificación.
+
+JSONL: 4 MiB en disco, 8192 registros, 256 KiB por línea UTF-8 decodificada, 65536 nodos totales, profundidad 64, páginas de 64 entradas; SHA-256 para acceso selectivo y ediciones. Programas externos Windows requieren límite duro CPU del 25% por Job Object, comprobado antes de lanzar, además de 256 MiB de memoria comprometida. Sin aislamiento de archivos/red. Ejecución externa Linux/macOS desactivada. Build 50 sigue público Windows x64; Build 61 no distribuido.
+
+- **neurolatch_validate_jsonl** — path, encoding?. Validar JSON Lines y devolver recuentos.
+- **neurolatch_list_jsonl_records** — path, expected_sha256, offset?, limit?, encoding?. Listar metadatos paginados desde cero.
+- **neurolatch_read_jsonl_record** — path, expected_sha256, record, encoding?. Leer texto JSON exacto del registro.
+- **neurolatch_replace_jsonl_record** — path, expected_sha256, record, json_text, encoding?. Reemplazar valor sin reformatear otras líneas.
+- **neurolatch_append_jsonl_record** — path, expected_sha256, json_text, encoding?. Añadir valor JSON en una línea física.
+- **neurolatch_remove_jsonl_record** — path, expected_sha256, record, confirm=true, encoding?. Eliminar registro confirmado excepto último restante.
+
+**0.1.59 - Build 60**
 
 Ocho herramientas MCP: validación CSV, lectura paginada y de celdas, reemplazo de celda, adición y eliminación de filas, huella y verificación de directorios visibles. De 102 a 110 definiciones. CSV literal rectangular con comas, comillas duplicadas y celdas multilínea, sin encabezado implícito ni evaluación de fórmulas. Las ediciones conservan los bytes no afectados y la codificación.
 
@@ -183,7 +196,7 @@ Refuerzo OAuth: la recuperación sin cambios comprueba también la autorización
 
 Build de desarrollo no distribuido. Pruebas Rust Windows: 118 correctas, 6 omitidas, sin fallos. La versión pública sigue siendo Build 50. Interfaz gráfica sin cambios: las capturas Build 50 siguen siendo representativas; no se distribuye ningún binario Unix nuevo.
 
-<!-- development-60:end -->
+<!-- development-61:end -->
 
 ## ¿Por qué NeuroLatch?
 

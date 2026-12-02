@@ -45,10 +45,23 @@ Windows x64: 117 Rust tests passed, 6 ignored, no failures. Engine tested on Lin
 
 <!-- project-status:end -->
 
-<!-- development-60:start -->
-## Development — Build 60 (not distributed)
+<!-- development-61:start -->
+## Development — Build 61 (not distributed)
 
 <!-- preview-build:50 -->
+
+Six new JSON Lines tools: validation, paginated metadata listing, reading, replacing, appending and removing records. The catalogue grows from 110 to 116 definitions. One strict JSON value per physical line, no duplicate keys or blank records, preserving numeric lexemes and encoding.
+
+JSONL: 4 MiB on disk, 8,192 records, 256 KiB per decoded UTF-8 line, 65,536 total nodes, depth 64, 64-entry pages; SHA-256 required for targeted access and edits. Windows external programs now require a 25% hard CPU cap per Job Object, read back before launch, in addition to the 256 MiB committed-memory cap. No filesystem/network sandbox. Linux/macOS external execution remains disabled. Build 50 remains public Windows x64; Build 61 undistributed.
+
+- **neurolatch_validate_jsonl** — path, encoding?. Validate JSON Lines and return counts.
+- **neurolatch_list_jsonl_records** — path, expected_sha256, offset?, limit?, encoding?. List paginated metadata, zero-based offset.
+- **neurolatch_read_jsonl_record** — path, expected_sha256, record, encoding?. Read exact JSON record text.
+- **neurolatch_replace_jsonl_record** — path, expected_sha256, record, json_text, encoding?. Replace a value without reformatting other lines.
+- **neurolatch_append_jsonl_record** — path, expected_sha256, json_text, encoding?. Append a JSON value on one physical line.
+- **neurolatch_remove_jsonl_record** — path, expected_sha256, record, confirm=true, encoding?. Remove a confirmed record, except the final remaining one.
+
+**0.1.59 - Build 60**
 
 Eight new MCP tools: CSV validation, paginated row and targeted cell reading, cell replacement, row append and removal, visible directory fingerprint and verification. The catalogue grows from 102 to 110 definitions. CSV uses rectangular literal comma-separated tables, doubled quotes and multiline cells, with no implicit header or formula evaluation. Edits preserve unaffected bytes and encoding.
 
@@ -183,7 +196,7 @@ OAuth hardening: recovery with no changes also checks authorization at the final
 
 Undistributed development build. Windows Rust tests: 118 passed, 6 ignored, no failures. Public release remains Build 50. Graphical interface unchanged: previews labelled Build 50 remain representative; no new Unix binary is distributed.
 
-<!-- development-60:end -->
+<!-- development-61:end -->
 
 ## Why NeuroLatch?
 

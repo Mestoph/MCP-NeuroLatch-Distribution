@@ -45,10 +45,23 @@ Windows x64 : 117 tests Rust réussis, 6 ignorés, aucun échec. Moteur testé s
 
 <!-- project-status:end -->
 
-<!-- development-60:start -->
-## Développement — Build 60 (non distribué)
+<!-- development-61:start -->
+## Développement — Build 61 (non distribué)
 
 <!-- preview-build:50 -->
+
+Six nouveaux outils JSON Lines : validation, liste paginée des métadonnées, lecture, remplacement, ajout et suppression d'un enregistrement. Le catalogue passe de 110 à 116 définitions. Une valeur JSON stricte par ligne physique, sans clés dupliquées ni lignes vides, conservation des lexèmes numériques et de l'encodage.
+
+JSONL : 4 Mio sur disque, 8 192 enregistrements, 256 Kio par ligne UTF-8 décodée, 65 536 nœuds au total, profondeur 64, pages de 64 entrées ; SHA-256 requis pour les accès ciblés et les éditions. Les programmes externes Windows exigent désormais un plafond CPU dur de 25 % par Job Object, relu avant démarrage, en plus du plafond mémoire engagée de 256 Mio. Aucun bac à sable réseau ou fichiers. L'exécution externe Linux/macOS reste désactivée. Build 50 reste public Windows x64 ; Build 61 non distribué.
+
+- **neurolatch_validate_jsonl** — path, encoding?. Valide JSON Lines et retourne les compteurs.
+- **neurolatch_list_jsonl_records** — path, expected_sha256, offset?, limit?, encoding?. Liste les métadonnées paginées, indice zéro.
+- **neurolatch_read_jsonl_record** — path, expected_sha256, record, encoding?. Lit le texte JSON exact d'un enregistrement.
+- **neurolatch_replace_jsonl_record** — path, expected_sha256, record, json_text, encoding?. Remplace une valeur sans reformater les autres lignes.
+- **neurolatch_append_jsonl_record** — path, expected_sha256, json_text, encoding?. Ajoute une valeur JSON sur une seule ligne physique.
+- **neurolatch_remove_jsonl_record** — path, expected_sha256, record, confirm=true, encoding?. Supprime un enregistrement confirmé, sauf le dernier restant.
+
+**0.1.59 - Build 60**
 
 Huit nouveaux outils MCP : validation, lecture paginée et lecture ciblée de CSV, remplacement de cellule, ajout et suppression de ligne, empreinte et vérification de répertoire visible. Le catalogue passe de 102 à 110 définitions. Les fichiers CSV sont des tableaux littéraux rectangulaires à virgules, guillemets doublés et cellules multilignes, sans en-tête implicite ni évaluation des formules. Les éditions préservent les octets non visés et l'encodage.
 
@@ -183,7 +196,7 @@ Renforcement du contrôle OAuth : une récupération sans modification vérifie 
 
 Build de développement non distribué. Tests Rust Windows : 118 réussis, 6 ignorés, aucun échec. La distribution publique reste le Build 50. Interface graphique inchangée : les captures identifiées Build 50 restent représentatives ; aucun nouveau binaire Unix n’est distribué.
 
-<!-- development-60:end -->
+<!-- development-61:end -->
 
 ## Pourquoi NeuroLatch ?
 
