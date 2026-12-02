@@ -45,6 +45,41 @@ Testy Windows: 107 zaliczonych, 6 pominiętych. Dystrybuowany jest tylko Windows
 
 <!-- project-status:end -->
 
+<!-- development-50:start -->
+## Rozwój — Build 50 (bez dystrybucji)
+
+Opcjonalne osobne odzyskiwanie OAuth: potwierdzenie i dokładna rewizja, oznaczanie trwających zadań jako przerwane bez uruchamiania lub zatrzymywania procesów. Trzy prawa odwoływalne; odwołanie warunku usuwa zależne prawa.
+
+Build rozwojowy bez dystrybucji. Testy Rust Windows: 117 zaliczonych, 6 pominiętych, bez błędów. Wydanie publiczne pozostaje Build 45. Zewnętrzny dostawca OAuth i tunel nie są zakwalifikowane dla tych funkcji.
+
+Silnik testowany w Linux x64 WSL i Linux ARM64 QEMU; bez natywnej kwalifikacji ARM64 ani pulpitu Unix. Zewnętrzny dostawca OAuth niezakwalifikowany.
+
+**0.1.48 - Build 49**
+
+Opcjonalny zapis OAuth tworzy zadania i zapisuje zmiany stanu. Osobna zgoda i zakres, kontrola rewizji przed atomową zamianą. Zapis można odwołać niezależnie.
+
+Build rozwojowy bez dystrybucji. Testy Rust Windows: 115 zaliczonych, 6 pominiętych, bez błędów. Wydanie publiczne pozostaje Build 45. Zewnętrzny dostawca OAuth i tunel nie są zakwalifikowane dla tych funkcji.
+
+**0.1.47 - Build 48**
+
+Silniejsze odwołanie po wykrytej zmianie klucza lub archiwizacji/przywróceniu projektu. Silnik Linux ARM64 działa pod QEMU; nie jest to kwalifikacja natywna.
+
+Build rozwojowy bez dystrybucji. Testy Rust Windows: 113 zaliczonych, 6 pominiętych, bez błędów. Wydanie publiczne pozostaje Build 45. Zewnętrzny dostawca OAuth i tunel nie są zakwalifikowane dla tych funkcji.
+
+**0.1.46 - Build 47**
+
+Odczyt projektu przez MCP HTTP ze ścisłym OAuth, lokalną zgodą i osobnym zakresem. Izolowany katalog i odwołanie w chronionej administracji. Bez zapisu ani odzyskiwania HTTP.
+
+Build rozwojowy bez dystrybucji. Testy Rust Windows: 113 zaliczonych, 6 pominiętych, bez błędów. Wydanie publiczne pozostaje Build 45. Zewnętrzny dostawca OAuth i tunel nie są zakwalifikowane dla tych funkcji.
+
+**0.1.45 - Build 46**
+
+Ściślejsza walidacja zakresów OAuth i obsługa sekretów. Przygotowano wewnętrzne prawa odczytu bez aktywacji HTTP. Pakowanie i publikacja są rozdzielone.
+
+Build rozwojowy bez dystrybucji. Testy Rust Windows: 111 zaliczonych, 6 pominiętych, bez błędów. Wydanie publiczne pozostaje Build 45. Zewnętrzny dostawca OAuth i tunel nie są zakwalifikowane dla tych funkcji.
+
+<!-- development-50:end -->
+
 ## Dlaczego NeuroLatch?
 
 Asystenci AI są potężni, ale dostęp do lokalnych plików nie powinien oznaczać utraty kontroli. NeuroLatch ma zapewnić przejrzyste, konfigurowalne i lokalne połączenie.
@@ -138,6 +173,17 @@ Szybkie zarządzanie, menu powiadomień i administracja webowa.
 [overview](assets/previews/candidate/overview-pl-light.png) | [connections](assets/previews/candidate/connections-pl-light.png) | [settings](assets/previews/candidate/settings-pl-light.png) | [logs](assets/previews/candidate/logs-pl-light.png) | [tools](assets/previews/candidate/tools-pl-light.png) | [clients](assets/previews/candidate/clients-pl-light.png)
 
 <!-- candidate-gallery-end -->
+
+[Uprawnienia OAuth projektu — przykład fikcyjny](https://mcp.mestoph.net/docs/?lang=pl#development-50-preview)
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/help/development-50/oauth-pl-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="assets/help/development-50/oauth-pl-light.png">
+  <img src="assets/help/development-50/oauth-pl-light.png" alt="Uprawnienia OAuth projektu — przykład fikcyjny" width="100%">
+</picture>
+
+[Jasny motyw](assets/help/development-50/oauth-pl-light.png) | [Ciemny motyw](assets/help/development-50/oauth-pl-dark.png)
+
 
 
 ## Aktualne funkcje

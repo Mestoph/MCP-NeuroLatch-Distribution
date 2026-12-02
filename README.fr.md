@@ -45,6 +45,41 @@ Tests Windows : 107 réussis, 6 ignorés. Seul Windows x64 est distribué ; Linu
 
 <!-- project-status:end -->
 
+<!-- development-50:start -->
+## Développement — Build 50 (non distribué)
+
+Récupération OAuth optionnelle et distincte : confirmation et révision exactes, passage des tâches en cours à l’état interrompu, sans exécution ni arrêt de processus. Les trois permissions peuvent être révoquées depuis l’administration ; retirer une permission retire aussi celles qui en dépendent.
+
+Build de développement non distribué. Tests Rust Windows : 117 réussis, 6 ignorés, aucun échec. La distribution publique reste le Build 45. Fournisseur OAuth externe et tunnel hébergé non qualifiés pour ces fonctions.
+
+Moteur testé sous Linux x64 WSL et Linux ARM64 QEMU ; aucune qualification native ARM64 ni interface de bureau Unix. Fournisseur OAuth externe non qualifié.
+
+**0.1.48 - Build 49**
+
+Écriture OAuth optionnelle pour créer des tâches et enregistrer leurs changements d’état. Consentement et scope distincts, contrôle de révision et nouvelle vérification avant remplacement atomique. Révocation de l’écriture indépendante de la lecture.
+
+Build de développement non distribué. Tests Rust Windows : 115 réussis, 6 ignorés, aucun échec. La distribution publique reste le Build 45. Fournisseur OAuth externe et tunnel hébergé non qualifiés pour ces fonctions.
+
+**0.1.47 - Build 48**
+
+Révocation renforcée lors d’une modification observée de la clé administrateur ou de l’archivage/restauration du projet autorisé. Le moteur Linux ARM64 est exécuté sous QEMU ; ce n’est pas une qualification native.
+
+Build de développement non distribué. Tests Rust Windows : 113 réussis, 6 ignorés, aucun échec. La distribution publique reste le Build 45. Fournisseur OAuth externe et tunnel hébergé non qualifiés pour ces fonctions.
+
+**0.1.46 - Build 47**
+
+Lecture d’un projet via MCP HTTP en mode OAuth strict, avec consentement local et scope dédié. Catalogue isolé et révocation depuis l’administration protégée. Aucune écriture ni récupération HTTP.
+
+Build de développement non distribué. Tests Rust Windows : 113 réussis, 6 ignorés, aucun échec. La distribution publique reste le Build 45. Fournisseur OAuth externe et tunnel hébergé non qualifiés pour ces fonctions.
+
+**0.1.45 - Build 46**
+
+Renforcement de la validation des scopes OAuth et de la durée de vie des secrets. Préparation interne des permissions de lecture par projet ; aucune activation HTTP à ce stade. Le pipeline sépare désormais la création des archives de leur promotion publique.
+
+Build de développement non distribué. Tests Rust Windows : 111 réussis, 6 ignorés, aucun échec. La distribution publique reste le Build 45. Fournisseur OAuth externe et tunnel hébergé non qualifiés pour ces fonctions.
+
+<!-- development-50:end -->
+
 ## Pourquoi NeuroLatch ?
 
 Les assistants IA sont puissants, mais les connecter aux fichiers locaux ne devrait pas signifier perdre le contrôle. NeuroLatch vise à rendre cette connexion transparente, configurable et locale.
@@ -138,6 +173,17 @@ Administration rapide, menu de notification et administration web.
 [overview](assets/previews/candidate/overview-fr-light.png) | [connections](assets/previews/candidate/connections-fr-light.png) | [settings](assets/previews/candidate/settings-fr-light.png) | [logs](assets/previews/candidate/logs-fr-light.png) | [tools](assets/previews/candidate/tools-fr-light.png) | [clients](assets/previews/candidate/clients-fr-light.png)
 
 <!-- candidate-gallery-end -->
+
+[Autorisations OAuth de projet — exemple fictif](https://mcp.mestoph.net/docs/?lang=fr#development-50-preview)
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/help/development-50/oauth-fr-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="assets/help/development-50/oauth-fr-light.png">
+  <img src="assets/help/development-50/oauth-fr-light.png" alt="Autorisations OAuth de projet — exemple fictif" width="100%">
+</picture>
+
+[Thème clair](assets/help/development-50/oauth-fr-light.png) | [Thème sombre](assets/help/development-50/oauth-fr-dark.png)
+
 
 
 ## Fonctionnalités actuelles

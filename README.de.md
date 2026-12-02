@@ -45,6 +45,41 @@ Windows-Tests: 107 bestanden, 6 ignoriert. Nur Windows x64 wird verteilt; Linux 
 
 <!-- project-status:end -->
 
+<!-- development-50:start -->
+## Entwicklung — Build 50 (nicht veröffentlicht)
+
+Optionale getrennte OAuth-Wiederherstellung: Bestätigung und genaue Revision, laufende Aufgaben als unterbrochen markieren, ohne Prozesse zu starten oder zu stoppen. Drei Rechte widerrufbar; Widerruf einer Voraussetzung entzieht abhängige Rechte.
+
+Nicht veröffentlichter Entwicklungsbuild. Windows-Rust-Tests: 117 bestanden, 6 ignoriert, keine Fehler. Öffentliche Version bleibt Build 45. Externer OAuth-Anbieter und gehosteter Tunnel hierfür nicht qualifiziert.
+
+Engine unter Linux x64 WSL und Linux ARM64 QEMU getestet; keine native ARM64- oder Unix-Desktopqualifikation. Externer OAuth-Anbieter nicht qualifiziert.
+
+**0.1.48 - Build 49**
+
+Optionales OAuth-Schreiben erstellt Aufgaben und speichert Statuswechsel. Getrennte Zustimmung und Scope, Revisionsprüfung und erneute Prüfung vor atomarem Ersatz. Schreibrecht separat widerrufbar.
+
+Nicht veröffentlichter Entwicklungsbuild. Windows-Rust-Tests: 115 bestanden, 6 ignoriert, keine Fehler. Öffentliche Version bleibt Build 45. Externer OAuth-Anbieter und gehosteter Tunnel hierfür nicht qualifiziert.
+
+**0.1.47 - Build 48**
+
+Verstärkter Widerruf bei erkannter Administratorschlüsseländerung oder Archivierung/Wiederherstellung des Projekts. Linux-ARM64-Engine unter QEMU ausgeführt; keine native Qualifikation.
+
+Nicht veröffentlichter Entwicklungsbuild. Windows-Rust-Tests: 113 bestanden, 6 ignoriert, keine Fehler. Öffentliche Version bleibt Build 45. Externer OAuth-Anbieter und gehosteter Tunnel hierfür nicht qualifiziert.
+
+**0.1.46 - Build 47**
+
+Projektlesen über HTTP-MCP mit strengem OAuth, lokaler Zustimmung und eigenem Scope. Isolierter Werkzeugkatalog und Widerruf in geschützter Verwaltung. Kein HTTP-Schreiben oder Wiederherstellen.
+
+Nicht veröffentlichter Entwicklungsbuild. Windows-Rust-Tests: 113 bestanden, 6 ignoriert, keine Fehler. Öffentliche Version bleibt Build 45. Externer OAuth-Anbieter und gehosteter Tunnel hierfür nicht qualifiziert.
+
+**0.1.45 - Build 46**
+
+Strengere OAuth-Scope-Prüfung und Behandlung von Geheimnissen. Interne Projektleserechte vorbereitet, noch ohne HTTP-Aktivierung. Paketierung und öffentliche Freigabe sind getrennt.
+
+Nicht veröffentlichter Entwicklungsbuild. Windows-Rust-Tests: 111 bestanden, 6 ignoriert, keine Fehler. Öffentliche Version bleibt Build 45. Externer OAuth-Anbieter und gehosteter Tunnel hierfür nicht qualifiziert.
+
+<!-- development-50:end -->
+
 ## Warum NeuroLatch?
 
 KI-Assistenten sind leistungsfähig, doch der Zugriff auf lokale Dateien sollte keinen Kontrollverlust bedeuten. NeuroLatch soll diese Verbindung transparent, konfigurierbar und lokal gestalten.
@@ -138,6 +173,17 @@ Build-45-Oberfläche.
 [overview](assets/previews/candidate/overview-de-light.png) | [connections](assets/previews/candidate/connections-de-light.png) | [settings](assets/previews/candidate/settings-de-light.png) | [logs](assets/previews/candidate/logs-de-light.png) | [tools](assets/previews/candidate/tools-de-light.png) | [clients](assets/previews/candidate/clients-de-light.png)
 
 <!-- candidate-gallery-end -->
+
+[OAuth-Projektberechtigungen — fiktives Beispiel](https://mcp.mestoph.net/docs/?lang=de#development-50-preview)
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/help/development-50/oauth-de-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="assets/help/development-50/oauth-de-light.png">
+  <img src="assets/help/development-50/oauth-de-light.png" alt="OAuth-Projektberechtigungen — fiktives Beispiel" width="100%">
+</picture>
+
+[Helles Design](assets/help/development-50/oauth-de-light.png) | [Dunkles Design](assets/help/development-50/oauth-de-dark.png)
+
 
 
 ## Aktuelle Funktionen

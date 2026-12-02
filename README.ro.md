@@ -45,6 +45,41 @@ Teste Windows: 107 reușite, 6 ignorate. Se distribuie doar Windows x64; Linux n
 
 <!-- project-status:end -->
 
+<!-- development-50:start -->
+## Dezvoltare — Build 50 (nedistribuit)
+
+Recuperare OAuth opțională și separată: confirmare și revizie exactă, marcarea sarcinilor în curs ca întrerupte fără pornirea sau oprirea proceselor. Trei permisiuni revocabile; revocarea unei condiții elimină drepturile dependente.
+
+Build de dezvoltare nedistribuit. Teste Rust Windows: 117 reușite, 6 ignorate, fără eșecuri. Versiunea publică rămâne Build 45. Furnizor OAuth extern și tunel găzduit necalificate pentru aceste funcții.
+
+Motor testat pe Linux x64 WSL și Linux ARM64 QEMU; fără calificare ARM64 nativă sau desktop Unix. Furnizor OAuth extern necalificat.
+
+**0.1.48 - Build 49**
+
+Scriere OAuth opțională pentru crearea sarcinilor și schimbarea stării. Consimțământ și domeniu separate, verificarea reviziei înaintea înlocuirii atomice. Revocare independentă a scrierii.
+
+Build de dezvoltare nedistribuit. Teste Rust Windows: 115 reușite, 6 ignorate, fără eșecuri. Versiunea publică rămâne Build 45. Furnizor OAuth extern și tunel găzduit necalificate pentru aceste funcții.
+
+**0.1.47 - Build 48**
+
+Revocare consolidată la schimbarea observată a cheii sau arhivarea/restaurarea proiectului. Motor Linux ARM64 executat în QEMU; nu este calificare nativă.
+
+Build de dezvoltare nedistribuit. Teste Rust Windows: 113 reușite, 6 ignorate, fără eșecuri. Versiunea publică rămâne Build 45. Furnizor OAuth extern și tunel găzduit necalificate pentru aceste funcții.
+
+**0.1.46 - Build 47**
+
+Citire proiect prin MCP HTTP cu OAuth strict, consimțământ local și domeniu dedicat. Catalog izolat și revocare în administrarea protejată. Fără scriere sau recuperare HTTP.
+
+Build de dezvoltare nedistribuit. Teste Rust Windows: 113 reușite, 6 ignorate, fără eșecuri. Versiunea publică rămâne Build 45. Furnizor OAuth extern și tunel găzduit necalificate pentru aceste funcții.
+
+**0.1.45 - Build 46**
+
+Validare OAuth mai strictă și gestionarea secretelor. Permisiuni interne de citire pregătite, fără activare HTTP. Împachetarea și promovarea publică sunt separate.
+
+Build de dezvoltare nedistribuit. Teste Rust Windows: 111 reușite, 6 ignorate, fără eșecuri. Versiunea publică rămâne Build 45. Furnizor OAuth extern și tunel găzduit necalificate pentru aceste funcții.
+
+<!-- development-50:end -->
+
 ## De ce NeuroLatch?
 
 Asistenții IA sunt puternici, dar accesul la fișierele locale nu ar trebui să însemne pierderea controlului. NeuroLatch urmărește o conexiune transparentă, configurabilă și locală.
@@ -138,6 +173,17 @@ Administrare rapidă, meniu de notificare și administrare web.
 [overview](assets/previews/candidate/overview-ro-light.png) | [connections](assets/previews/candidate/connections-ro-light.png) | [settings](assets/previews/candidate/settings-ro-light.png) | [logs](assets/previews/candidate/logs-ro-light.png) | [tools](assets/previews/candidate/tools-ro-light.png) | [clients](assets/previews/candidate/clients-ro-light.png)
 
 <!-- candidate-gallery-end -->
+
+[Permisiuni OAuth pentru proiect — exemplu fictiv](https://mcp.mestoph.net/docs/?lang=ro#development-50-preview)
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/help/development-50/oauth-ro-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="assets/help/development-50/oauth-ro-light.png">
+  <img src="assets/help/development-50/oauth-ro-light.png" alt="Permisiuni OAuth pentru proiect — exemplu fictiv" width="100%">
+</picture>
+
+[Temă luminoasă](assets/help/development-50/oauth-ro-light.png) | [Temă întunecată](assets/help/development-50/oauth-ro-dark.png)
+
 
 
 ## Funcții actuale

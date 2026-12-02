@@ -45,6 +45,41 @@ Windows tests: 107 passed, 6 ignored. Only Windows x64 is distributed; Linux dis
 
 <!-- project-status:end -->
 
+<!-- development-50:start -->
+## Development — Build 50 (not distributed)
+
+Optional separate OAuth recovery: explicit confirmation and exact revision, marking running task records interrupted without executing or stopping processes. All three permissions can be revoked from administration; revoking a prerequisite removes dependent rights.
+
+Undistributed development build. Windows Rust tests: 117 passed, 6 ignored, no failures. Public release remains Build 45. External OAuth provider and hosted tunnel not qualified for these features.
+
+Engine tested on Linux x64 WSL and Linux ARM64 QEMU; no native ARM64 or Unix desktop qualification. External OAuth provider not qualified.
+
+**0.1.48 - Build 49**
+
+Optional OAuth write access creates task records and records state transitions. Separate consent and scope, revision checks and reauthorization before atomic replacement. Write permission can be revoked without read permission.
+
+Undistributed development build. Windows Rust tests: 115 passed, 6 ignored, no failures. Public release remains Build 45. External OAuth provider and hosted tunnel not qualified for these features.
+
+**0.1.47 - Build 48**
+
+Stronger revocation when an administrator key change or archive/restore of the authorized project is observed. Linux ARM64 engine runs under QEMU; this is not native qualification.
+
+Undistributed development build. Windows Rust tests: 113 passed, 6 ignored, no failures. Public release remains Build 45. External OAuth provider and hosted tunnel not qualified for these features.
+
+**0.1.46 - Build 47**
+
+Project reading over HTTP MCP in strict OAuth mode with local consent and a dedicated scope. Isolated tool catalogue and protected administration revocation. No HTTP write or recovery.
+
+Undistributed development build. Windows Rust tests: 113 passed, 6 ignored, no failures. Public release remains Build 45. External OAuth provider and hosted tunnel not qualified for these features.
+
+**0.1.45 - Build 46**
+
+Stricter OAuth scope parsing and secret lifetime handling. Internal project read grants prepared, without HTTP activation at this stage. Packaging and public promotion are now separate.
+
+Undistributed development build. Windows Rust tests: 111 passed, 6 ignored, no failures. Public release remains Build 45. External OAuth provider and hosted tunnel not qualified for these features.
+
+<!-- development-50:end -->
+
 ## Why NeuroLatch?
 
 AI assistants are powerful, but connecting them to local files should not mean giving up control. NeuroLatch aims to make that connection transparent, configurable and local-first.
@@ -138,6 +173,17 @@ Quick administration, notification menu and web administration.
 [overview](assets/previews/candidate/overview-en-light.png) | [connections](assets/previews/candidate/connections-en-light.png) | [settings](assets/previews/candidate/settings-en-light.png) | [logs](assets/previews/candidate/logs-en-light.png) | [tools](assets/previews/candidate/tools-en-light.png) | [clients](assets/previews/candidate/clients-en-light.png)
 
 <!-- candidate-gallery-end -->
+
+[OAuth project permissions — synthetic example](https://mcp.mestoph.net/docs/?lang=en#development-50-preview)
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/help/development-50/oauth-en-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="assets/help/development-50/oauth-en-light.png">
+  <img src="assets/help/development-50/oauth-en-light.png" alt="OAuth project permissions — synthetic example" width="100%">
+</picture>
+
+[Light theme](assets/help/development-50/oauth-en-light.png) | [Dark theme](assets/help/development-50/oauth-en-dark.png)
+
 
 
 ## Current capabilities
