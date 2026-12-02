@@ -45,10 +45,21 @@ Windows x64: 117 Rust-tests geslaagd, 6 overgeslagen, geen fouten. Engine getest
 
 <!-- project-status:end -->
 
-<!-- development-67:start -->
-## Ontwikkeling - Build 67 (niet verspreid)
+<!-- development-68:start -->
+## Ontwikkeling - Build 68 (niet verspreid)
 
 <!-- preview-build:50 -->
+
+Vier nieuwe integriteitstools brengen de catalogus op 140 MCP-definities.
+
+Alleen lezen: bereikhashes, manifesten van maximaal 16 bestanden en ZIP/USTAR-verificatie zonder extractie. 130 Rust-tests en 46 HTTP-weigeringen geslaagd. Build 50 blijft openbaar.
+
+- **neurolatch_hash_file_range** — path, expected_sha256, offset, length. Bereken SHA-256 van een exact bytebereik.
+- **neurolatch_create_sha256_manifest** — paths. Genereer een gesorteerd manifest zonder schrijven.
+- **neurolatch_verify_zip_members** — path, expected_sha256, json_text. Controleer ZIP-hashes zonder extractie.
+- **neurolatch_verify_tar_members** — path, expected_sha256, json_text. Controleer USTAR-hashes zonder extractie.
+
+**0.1.66 - Build 67**
 
 Vier tools voor inhoudsvergelijking, batchverificatie en synchronisatie brengen de catalogus op 136 definities.
 
@@ -258,7 +269,7 @@ OAuth-versterking: herstel zonder wijzigingen controleert ook bij de laatste sta
 
 Niet verspreide ontwikkelbuild. Windows Rust-tests: 118 geslaagd, 6 overgeslagen, geen fouten. Openbare release blijft Build 50. Grafische interface ongewijzigd: previews met Build 50 blijven representatief; geen nieuwe Unix-binary verspreid.
 
-<!-- development-67:end -->
+<!-- development-68:end -->
 
 ## Waarom NeuroLatch?
 
