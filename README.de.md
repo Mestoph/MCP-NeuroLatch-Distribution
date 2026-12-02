@@ -45,10 +45,21 @@ Windows x64: 117 Rust-Tests bestanden, 6 ignoriert, keine Fehler. Engine unter L
 
 <!-- project-status:end -->
 
-<!-- development-68:start -->
-## Entwicklung - Build 68 (nicht veröffentlicht)
+<!-- development-69:start -->
+## Entwicklung - Build 69 (nicht veröffentlicht)
 
 <!-- preview-build:50 -->
+
+Der Katalog erreicht 144 MCP-Definitionen mit vier Werkzeugen für Manifeste und Archivvergleiche.
+
+Nur Lesen: Manifeste mit bis zu 32 sichtbaren Dateien, Unterschiede und paginierter ZIP/USTAR-Vergleich ohne Extraktion. 130 Rust-Tests und 50 HTTP-Ablehnungen bestanden. Build 50 bleibt öffentlich.
+
+- **neurolatch_create_directory_manifest** — path, depth?. Relatives SHA-256-Manifest erzeugen.
+- **neurolatch_verify_directory_manifest** — path, depth?, json_text. Hinzugefügte, fehlende und geänderte Dateien erkennen.
+- **neurolatch_compare_zip_members** — path, destination, offset?, limit?. ZIP-Mitglieder ohne Extraktion vergleichen.
+- **neurolatch_compare_tar_members** — path, destination, offset?, limit?. USTAR-Mitglieder ohne Extraktion vergleichen.
+
+**0.1.67 - Build 68**
 
 Vier neue Integritätswerkzeuge erweitern den Katalog auf 140 MCP-Definitionen.
 
@@ -269,7 +280,7 @@ OAuth-Härtung: Wiederherstellung ohne Änderungen prüft auch am letzten Kontro
 
 Nicht veröffentlichter Entwicklungsbuild. Windows-Rust-Tests: 118 bestanden, 6 ignoriert, keine Fehler. Öffentliche Version bleibt Build 50. Grafische Oberfläche unverändert: Build-50-Vorschauen bleiben repräsentativ; keine neue Unix-Distribution.
 
-<!-- development-68:end -->
+<!-- development-69:end -->
 
 ## Warum NeuroLatch?
 

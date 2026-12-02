@@ -45,10 +45,21 @@ Windows x64: 117 teste Rust reușite, 6 ignorate, fără eșecuri. Motor testat 
 
 <!-- project-status:end -->
 
-<!-- development-68:start -->
-## Dezvoltare - Build 68 (nedistribuit)
+<!-- development-69:start -->
+## Dezvoltare - Build 69 (nedistribuit)
 
 <!-- preview-build:50 -->
+
+Catalogul ajunge la 144 de definiții MCP cu patru instrumente pentru manifeste și compararea arhivelor.
+
+Doar citire: manifeste de maximum 32 de fișiere vizibile, diferențe și comparare ZIP/USTAR paginată fără extragere. 130 teste Rust și 50 de refuzuri HTTP reușite. Build 50 rămâne public.
+
+- **neurolatch_create_directory_manifest** — path, depth?. Generează un manifest SHA-256 relativ.
+- **neurolatch_verify_directory_manifest** — path, depth?, json_text. Detectează fișiere adăugate, lipsă și modificate.
+- **neurolatch_compare_zip_members** — path, destination, offset?, limit?. Compară membrii ZIP fără extragere.
+- **neurolatch_compare_tar_members** — path, destination, offset?, limit?. Compară membrii USTAR fără extragere.
+
+**0.1.67 - Build 68**
 
 Patru instrumente noi de integritate extind catalogul la 140 de definiții MCP.
 
@@ -269,7 +280,7 @@ Consolidare OAuth: recuperarea fără modificări verifică și autorizarea fina
 
 Build de dezvoltare nedistribuit. Teste Rust Windows: 118 reușite, 6 ignorate, fără eșecuri. Versiunea publică rămâne Build 50. Interfața grafică neschimbată: capturile Build 50 rămân reprezentative; niciun binar Unix nou distribuit.
 
-<!-- development-68:end -->
+<!-- development-69:end -->
 
 ## De ce NeuroLatch?
 
