@@ -45,10 +45,21 @@ Windows x64: 117 Rust-tests geslaagd, 6 overgeslagen, geen fouten. Engine getest
 
 <!-- project-status:end -->
 
-<!-- development-57:start -->
-## Ontwikkeling — Build 57 (niet verspreid)
+<!-- development-58:start -->
+## Ontwikkeling — Build 58 (niet verspreid)
 
 <!-- preview-build:50 -->
+
+Vier nieuwe MCP-tools: profieldetails, begrensd wachten, groepsannulering en vergeten van voltooide sessies. Van 97 naar 101 definities. De eigenaar kan interne profielen configureren in process-profiles.json naast de lokale instellingen.
+
+Alleen lokaal Full STDIO, beide procestoestemmingen en --process-profiles-sha256 <hash>. Tot 16 benoemde profielen, vaste diagnostiek version, system, platform, cpu, memory, uptime; 100–15000 ms, 1–32 pogingen per profiel en totaal 32. Systeemdiagnostiek vereist --system-info. Waargenomen manifestwijziging trekt procestoestemming voor de verbinding definitief in. Geen extern programma, shell, vrije argumenten of HTTP. Build 50 blijft openbaar Windows x64; Build 58 niet verspreid.
+
+- **neurolatch_process_profile_info** — profile. Metadata, duur en budget van toegestaan profiel.
+- **neurolatch_process_wait** — session_id, wait_ms. Begrensd wachten 0–1000 ms, status en capturemetadata zonder inhoud.
+- **neurolatch_process_cancel_all** — confirm=true. Annuleer alleen actieve eigen processen; bewaar uitvoer.
+- **neurolatch_process_forget_completed** — confirm=true. Vergeet alleen voltooide sessies met afgeronde uitvoer.
+
+**0.1.56 - Build 57**
 
 Acht nieuwe MCP-tools: INI-validatie, inventaris en lezen, sleutels vervangen, toevoegen en verwijderen, JSON-leden invoegen en array-elementen toevoegen. Van 89 naar 97 definities (3 lezen, 5 schrijven).
 
@@ -149,7 +160,7 @@ OAuth-versterking: herstel zonder wijzigingen controleert ook bij de laatste sta
 
 Niet verspreide ontwikkelbuild. Windows Rust-tests: 118 geslaagd, 6 overgeslagen, geen fouten. Openbare release blijft Build 50. Grafische interface ongewijzigd: previews met Build 50 blijven representatief; geen nieuwe Unix-binary verspreid.
 
-<!-- development-57:end -->
+<!-- development-58:end -->
 
 ## Waarom NeuroLatch?
 

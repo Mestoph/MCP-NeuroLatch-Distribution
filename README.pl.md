@@ -45,10 +45,21 @@ Windows x64: 117 testów Rust zaliczonych, 6 pominiętych, bez błędów. Silnik
 
 <!-- project-status:end -->
 
-<!-- development-57:start -->
-## Rozwój — Build 57 (bez dystrybucji)
+<!-- development-58:start -->
+## Rozwój — Build 58 (bez dystrybucji)
 
 <!-- preview-build:50 -->
+
+Cztery nowe narzędzia MCP: szczegóły profilu, ograniczone oczekiwanie, anulowanie grupowe i usuwanie ukończonych sesji. Z 97 do 101 definicji. Właściciel konfiguruje profile wewnętrzne w process-profiles.json obok ustawień lokalnych.
+
+Tylko lokalne Full STDIO, obie zgody procesów i --process-profiles-sha256 <hash>. Do 16 profili, stała diagnostyka version, system, platform, cpu, memory, uptime; 100–15000 ms, 1–32 próby na profil i łącznie 32. Diagnostyka systemowa wymaga --system-info. Zaobserwowana zmiana manifestu trwale cofa zgodę na procesy w połączeniu. Bez zewnętrznych programów, powłoki, dowolnych argumentów i HTTP. Build 50 pozostaje publiczny Windows x64; Build 58 bez dystrybucji.
+
+- **neurolatch_process_profile_info** — profile. Metadane, czas i limit zatwierdzonego profilu.
+- **neurolatch_process_wait** — session_id, wait_ms. Oczekiwanie 0–1000 ms, stan i metadane bez treści.
+- **neurolatch_process_cancel_all** — confirm=true. Anuluje tylko aktywne własne procesy potomne; zachowuje wyjście.
+- **neurolatch_process_forget_completed** — confirm=true. Usuwa tylko ukończone sesje z zakończonym przechwytywaniem.
+
+**0.1.56 - Build 57**
 
 Osiem narzędzi MCP: walidacja, inwentaryzacja i odczyt INI, zamiana, dodawanie i usuwanie kluczy, dodawanie elementów JSON. Z 89 do 97 definicji (3 odczytu, 5 zapisu).
 
@@ -149,7 +160,7 @@ Wzmocnienie OAuth: odzyskiwanie bez zmian również sprawdza uprawnienie na koń
 
 Build rozwojowy bez dystrybucji. Testy Rust Windows: 118 zaliczonych, 6 pominiętych, bez błędów. Wydanie publiczne pozostaje Build 50. Interfejs graficzny bez zmian: podglądy Build 50 pozostają reprezentatywne; bez nowej dystrybucji Unix.
 
-<!-- development-57:end -->
+<!-- development-58:end -->
 
 ## Dlaczego NeuroLatch?
 

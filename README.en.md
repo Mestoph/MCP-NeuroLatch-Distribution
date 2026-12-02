@@ -45,10 +45,21 @@ Windows x64: 117 Rust tests passed, 6 ignored, no failures. Engine tested on Lin
 
 <!-- project-status:end -->
 
-<!-- development-57:start -->
-## Development — Build 57 (not distributed)
+<!-- development-58:start -->
+## Development — Build 58 (not distributed)
 
 <!-- preview-build:50 -->
+
+Four new MCP tools: profile details, bounded waiting, batch cancellation and forgetting completed sessions. The catalogue grows from 97 to 101 definitions. Owners can now configure internal profiles in process-profiles.json next to local settings.
+
+Local Full STDIO only, both process consents and --process-profiles-sha256 <hash>. Up to 16 named profiles, fixed diagnostics version, system, platform, cpu, memory, uptime; 100–15,000 ms duration, 1–32 attempts per profile and global limit 32. System diagnostics require --system-info. An observed manifest change permanently revokes process consent for that connection. No external executable, shell, free argument or HTTP. Build 50 remains public Windows x64; Build 58 undistributed.
+
+- **neurolatch_process_profile_info** — profile. Metadata, duration and budget of an approved profile.
+- **neurolatch_process_wait** — session_id, wait_ms. Bounded wait 0–1000 ms, state and capture metadata without content.
+- **neurolatch_process_cancel_all** — confirm=true. Cancel only active children owned by the connection; retain output.
+- **neurolatch_process_forget_completed** — confirm=true. Forget only completed sessions with finished captures.
+
+**0.1.56 - Build 57**
 
 Eight new MCP tools: INI validation, inventory and reading, key replacement, insertion and removal, JSON member insertion and array append. The catalogue grows from 89 to 97 definitions (3 read, 5 write tools).
 
@@ -149,7 +160,7 @@ OAuth hardening: recovery with no changes also checks authorization at the final
 
 Undistributed development build. Windows Rust tests: 118 passed, 6 ignored, no failures. Public release remains Build 50. Graphical interface unchanged: previews labelled Build 50 remain representative; no new Unix binary is distributed.
 
-<!-- development-57:end -->
+<!-- development-58:end -->
 
 ## Why NeuroLatch?
 
