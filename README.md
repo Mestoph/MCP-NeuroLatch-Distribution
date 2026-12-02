@@ -45,10 +45,27 @@ Windows x64: 117 Rust tests passed, 6 ignored, no failures. Engine tested on Lin
 
 <!-- project-status:end -->
 
-<!-- development-52:start -->
-## Development — Build 52 (not distributed)
+<!-- development-53:start -->
+## Development — Build 53 (not distributed)
 
 <!-- preview-build:50 -->
+
+Ten additional MCP tools: file and tree regular expressions, filename wildcards, batch text and metadata reads, directory hashes, synchronization planning, occurrence counts and two conditional editors. The development catalogue grows from 54 to 64 definitions (8 read and 2 write additions).
+
+Searches are bounded; the synchronization plan is advisory and returns no operations if traversal is incomplete. Excluded files are not represented. Multi-fragment editing validates every match before one conditional replacement; writes require the original SHA-256 and preserve encoding. No automatic execution or guaranteed isolation from external processes. Build 50 remains the public Windows x64 release; Build 53 is not distributed.
+
+- **neurolatch_search_file_regex** — path, query, encoding?. Line-local regex without terminators; up to 128 results and 64 KiB text.
+- **neurolatch_search_workspace_regex** — path, query, depth?. Regex across a visible tree, 16 MiB read budget, partial results flagged.
+- **neurolatch_glob_files** — path, query, depth?. Case-sensitive filename patterns using * and ?.
+- **neurolatch_batch_file_info** — paths[]. Metadata for 1 to 16 distinct files; all must be accessible.
+- **neurolatch_batch_read_files** — paths[], encoding?. Read 1 to 16 texts, 64 KiB aggregate; whole call fails if a file is refused.
+- **neurolatch_directory_hashes** — path, depth?. Visible inventory with SHA-256, 4 MiB per file and 16 MiB total; partial flag.
+- **neurolatch_plan_directory_sync** — path, destination, depth?. Advisory plan of visible differences, conflicts and copy candidates; no execution.
+- **neurolatch_count_file_occurrences** — path, query, encoding?. Case-sensitive literal nonoverlapping count, without returning text.
+- **neurolatch_edit_file_fragments** — path, expected_sha256, edits[{old_text, content}], encoding?. 1 to 16 unique disjoint original fragments, one conditional replacement, 256 KiB budget.
+- **neurolatch_replace_all_file_text** — path, expected_sha256, query, content, expected_count, encoding?. Literal replacement only if SHA-256 and exact count (1–4096) match.
+
+**0.1.51 - Build 52**
 
 Ten new MCP tools: text statistics, numbered line reads, matching lines, file and directory comparison, extension summaries, duplicate detection, text append/prepend and line replacement. The development catalogue grows from 44 to 54 definitions, with seven additional read and three write tools.
 
@@ -71,7 +88,7 @@ OAuth hardening: recovery with no changes also checks authorization at the final
 
 Undistributed development build. Windows Rust tests: 118 passed, 6 ignored, no failures. Public release remains Build 50. Graphical interface unchanged: previews labelled Build 50 remain representative; no new Unix binary is distributed.
 
-<!-- development-52:end -->
+<!-- development-53:end -->
 
 ## Why NeuroLatch?
 

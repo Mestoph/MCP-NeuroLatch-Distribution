@@ -45,10 +45,27 @@ Windows x64: 117 Rust-tests geslaagd, 6 overgeslagen, geen fouten. Engine getest
 
 <!-- project-status:end -->
 
-<!-- development-52:start -->
-## Ontwikkeling — Build 52 (niet verspreid)
+<!-- development-53:start -->
+## Ontwikkeling — Build 53 (niet verspreid)
 
 <!-- preview-build:50 -->
+
+Tien extra MCP-tools: reguliere expressies in bestanden en bomen, jokertekens, groepslezing en metadata, map-hashes, synchronisatieplan, telling en twee voorwaardelijke bewerkingen. De ontwikkelcatalogus groeit van 54 naar 64 definities (8 lees- en 2 schrijftools).
+
+Zoekopdrachten zijn begrensd; het synchronisatieplan is adviserend en geeft geen acties bij onvolledige traversie. Uitgesloten bestanden ontbreken. Meerdere fragmenten worden gevalideerd vóór één voorwaardelijke vervanging; schrijven vereist SHA-256 en behoudt codering. Geen automatische uitvoering of gegarandeerde isolatie van externe processen. Build 50 blijft de openbare Windows x64-release; Build 53 niet verspreid.
+
+- **neurolatch_search_file_regex** — path, query, encoding?. Regex per regel zonder terminators; maximaal 128 resultaten en 64 KiB tekst.
+- **neurolatch_search_workspace_regex** — path, query, depth?. Regex in zichtbare boom, 16 MiB leesbudget, gedeeltelijke resultaten gemeld.
+- **neurolatch_glob_files** — path, query, depth?. Hoofdlettergevoelige bestandsnaampatronen met * en ?.
+- **neurolatch_batch_file_info** — paths[]. Metadata van 1 tot 16 unieke bestanden; alle toegankelijk.
+- **neurolatch_batch_read_files** — paths[], encoding?. Lees 1–16 teksten, samen 64 KiB; hele oproep faalt bij weigering.
+- **neurolatch_directory_hashes** — path, depth?. Zichtbare inventaris met SHA-256, 4 MiB per bestand en 16 MiB totaal; gedeeltelijk-indicator.
+- **neurolatch_plan_directory_sync** — path, destination, depth?. Adviserend plan van zichtbare verschillen, conflicten en kopieerkandidaten; geen uitvoering.
+- **neurolatch_count_file_occurrences** — path, query, encoding?. Hoofdlettergevoelige letterlijke telling zonder overlap of tekst.
+- **neurolatch_edit_file_fragments** — path, expected_sha256, edits[{old_text, content}], encoding?. 1–16 unieke niet-overlappende fragmenten, één voorwaardelijke vervanging, 256 KiB.
+- **neurolatch_replace_all_file_text** — path, expected_sha256, query, content, expected_count, encoding?. Letterlijke vervanging alleen bij overeenkomende SHA-256 en exacte telling (1–4096).
+
+**0.1.51 - Build 52**
 
 Tien nieuwe MCP-tools: tekststatistiek, regellezen, zoekregels, bestands- en mapvergelijking, extensiesamenvatting, duplicaten, tekst toevoegen vooraan of achteraan en regels vervangen. De ontwikkelcatalogus groeit van 44 naar 54 definities: zeven lees- en drie schrijftools.
 
@@ -71,7 +88,7 @@ OAuth-versterking: herstel zonder wijzigingen controleert ook bij de laatste sta
 
 Niet verspreide ontwikkelbuild. Windows Rust-tests: 118 geslaagd, 6 overgeslagen, geen fouten. Openbare release blijft Build 50. Grafische interface ongewijzigd: previews met Build 50 blijven representatief; geen nieuwe Unix-binary verspreid.
 
-<!-- development-52:end -->
+<!-- development-53:end -->
 
 ## Waarom NeuroLatch?
 
