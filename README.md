@@ -45,10 +45,21 @@ Windows x64: 117 Rust tests passed, 6 ignored, no failures. Engine tested on Lin
 
 <!-- project-status:end -->
 
-<!-- development-63:start -->
-## Development - Build 63 (not distributed)
+<!-- development-64:start -->
+## Development - Build 64 (not distributed)
 
 <!-- preview-build:50 -->
+
+Four CSV tools bring the catalogue to 124 definitions: column reads, exact search, row insertion and replacement.
+
+Original SHA-256 required, bounded pagination, preserved width and encoding. Cells remain literal, without formula evaluation. Build 50 remains public.
+
+- **neurolatch_read_csv_column** — path, expected_sha256, column, offset?, limit?, encoding?. Read a column by pages.
+- **neurolatch_search_csv_rows** — path, expected_sha256, column, value, offset?, limit?, encoding?. Find row indices by exact value.
+- **neurolatch_insert_csv_row** — path, expected_sha256, row, json_text, encoding?. Insert before an existing row.
+- **neurolatch_replace_csv_row** — path, expected_sha256, row, json_text, encoding?. Replace a complete row.
+
+**0.1.62 - Build 63**
 
 Two new JSON Lines tools bring the catalogue to 120 definitions: targeted replacement and removal via RFC 6901 JSON Pointer.
 
@@ -214,7 +225,7 @@ OAuth hardening: recovery with no changes also checks authorization at the final
 
 Undistributed development build. Windows Rust tests: 118 passed, 6 ignored, no failures. Public release remains Build 50. Graphical interface unchanged: previews labelled Build 50 remain representative; no new Unix binary is distributed.
 
-<!-- development-63:end -->
+<!-- development-64:end -->
 
 ## Why NeuroLatch?
 

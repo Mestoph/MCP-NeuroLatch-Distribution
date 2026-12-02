@@ -45,10 +45,21 @@ Windows x64: 117 test Rust superati, 6 ignorati, nessun errore. Motore testato s
 
 <!-- project-status:end -->
 
-<!-- development-63:start -->
-## Sviluppo - Build 63 (non distribuita)
+<!-- development-64:start -->
+## Sviluppo - Build 64 (non distribuita)
 
 <!-- preview-build:50 -->
+
+Quattro strumenti CSV portano il catalogo a 124 definizioni: lettura di colonne, ricerca esatta, inserimento e sostituzione di righe.
+
+SHA-256 originale richiesto, paginazione limitata, larghezza e codifica preservate. Celle letterali, senza valutare formule. Build 50 resta pubblico.
+
+- **neurolatch_read_csv_column** — path, expected_sha256, column, offset?, limit?, encoding?. Leggere una colonna per pagine.
+- **neurolatch_search_csv_rows** — path, expected_sha256, column, value, offset?, limit?, encoding?. Trovare indici di righe per valore esatto.
+- **neurolatch_insert_csv_row** — path, expected_sha256, row, json_text, encoding?. Inserire prima di una riga esistente.
+- **neurolatch_replace_csv_row** — path, expected_sha256, row, json_text, encoding?. Sostituire una riga intera.
+
+**0.1.62 - Build 63**
 
 Due nuovi strumenti JSON Lines portano il catalogo a 120 definizioni: sostituzione e rimozione tramite JSON Pointer RFC 6901.
 
@@ -214,7 +225,7 @@ Rafforzamento OAuth: il recupero senza modifiche controlla anche l’autorizzazi
 
 Build di sviluppo non distribuita. Test Rust Windows: 118 superati, 6 ignorati, nessun errore. La versione pubblica resta Build 50. Interfaccia grafica invariata: le anteprime Build 50 restano rappresentative; nessun nuovo binario Unix distribuito.
 
-<!-- development-63:end -->
+<!-- development-64:end -->
 
 ## Perché NeuroLatch?
 
