@@ -45,10 +45,18 @@ Windows x64: 117 teste Rust reușite, 6 ignorate, fără eșecuri. Motor testat 
 
 <!-- project-status:end -->
 
-<!-- development-58:start -->
-## Dezvoltare — Build 58 (nedistribuit)
+<!-- development-59:start -->
+## Dezvoltare — Build 59 (nedistribuit)
 
 <!-- preview-build:50 -->
+
+Prima lansare de programe externe preaprobate în Windows și verificare nouă de profil. De la 101 la 102 definiții. Asociere atomică Job Object la creare, lansare suspendată, moștenire explicită a fluxurilor și oprire grup la anulare, expirare, ieșirea părintelui sau oprirea motorului.
+
+Doar STDIO Full local, consimțământ suplimentar --approved-external-processes și manifest fixat SHA-256. EXE privat în process-programs până la 64 MiB, SHA-256 înainte de lansare, până la 16 argumente fixe. Fără cale, argument sau PID din MCP, interpretare shell ori HTTP. Opt procese active per Job Object; limite existente de timp și captură. Încredere în EXE și dependențe: fără izolare fișiere sau rețea. Execuție externă refuzată pe alte OS. Build 50 rămâne public Windows x64; Build 59 nedistribuit.
+
+- **neurolatch_process_profile_verify** — profile. Verifică profil aprobat fără lansare; hash EXE extern Windows.
+
+**0.1.57 - Build 58**
 
 Patru instrumente MCP noi: detalii profil, așteptare limitată, anulare de grup și uitare sesiuni terminate. De la 97 la 101 definiții. Proprietarul configurează profiluri interne în process-profiles.json lângă setările locale.
 
@@ -160,7 +168,7 @@ Consolidare OAuth: recuperarea fără modificări verifică și autorizarea fina
 
 Build de dezvoltare nedistribuit. Teste Rust Windows: 118 reușite, 6 ignorate, fără eșecuri. Versiunea publică rămâne Build 50. Interfața grafică neschimbată: capturile Build 50 rămân reprezentative; niciun binar Unix nou distribuit.
 
-<!-- development-58:end -->
+<!-- development-59:end -->
 
 ## De ce NeuroLatch?
 

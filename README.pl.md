@@ -45,10 +45,18 @@ Windows x64: 117 testów Rust zaliczonych, 6 pominiętych, bez błędów. Silnik
 
 <!-- project-status:end -->
 
-<!-- development-58:start -->
-## Rozwój — Build 58 (bez dystrybucji)
+<!-- development-59:start -->
+## Rozwój — Build 59 (bez dystrybucji)
 
 <!-- preview-build:50 -->
+
+Pierwsze uruchamianie zatwierdzonych programów zewnętrznych Windows i nowa weryfikacja profilu. Z 101 do 102 definicji. Atomowe przypisanie Job Object przy tworzeniu, start wstrzymany, jawne uchwyty strumieni i zakończenie grupy po anulowaniu, limicie czasu, wyjściu rodzica lub zatrzymaniu silnika.
+
+Tylko lokalne Full STDIO, dodatkowa zgoda --approved-external-processes i manifest przypięty SHA-256. Prywatny EXE w process-programs do 64 MiB, SHA-256 przed startem, do 16 stałych argumentów. Bez ścieżki, argumentu lub PID od MCP, interpretacji powłoki i HTTP. Osiem aktywnych procesów na Job Object; dotychczasowe limity czasu i wyjścia. Zaufany EXE i zależności: brak izolacji plików lub sieci. Odmowa wykonania zewnętrznego na innych OS. Build 50 pozostaje publiczny Windows x64; Build 59 bez dystrybucji.
+
+- **neurolatch_process_profile_verify** — profile. Weryfikuje zatwierdzony profil bez startu; hash zewnętrznego EXE Windows.
+
+**0.1.57 - Build 58**
 
 Cztery nowe narzędzia MCP: szczegóły profilu, ograniczone oczekiwanie, anulowanie grupowe i usuwanie ukończonych sesji. Z 97 do 101 definicji. Właściciel konfiguruje profile wewnętrzne w process-profiles.json obok ustawień lokalnych.
 
@@ -160,7 +168,7 @@ Wzmocnienie OAuth: odzyskiwanie bez zmian również sprawdza uprawnienie na koń
 
 Build rozwojowy bez dystrybucji. Testy Rust Windows: 118 zaliczonych, 6 pominiętych, bez błędów. Wydanie publiczne pozostaje Build 50. Interfejs graficzny bez zmian: podglądy Build 50 pozostają reprezentatywne; bez nowej dystrybucji Unix.
 
-<!-- development-58:end -->
+<!-- development-59:end -->
 
 ## Dlaczego NeuroLatch?
 
