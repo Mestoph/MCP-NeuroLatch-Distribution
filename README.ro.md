@@ -45,10 +45,18 @@ Windows x64: 117 teste Rust reușite, 6 ignorate, fără eșecuri. Motor testat 
 
 <!-- project-status:end -->
 
-<!-- development-69:start -->
-## Dezvoltare - Build 69 (nedistribuit)
+<!-- development-70:start -->
+## Dezvoltare — Build 70 (nedistribuit)
 
 <!-- preview-build:50 -->
+
+Stabilizarea celor 144 de definiții MCP: manifeste JSON goale valide, validare înainte de citire, reutilizarea serializării și autocomparare ZIP/USTAR cu o singură citire. Răspunsuri de comparare limitate la 64 KiB.
+
+130 teste Rust obișnuite, 50 refuzuri HTTP și două teste locale de 512 MiB (import nativ și HTTPS) reușite. Nu garantează limitele furnizorilor IA. Build 50 rămâne public.
+
+
+
+**0.1.68 - Build 69**
 
 Catalogul ajunge la 144 de definiții MCP cu patru instrumente pentru manifeste și compararea arhivelor.
 
@@ -280,7 +288,7 @@ Consolidare OAuth: recuperarea fără modificări verifică și autorizarea fina
 
 Build de dezvoltare nedistribuit. Teste Rust Windows: 118 reușite, 6 ignorate, fără eșecuri. Versiunea publică rămâne Build 50. Interfața grafică neschimbată: capturile Build 50 rămân reprezentative; niciun binar Unix nou distribuit.
 
-<!-- development-69:end -->
+<!-- development-70:end -->
 
 ## De ce NeuroLatch?
 
