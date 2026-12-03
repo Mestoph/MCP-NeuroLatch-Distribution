@@ -45,10 +45,18 @@ Windows x64: 117 Rust-tests geslaagd, 6 overgeslagen, geen fouten. Engine getest
 
 <!-- project-status:end -->
 
-<!-- development-69:start -->
-## Ontwikkeling - Build 69 (niet verspreid)
+<!-- development-70:start -->
+## Ontwikkeling — Build 70 (niet verspreid)
 
 <!-- preview-build:50 -->
+
+Stabilisatie van 144 MCP-definities: geldige lege JSON-manifesten, validatie voor lezen, hergebruikte serialisatie en ZIP/USTAR-zelfvergelijking met één leesbewerking. Vergelijkingsantwoorden maximaal 64 KiB.
+
+130 gewone Rust-tests, 50 HTTP-weigeringen en twee lokale tests van 512 MiB (native import en HTTPS) geslaagd. Deze tests garanderen geen limieten van AI-aanbieders. Build 50 blijft openbaar.
+
+
+
+**0.1.68 - Build 69**
 
 De catalogus bereikt 144 MCP-definities met vier tools voor manifesten en archiefvergelijking.
 
@@ -280,7 +288,7 @@ OAuth-versterking: herstel zonder wijzigingen controleert ook bij de laatste sta
 
 Niet verspreide ontwikkelbuild. Windows Rust-tests: 118 geslaagd, 6 overgeslagen, geen fouten. Openbare release blijft Build 50. Grafische interface ongewijzigd: previews met Build 50 blijven representatief; geen nieuwe Unix-binary verspreid.
 
-<!-- development-69:end -->
+<!-- development-70:end -->
 
 ## Waarom NeuroLatch?
 

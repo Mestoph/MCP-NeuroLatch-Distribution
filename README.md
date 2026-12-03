@@ -45,10 +45,18 @@ Windows x64: 117 Rust tests passed, 6 ignored, no failures. Engine tested on Lin
 
 <!-- project-status:end -->
 
-<!-- development-69:start -->
-## Development - Build 69 (not distributed)
+<!-- development-70:start -->
+## Development — Build 70 (not distributed)
 
 <!-- preview-build:50 -->
+
+Stabilization of all 144 MCP definitions: valid empty JSON manifests, validation before reads, reused serialization and single-read ZIP/USTAR self-comparison. Comparison responses limited to 64 KiB.
+
+130 ordinary Rust tests, 50 HTTP denials and two local 512 MiB tests (native import and HTTPS) passed. These tests do not guarantee AI provider limits. Build 50 remains the public release.
+
+
+
+**0.1.68 - Build 69**
 
 The catalogue reaches 144 MCP definitions with four manifest and archive comparison tools.
 
@@ -280,7 +288,7 @@ OAuth hardening: recovery with no changes also checks authorization at the final
 
 Undistributed development build. Windows Rust tests: 118 passed, 6 ignored, no failures. Public release remains Build 50. Graphical interface unchanged: previews labelled Build 50 remain representative; no new Unix binary is distributed.
 
-<!-- development-69:end -->
+<!-- development-70:end -->
 
 ## Why NeuroLatch?
 

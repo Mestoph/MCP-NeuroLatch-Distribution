@@ -45,10 +45,18 @@ Windows x64: 117 testów Rust zaliczonych, 6 pominiętych, bez błędów. Silnik
 
 <!-- project-status:end -->
 
-<!-- development-69:start -->
-## Rozwój - Build 69 (bez dystrybucji)
+<!-- development-70:start -->
+## Rozwój — Build 70 (bez dystrybucji)
 
 <!-- preview-build:50 -->
+
+Stabilizacja 144 definicji MCP: poprawne puste manifesty JSON, walidacja przed odczytem, ponowne użycie serializacji i samoporównanie ZIP/USTAR z jednym odczytem. Odpowiedzi porównania do 64 KiB.
+
+130 zwykłych testów Rust, 50 odmów HTTP i dwa lokalne testy 512 MiB (import natywny i HTTPS) zaliczone. Nie gwarantują limitów dostawców AI. Build 50 pozostaje publiczny.
+
+
+
+**0.1.68 - Build 69**
 
 Katalog osiąga 144 definicje MCP dzięki czterem narzędziom manifestów i porównywania archiwów.
 
@@ -280,7 +288,7 @@ Wzmocnienie OAuth: odzyskiwanie bez zmian również sprawdza uprawnienie na koń
 
 Build rozwojowy bez dystrybucji. Testy Rust Windows: 118 zaliczonych, 6 pominiętych, bez błędów. Wydanie publiczne pozostaje Build 50. Interfejs graficzny bez zmian: podglądy Build 50 pozostają reprezentatywne; bez nowej dystrybucji Unix.
 
-<!-- development-69:end -->
+<!-- development-70:end -->
 
 ## Dlaczego NeuroLatch?
 
