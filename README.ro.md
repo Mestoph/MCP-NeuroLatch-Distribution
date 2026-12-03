@@ -45,6 +45,15 @@ Windows x64: 117 teste Rust reușite, 6 ignorate, fără eșecuri. Motor testat 
 
 <!-- project-status:end -->
 
+<!-- packaging-preview:start -->
+## Build 71 — Pachete în pregătire
+
+Prototipuri locale cu motorul Build 70: MSI Windows x64 validat prin WiX, DEB și TAR.GZ Linux x64 și ARM64 verificate după extragere, cu SHA-256 și notificări terțe.
+
+Linux: doar motor, teste MCP trecute în WSL x64 și QEMU ARM64. Instalarea, migrarea, dezinstalarea și calificarea nativă rămân în așteptare. Nicio descărcare publică nouă; Build 50 rămâne distribuit.
+
+<!-- packaging-preview:end -->
+
 <!-- development-70:start -->
 ## Dezvoltare — Build 70 (nedistribuit)
 

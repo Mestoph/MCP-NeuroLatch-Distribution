@@ -45,6 +45,15 @@ Windows x64: 117 Rust tests passed, 6 ignored, no failures. Engine tested on Lin
 
 <!-- project-status:end -->
 
+<!-- packaging-preview:start -->
+## Build 71 — Packaging in progress
+
+Local prototypes using the Build 70 engine: WiX-validated Windows x64 MSI, Linux x64 and ARM64 DEB and TAR.GZ verified after extraction, with SHA-256 and third-party notices.
+
+Linux: engine only, MCP tests passed under x64 WSL and ARM64 QEMU. Installation, migration, uninstall and native qualification remain pending. No new public download; Build 50 remains distributed.
+
+<!-- packaging-preview:end -->
+
 <!-- development-70:start -->
 ## Development — Build 70 (not distributed)
 
