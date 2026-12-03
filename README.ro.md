@@ -48,9 +48,9 @@ Windows x64: 117 teste Rust reușite, 6 ignorate, fără eșecuri. Motor testat 
 <!-- packaging-preview:start -->
 ## Build 71 — Pachete în pregătire
 
-Prototipuri locale cu motorul Build 70: MSI Windows x64 validat prin WiX, DEB, RPM și TAR.GZ Linux x64 și ARM64 verificate după extragere, cu SHA-256 și notificări terțe. DEB și TAR.GZ ARMv7 verificate în QEMU Cortex-A7.
+Prototipuri locale cu motorul Build 70: MSI Windows x64 validat prin WiX, DEB, RPM și TAR.GZ Linux x64 și ARM64 verificate după extragere, cu SHA-256 și notificări terțe. DEB și TAR.GZ ARMv7 verificate în QEMU Cortex-A7. Șase distribuții Desktop Linux x64 și ARM64 (DEB, RPM, TAR.GZ) verificate după extragere, cu motor, interfață nativă și 177 de dependențe documentate.
 
-Linux: doar motor, teste MCP trecute în WSL x64 și QEMU ARM64. Instalarea, migrarea, dezinstalarea și calificarea nativă rămân în așteptare. Nicio descărcare publică nouă; Build 50 rămâne distribuit.
+Edițiile doar motor sunt păstrate. Testele D-Bus x64 și ARM64 QEMU și GTK3 x64 în Xvfb au trecut. Instalarea, migrarea, dezinstalarea și calificarea grafică ARM64 nativă rămân în așteptare. Build 50 rămâne public.
 
 <!-- packaging-preview:end -->
 
