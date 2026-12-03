@@ -48,7 +48,7 @@ Windows x64: 117 Rust-Tests bestanden, 6 ignoriert, keine Fehler. Engine unter L
 <!-- packaging-preview:start -->
 ## Build 71 — Paketierung in Arbeit
 
-Lokale Prototypen mit Build-70-Engine: Windows-x64-MSI durch WiX validiert, Linux-x64- und ARM64-DEB und TAR.GZ nach Entpacken geprüft, mit SHA-256 und Lizenzhinweisen.
+Lokale Prototypen mit Build-70-Engine: Windows-x64-MSI durch WiX validiert, Linux-x64- und ARM64-DEB, RPM und TAR.GZ nach Entpacken geprüft, mit SHA-256 und Lizenzhinweisen. ARMv7-DEB und TAR.GZ unter QEMU Cortex-A7 geprüft.
 
 Linux: nur Engine, MCP-Tests unter x64 WSL und ARM64 QEMU bestanden. Installation, Migration, Deinstallation und native Qualifikation stehen aus. Kein neuer öffentlicher Download; Build 50 bleibt verfügbar.
 

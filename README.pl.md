@@ -48,7 +48,7 @@ Windows x64: 117 testów Rust zaliczonych, 6 pominiętych, bez błędów. Silnik
 <!-- packaging-preview:start -->
 ## Build 71 — Pakiety w przygotowaniu
 
-Lokalne prototypy z silnikiem Build 70: MSI Windows x64 zweryfikowany przez WiX, DEB i TAR.GZ Linux x64 i ARM64 sprawdzone po rozpakowaniu, z SHA-256 i informacjami licencyjnymi.
+Lokalne prototypy z silnikiem Build 70: MSI Windows x64 zweryfikowany przez WiX, DEB, RPM i TAR.GZ Linux x64 i ARM64 sprawdzone po rozpakowaniu, z SHA-256 i informacjami licencyjnymi. DEB i TAR.GZ ARMv7 sprawdzone w QEMU Cortex-A7.
 
 Linux: tylko silnik, testy MCP zaliczone w WSL x64 i QEMU ARM64. Instalacja, migracja, odinstalowanie i kwalifikacja natywna pozostają otwarte. Brak nowego publicznego pobrania; Build 50 nadal dostępny.
 
