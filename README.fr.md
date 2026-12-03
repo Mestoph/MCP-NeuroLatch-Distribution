@@ -48,7 +48,7 @@ Windows x64 : 117 tests Rust réussis, 6 ignorés, aucun échec. Moteur testé s
 <!-- packaging-preview:start -->
 ## Build 71 — Préparation des distributions
 
-Prototypes locaux avec le moteur Build 70 : MSI Windows x64 validé par WiX, DEB et TAR.GZ Linux x64 et ARM64 vérifiés après extraction, avec SHA-256 et notices tierces.
+Prototypes locaux avec le moteur Build 70 : MSI Windows x64 validé par WiX, DEB, RPM et TAR.GZ Linux x64 et ARM64 vérifiés après extraction, avec SHA-256 et notices tierces. DEB et TAR.GZ ARMv7 vérifiés sous QEMU Cortex-A7.
 
 Linux : moteur seul, tests MCP réussis sous WSL x64 et QEMU ARM64. Installation, migration, désinstallation et qualification native restantes. Aucun nouveau téléchargement public ; Build 50 reste distribué.
 
