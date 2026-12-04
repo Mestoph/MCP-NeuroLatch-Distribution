@@ -46,11 +46,11 @@ Windows x64: 117 Rust-Tests bestanden, 6 ignoriert, keine Fehler. Engine unter L
 <!-- project-status:end -->
 
 <!-- packaging-preview:start -->
-## Build 71 — Paketierung in Arbeit
+## Build 71 - Lokale Distribution 0.1.70
 
-Lokale Prototypen mit Build-70-Engine: Windows-x64-MSI durch WiX validiert, Linux-x64- und ARM64-DEB, RPM und TAR.GZ nach Entpacken geprüft, mit SHA-256 und Lizenzhinweisen. ARMv7-DEB und TAR.GZ unter QEMU Cortex-A7 geprüft. Sechs Linux-Desktop-Pakete für x64 und ARM64 (DEB, RPM, TAR.GZ) nach Entpacken geprüft, mit Engine, nativer Oberfläche und 177 dokumentierten Abhängigkeiten. Offline-EXE-Prototyp für Windows x64: integrierte MSI per SHA-256 geprüft. Vorhandene Linux-ARM64-Engine-Pakete bestanden QEMU-Cortex-A72-Tests (mindestens GLIBC 2.39).
+Version 0.1.70+build.71 lokal erstellt: 130 Rust-Tests und 16 Windows-Release-Testgruppen bestanden. Drei Windows-x64-Formate (EXE, MSI, ZIP) und vierzehn Linux-Pakete (DEB, RPM, TAR.GZ für x64/ARM64 Engine und Desktop, ARMv7 Engine DEB/TAR.GZ) funktional geprüft. Vier isolierte DEB/RPM-Migrationen von 70 auf 71 bestanden; ARM unter QEMU und x64 GTK3 unter Xvfb.
 
-Reine Engine-Ausgaben bleiben erhalten. D-Bus-Tests x64 und ARM64 QEMU sowie GTK3 x64 unter Xvfb bestanden. Vier isolierte DEB/RPM-Zyklen für Installation, Migration und Deinstallation mit erzwungenen Abhängigkeiten bestanden. EXE unsigniert; Windows-Installation, native Linux- und reale Raspberry Pi OS-Qualifikation stehen aus. Build 50 bleibt öffentlich. Windows-ARM64-ZIP- und Lizenzgeneratoren angepasst, ohne ARM64-Binärdateien zu erzeugen.
+Windows-Binäraudit bestanden; Linux-Pakete bleiben durch das Datenschutzaudit blockiert und werden mit Pfadneutralisierung neu erstellt. ARMv7-ELF32-Prüfung und DEB/RPM-Paketierungssperre hinzugefügt. Windows-ARM64-Generatoren vorbereitet, ohne entsprechende Binärdateien. Windows-Installer unsigniert; native und reale Raspberry Pi OS-Tests stehen aus. Build 50 bleibt öffentlich.
 
 <!-- packaging-preview:end -->
 

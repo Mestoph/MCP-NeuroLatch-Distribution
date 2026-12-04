@@ -46,11 +46,11 @@ Windows x64: 117 pruebas Rust correctas, 6 omitidas, sin fallos. Motor probado e
 <!-- project-status:end -->
 
 <!-- packaging-preview:start -->
-## Build 71 — Empaquetado en curso
+## Build 71 - Distribución local 0.1.70
 
-Prototipos locales con el motor Build 70: MSI Windows x64 validado por WiX, DEB, RPM y TAR.GZ Linux x64 y ARM64 verificados tras extracción, con SHA-256 y avisos de terceros. DEB y TAR.GZ ARMv7 verificados bajo QEMU Cortex-A7. Seis distribuciones Desktop Linux x64 y ARM64 (DEB, RPM, TAR.GZ) verificadas tras extracción, con motor, interfaz nativa y 177 dependencias documentadas. Prototipo EXE sin conexión para Windows x64: MSI integrado verificado mediante SHA-256. Los paquetes de motor Linux ARM64 existentes superaron las pruebas QEMU Cortex-A72 (GLIBC 2.39 mínimo).
+Versión 0.1.70+build.71 compilada localmente: 130 pruebas Rust y 16 grupos Release Windows superados. Tres formatos Windows x64 (EXE, MSI, ZIP) y catorce paquetes Linux (DEB, RPM, TAR.GZ para x64/ARM64 Engine y Desktop, DEB/TAR.GZ ARMv7 Engine) verificados funcionalmente. Cuatro migraciones DEB/RPM aisladas de 70 a 71 superadas; ARM con QEMU y GTK3 x64 con Xvfb.
 
-Se conservan las ediciones de solo motor. Pruebas D-Bus x64 y ARM64 QEMU y GTK3 x64 bajo Xvfb superadas. Cuatro ciclos aislados DEB/RPM de instalación, migración y desinstalación superados con dependencias forzadas. EXE sin firma; pendientes instalación Windows y cualificación Linux nativa y Raspberry Pi OS real. Build 50 sigue público. Generadores ZIP y avisos Windows ARM64 adaptados, sin producir binarios ARM64.
+Auditoría binaria Windows superada; los paquetes Linux siguen bloqueados por la auditoría de privacidad y se recompilan neutralizando rutas. Añadidos el control ELF32 ARMv7 y la barrera DEB/RPM. Generadores Windows ARM64 preparados, sin binarios correspondientes. Instaladores Windows sin firma; pendientes pruebas nativas y Raspberry Pi OS real. Build 50 sigue público.
 
 <!-- packaging-preview:end -->
 

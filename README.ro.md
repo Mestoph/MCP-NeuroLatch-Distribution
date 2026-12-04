@@ -46,11 +46,11 @@ Windows x64: 117 teste Rust reușite, 6 ignorate, fără eșecuri. Motor testat 
 <!-- project-status:end -->
 
 <!-- packaging-preview:start -->
-## Build 71 — Pachete în pregătire
+## Build 71 - Distribuție locală 0.1.70
 
-Prototipuri locale cu motorul Build 70: MSI Windows x64 validat prin WiX, DEB, RPM și TAR.GZ Linux x64 și ARM64 verificate după extragere, cu SHA-256 și notificări terțe. DEB și TAR.GZ ARMv7 verificate în QEMU Cortex-A7. Șase distribuții Desktop Linux x64 și ARM64 (DEB, RPM, TAR.GZ) verificate după extragere, cu motor, interfață nativă și 177 de dependențe documentate. Prototip EXE offline Windows x64: MSI integrat verificat prin SHA-256. Pachetele existente ale motorului Linux ARM64 au trecut testele QEMU Cortex-A72 (minimum GLIBC 2.39).
+Versiunea 0.1.70+build.71 construită local: 130 teste Rust și 16 grupuri Release Windows reușite. Trei formate Windows x64 (EXE, MSI, ZIP) și paisprezece pachete Linux (DEB, RPM, TAR.GZ pentru x64/ARM64 Engine și Desktop, DEB/TAR.GZ ARMv7 Engine) verificate funcțional. Patru migrări DEB/RPM izolate de la 70 la 71 reușite; ARM în QEMU și GTK3 x64 în Xvfb.
 
-Edițiile doar motor sunt păstrate. Testele D-Bus x64 și ARM64 QEMU și GTK3 x64 în Xvfb au trecut. Patru cicluri izolate DEB/RPM de instalare, migrare și dezinstalare au trecut cu dependențe forțate. EXE nesemnat; instalarea Windows, calificarea Linux nativă și Raspberry Pi OS real rămân în așteptare. Build 50 rămâne public. Generatoare ZIP și licențe Windows ARM64 adaptate, fără a produce binare ARM64.
+Auditul binar Windows a trecut; pachetele Linux rămân blocate de auditul de confidențialitate și sunt recompilate cu neutralizarea căilor. Adăugate validarea ELF32 ARMv7 și bariera DEB/RPM. Generatoarele Windows ARM64 sunt pregătite, fără binarele corespunzătoare. Instalatoare Windows nesemnate; teste native și Raspberry Pi OS real în așteptare. Build 50 rămâne public.
 
 <!-- packaging-preview:end -->
 
