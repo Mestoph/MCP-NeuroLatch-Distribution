@@ -50,7 +50,7 @@ Windows x64: 117 Rust tests passed, 6 ignored, no failures. Engine tested on Lin
 
 Local prototypes using the Build 70 engine: WiX-validated Windows x64 MSI, Linux x64 and ARM64 DEB, RPM and TAR.GZ verified after extraction, with SHA-256 and third-party notices. ARMv7 DEB and TAR.GZ verified under Cortex-A7 QEMU. Six Linux x64 and ARM64 Desktop distributions (DEB, RPM, TAR.GZ) verified after extraction, with engine, native interface and 177 documented dependencies. Offline Windows x64 EXE prototype: embedded MSI verified by SHA-256. Existing Linux ARM64 engine packages passed Cortex-A72 QEMU tests (GLIBC 2.39 minimum).
 
-Engine-only editions retained. x64 and ARM64 QEMU D-Bus tests and x64 GTK3 under Xvfb passed. Four isolated DEB/RPM install, migration and removal cycles passed with forced dependencies. EXE unsigned; Windows installation, native Linux and actual Raspberry Pi OS qualification pending. Build 50 remains public.
+Engine-only editions retained. x64 and ARM64 QEMU D-Bus tests and x64 GTK3 under Xvfb passed. Four isolated DEB/RPM install, migration and removal cycles passed with forced dependencies. EXE unsigned; Windows installation, native Linux and actual Raspberry Pi OS qualification pending. Build 50 remains public. Windows ARM64 ZIP and notice generators adapted, without producing ARM64 binaries.
 
 <!-- packaging-preview:end -->
 

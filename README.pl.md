@@ -50,7 +50,7 @@ Windows x64: 117 testów Rust zaliczonych, 6 pominiętych, bez błędów. Silnik
 
 Lokalne prototypy z silnikiem Build 70: MSI Windows x64 zweryfikowany przez WiX, DEB, RPM i TAR.GZ Linux x64 i ARM64 sprawdzone po rozpakowaniu, z SHA-256 i informacjami licencyjnymi. DEB i TAR.GZ ARMv7 sprawdzone w QEMU Cortex-A7. Sześć pakietów Desktop Linux x64 i ARM64 (DEB, RPM, TAR.GZ) sprawdzonych po rozpakowaniu, z silnikiem, interfejsem natywnym i 177 udokumentowanymi zależnościami. Prototyp offline EXE Windows x64: zintegrowany MSI zweryfikowany przez SHA-256. Istniejące pakiety silnika Linux ARM64 przeszły testy QEMU Cortex-A72 (minimum GLIBC 2.39).
 
-Edycje samego silnika zachowane. Testy D-Bus x64 i ARM64 QEMU oraz GTK3 x64 w Xvfb zaliczone. Cztery izolowane cykle DEB/RPM instalacji, migracji i odinstalowania zaliczone z wymuszonymi zależnościami. EXE niepodpisany; instalacja Windows, natywna kwalifikacja Linux i rzeczywisty Raspberry Pi OS pozostają otwarte. Build 50 pozostaje publiczny.
+Edycje samego silnika zachowane. Testy D-Bus x64 i ARM64 QEMU oraz GTK3 x64 w Xvfb zaliczone. Cztery izolowane cykle DEB/RPM instalacji, migracji i odinstalowania zaliczone z wymuszonymi zależnościami. EXE niepodpisany; instalacja Windows, natywna kwalifikacja Linux i rzeczywisty Raspberry Pi OS pozostają otwarte. Build 50 pozostaje publiczny. Generatory ZIP i licencji Windows ARM64 dostosowane, bez tworzenia binariów ARM64.
 
 <!-- packaging-preview:end -->
 

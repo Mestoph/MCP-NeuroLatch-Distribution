@@ -50,7 +50,7 @@ Windows x64: 117 Rust-tests geslaagd, 6 overgeslagen, geen fouten. Engine getest
 
 Lokale prototypes met de Build 70-engine: Windows x64 MSI gevalideerd door WiX, Linux x64 en ARM64 DEB, RPM en TAR.GZ gecontroleerd na uitpakken, met SHA-256 en licentievermeldingen. ARMv7 DEB en TAR.GZ gecontroleerd onder QEMU Cortex-A7. Zes Linux x64- en ARM64-desktoppakketten (DEB, RPM, TAR.GZ) gecontroleerd na uitpakken, met engine, native interface en 177 gedocumenteerde afhankelijkheden. Offline Windows x64 EXE-prototype: ingebouwde MSI gecontroleerd via SHA-256. Bestaande Linux ARM64-enginepakketten doorstonden QEMU Cortex-A72-tests (minimaal GLIBC 2.39).
 
-Engine-edities behouden. D-Bus-tests x64 en ARM64 QEMU en GTK3 x64 onder Xvfb geslaagd. Vier geïsoleerde DEB/RPM-cycli voor installatie, migratie en verwijdering geslaagd met geforceerde afhankelijkheden. EXE niet ondertekend; Windows-installatie, native Linux en echte Raspberry Pi OS-kwalificatie volgen. Build 50 blijft openbaar.
+Engine-edities behouden. D-Bus-tests x64 en ARM64 QEMU en GTK3 x64 onder Xvfb geslaagd. Vier geïsoleerde DEB/RPM-cycli voor installatie, migratie en verwijdering geslaagd met geforceerde afhankelijkheden. EXE niet ondertekend; Windows-installatie, native Linux en echte Raspberry Pi OS-kwalificatie volgen. Build 50 blijft openbaar. Windows ARM64 ZIP- en licentiegeneratoren aangepast, zonder ARM64-binaries te produceren.
 
 <!-- packaging-preview:end -->
 

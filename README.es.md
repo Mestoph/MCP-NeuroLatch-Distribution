@@ -50,7 +50,7 @@ Windows x64: 117 pruebas Rust correctas, 6 omitidas, sin fallos. Motor probado e
 
 Prototipos locales con el motor Build 70: MSI Windows x64 validado por WiX, DEB, RPM y TAR.GZ Linux x64 y ARM64 verificados tras extracción, con SHA-256 y avisos de terceros. DEB y TAR.GZ ARMv7 verificados bajo QEMU Cortex-A7. Seis distribuciones Desktop Linux x64 y ARM64 (DEB, RPM, TAR.GZ) verificadas tras extracción, con motor, interfaz nativa y 177 dependencias documentadas. Prototipo EXE sin conexión para Windows x64: MSI integrado verificado mediante SHA-256. Los paquetes de motor Linux ARM64 existentes superaron las pruebas QEMU Cortex-A72 (GLIBC 2.39 mínimo).
 
-Se conservan las ediciones de solo motor. Pruebas D-Bus x64 y ARM64 QEMU y GTK3 x64 bajo Xvfb superadas. Cuatro ciclos aislados DEB/RPM de instalación, migración y desinstalación superados con dependencias forzadas. EXE sin firma; pendientes instalación Windows y cualificación Linux nativa y Raspberry Pi OS real. Build 50 sigue público.
+Se conservan las ediciones de solo motor. Pruebas D-Bus x64 y ARM64 QEMU y GTK3 x64 bajo Xvfb superadas. Cuatro ciclos aislados DEB/RPM de instalación, migración y desinstalación superados con dependencias forzadas. EXE sin firma; pendientes instalación Windows y cualificación Linux nativa y Raspberry Pi OS real. Build 50 sigue público. Generadores ZIP y avisos Windows ARM64 adaptados, sin producir binarios ARM64.
 
 <!-- packaging-preview:end -->
 
