@@ -46,7 +46,7 @@ Windows x64 : 117 tests Rust réussis, 6 ignorés, aucun échec. Moteur testé s
 <!-- project-status:end -->
 
 <!-- packaging-preview:start -->
-## Build 71 - Distribution locale 0.1.70
+## 0.1.70 - Build 71
 
 Version 0.1.70+build.71 fabriquée localement : 130 tests Rust et 16 groupes Release Windows réussis. Trois formats Windows x64 (EXE, MSI, ZIP) et quatorze paquets Linux (DEB, RPM, TAR.GZ pour x64/ARM64 Engine et Desktop, DEB/TAR.GZ ARMv7 Engine) vérifiés fonctionnellement. Quatre migrations DEB/RPM 70 vers 71 en racines isolées réussies ; ARM sous QEMU et GTK3 x64 sous Xvfb.
 

@@ -46,7 +46,7 @@ Windows x64: 117 teste Rust reușite, 6 ignorate, fără eșecuri. Motor testat 
 <!-- project-status:end -->
 
 <!-- packaging-preview:start -->
-## Build 71 - Distribuție locală 0.1.70
+## 0.1.70 - Build 71
 
 Versiunea 0.1.70+build.71 construită local: 130 teste Rust și 16 grupuri Release Windows reușite. Trei formate Windows x64 (EXE, MSI, ZIP) și paisprezece pachete Linux (DEB, RPM, TAR.GZ pentru x64/ARM64 Engine și Desktop, DEB/TAR.GZ ARMv7 Engine) verificate funcțional. Patru migrări DEB/RPM izolate de la 70 la 71 reușite; ARM în QEMU și GTK3 x64 în Xvfb.
 
