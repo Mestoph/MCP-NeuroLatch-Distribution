@@ -50,7 +50,7 @@ Windows x64: 117 test Rust superati, 6 ignorati, nessun errore. Motore testato s
 
 Versione 0.1.70+build.71 compilata localmente: 130 test Rust e 16 gruppi Release Windows superati. Tre formati Windows x64 (EXE, MSI, ZIP) e quattordici pacchetti Linux (DEB, RPM, TAR.GZ per x64/ARM64 Engine e Desktop, DEB/TAR.GZ ARMv7 Engine) verificati funzionalmente. Quattro migrazioni DEB/RPM isolate da 70 a 71 superate; ARM con QEMU e GTK3 x64 con Xvfb.
 
-Audit binario Windows superato; i pacchetti Linux restano bloccati dall'audit privacy e vengono ricompilati neutralizzando i percorsi. Aggiunti controllo ELF32 ARMv7 e barriera DEB/RPM. Generatori Windows ARM64 preparati, senza binari corrispondenti. Installer Windows non firmati; test nativi e Raspberry Pi OS reale da completare. Build 50 resta pubblico.
+Audit privacy superato per entrambi i PE Windows e cinque ELF Linux ricompilati con percorsi neutralizzati; metadati RPM BuildHost neutralizzati. Tutti i quattordici pacchetti Linux corretti e quattro migrazioni isolate hanno superato i nuovi test. Inventario locale SHA-256 di 17 distribuzioni verificato. Windows ARM64 restano allo stadio dei generatori; firma, installazione Windows, avvisi WiX e qualifica nativa Linux/Raspberry Pi OS da completare. Build 50 resta pubblico.
 
 <!-- packaging-preview:end -->
 

@@ -50,7 +50,7 @@ Windows x64: 117 Rust-Tests bestanden, 6 ignoriert, keine Fehler. Engine unter L
 
 Version 0.1.70+build.71 lokal erstellt: 130 Rust-Tests und 16 Windows-Release-Testgruppen bestanden. Drei Windows-x64-Formate (EXE, MSI, ZIP) und vierzehn Linux-Pakete (DEB, RPM, TAR.GZ für x64/ARM64 Engine und Desktop, ARMv7 Engine DEB/TAR.GZ) funktional geprüft. Vier isolierte DEB/RPM-Migrationen von 70 auf 71 bestanden; ARM unter QEMU und x64 GTK3 unter Xvfb.
 
-Windows-Binäraudit bestanden; Linux-Pakete bleiben durch das Datenschutzaudit blockiert und werden mit Pfadneutralisierung neu erstellt. ARMv7-ELF32-Prüfung und DEB/RPM-Paketierungssperre hinzugefügt. Windows-ARM64-Generatoren vorbereitet, ohne entsprechende Binärdateien. Windows-Installer unsigniert; native und reale Raspberry Pi OS-Tests stehen aus. Build 50 bleibt öffentlich.
+Datenschutzaudit für beide Windows-PE-Dateien und fünf neu erstellte Linux-ELF-Dateien mit neutralisierten Pfaden bestanden; RPM-BuildHost-Metadaten neutralisiert. Alle vierzehn korrigierten Linux-Pakete und vier isolierten Migrationen erneut erfolgreich geprüft. Lokales SHA-256-Inventar von 17 Distributionen geprüft. Windows ARM64 bleiben im Generatorstadium; Signierung, Windows-Installation, WiX-Lizenzhinweise und native Linux/Raspberry Pi OS-Qualifikation stehen aus. Build 50 bleibt öffentlich.
 
 <!-- packaging-preview:end -->
 
