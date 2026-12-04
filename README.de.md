@@ -46,7 +46,7 @@ Windows x64: 117 Rust-Tests bestanden, 6 ignoriert, keine Fehler. Engine unter L
 <!-- project-status:end -->
 
 <!-- packaging-preview:start -->
-## Build 71 - Lokale Distribution 0.1.70
+## 0.1.70 - Build 71
 
 Version 0.1.70+build.71 lokal erstellt: 130 Rust-Tests und 16 Windows-Release-Testgruppen bestanden. Drei Windows-x64-Formate (EXE, MSI, ZIP) und vierzehn Linux-Pakete (DEB, RPM, TAR.GZ für x64/ARM64 Engine und Desktop, ARMv7 Engine DEB/TAR.GZ) funktional geprüft. Vier isolierte DEB/RPM-Migrationen von 70 auf 71 bestanden; ARM unter QEMU und x64 GTK3 unter Xvfb.
 

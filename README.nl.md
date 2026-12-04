@@ -46,7 +46,7 @@ Windows x64: 117 Rust-tests geslaagd, 6 overgeslagen, geen fouten. Engine getest
 <!-- project-status:end -->
 
 <!-- packaging-preview:start -->
-## Build 71 - Lokale distributie 0.1.70
+## 0.1.70 - Build 71
 
 Versie 0.1.70+build.71 lokaal gebouwd: 130 Rust-tests en 16 Windows Release-testgroepen geslaagd. Drie Windows x64-formaten (EXE, MSI, ZIP) en veertien Linux-pakketten (DEB, RPM, TAR.GZ voor x64/ARM64 Engine en Desktop, ARMv7 Engine DEB/TAR.GZ) functioneel gecontroleerd. Vier geïsoleerde DEB/RPM-migraties van 70 naar 71 geslaagd; ARM onder QEMU en x64 GTK3 onder Xvfb.
 
