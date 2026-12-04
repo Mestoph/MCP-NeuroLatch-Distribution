@@ -46,11 +46,11 @@ Windows x64: 117 testes Rust aprovados, 6 ignorados, sem falhas. Motor testado e
 <!-- project-status:end -->
 
 <!-- packaging-preview:start -->
-## Build 71 — Empacotamento em curso
+## Build 71 - Distribuição local 0.1.70
 
-Protótipos locais com motor Build 70: MSI Windows x64 validado pelo WiX, DEB, RPM e TAR.GZ Linux x64 e ARM64 verificados após extração, com SHA-256 e avisos de terceiros. DEB e TAR.GZ ARMv7 verificados em QEMU Cortex-A7. Seis distribuições Desktop Linux x64 e ARM64 (DEB, RPM, TAR.GZ) verificadas após extração, com motor, interface nativa e 177 dependências documentadas. Protótipo EXE offline para Windows x64: MSI integrado verificado por SHA-256. Os pacotes existentes do motor Linux ARM64 passaram nos testes QEMU Cortex-A72 (GLIBC 2.39 mínimo).
+Versão 0.1.70+build.71 compilada localmente: 130 testes Rust e 16 grupos Release Windows aprovados. Três formatos Windows x64 (EXE, MSI, ZIP) e catorze pacotes Linux (DEB, RPM, TAR.GZ para x64/ARM64 Engine e Desktop, DEB/TAR.GZ ARMv7 Engine) verificados funcionalmente. Quatro migrações DEB/RPM isoladas de 70 para 71 aprovadas; ARM em QEMU e GTK3 x64 em Xvfb.
 
-Edições apenas motor mantidas. Testes D-Bus x64 e ARM64 QEMU e GTK3 x64 em Xvfb aprovados. Quatro ciclos isolados DEB/RPM de instalação, migração e remoção aprovados com dependências forçadas. EXE não assinado; instalação Windows, qualificação Linux nativa e Raspberry Pi OS real pendentes. Build 50 continua público. Geradores ZIP, DMG e PKG do macOS preparados para Intel e Apple Silicon; sete testes com dados fictícios aprovados no Linux. Geradores ZIP e avisos Windows ARM64 adaptados, sem produzir binários ARM64.
+Auditoria binária Windows aprovada; os pacotes Linux continuam bloqueados pela auditoria de privacidade e estão em recompilação com neutralização de caminhos. Adicionadas validação ELF32 ARMv7 e barreira DEB/RPM. Geradores macOS ZIP/DMG/PKG e Windows ARM64 preparados, sem binários correspondentes. Instaladores Windows não assinados; testes nativos e Raspberry Pi OS real pendentes. Build 50 continua público.
 
 <!-- packaging-preview:end -->
 

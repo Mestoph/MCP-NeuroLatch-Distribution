@@ -46,11 +46,11 @@ Windows x64: 117 Rust-tests geslaagd, 6 overgeslagen, geen fouten. Engine getest
 <!-- project-status:end -->
 
 <!-- packaging-preview:start -->
-## Build 71 — Pakketten in ontwikkeling
+## Build 71 - Lokale distributie 0.1.70
 
-Lokale prototypes met de Build 70-engine: Windows x64 MSI gevalideerd door WiX, Linux x64 en ARM64 DEB, RPM en TAR.GZ gecontroleerd na uitpakken, met SHA-256 en licentievermeldingen. ARMv7 DEB en TAR.GZ gecontroleerd onder QEMU Cortex-A7. Zes Linux x64- en ARM64-desktoppakketten (DEB, RPM, TAR.GZ) gecontroleerd na uitpakken, met engine, native interface en 177 gedocumenteerde afhankelijkheden. Offline Windows x64 EXE-prototype: ingebouwde MSI gecontroleerd via SHA-256. Bestaande Linux ARM64-enginepakketten doorstonden QEMU Cortex-A72-tests (minimaal GLIBC 2.39).
+Versie 0.1.70+build.71 lokaal gebouwd: 130 Rust-tests en 16 Windows Release-testgroepen geslaagd. Drie Windows x64-formaten (EXE, MSI, ZIP) en veertien Linux-pakketten (DEB, RPM, TAR.GZ voor x64/ARM64 Engine en Desktop, ARMv7 Engine DEB/TAR.GZ) functioneel gecontroleerd. Vier geïsoleerde DEB/RPM-migraties van 70 naar 71 geslaagd; ARM onder QEMU en x64 GTK3 onder Xvfb.
 
-Engine-edities behouden. D-Bus-tests x64 en ARM64 QEMU en GTK3 x64 onder Xvfb geslaagd. Vier geïsoleerde DEB/RPM-cycli voor installatie, migratie en verwijdering geslaagd met geforceerde afhankelijkheden. EXE niet ondertekend; Windows-installatie, native Linux en echte Raspberry Pi OS-kwalificatie volgen. Build 50 blijft openbaar. macOS ZIP-, DMG- en PKG-generatoren voorbereid voor Intel en Apple Silicon; zeven tests met fictieve gegevens geslaagd onder Linux. Windows ARM64 ZIP- en licentiegeneratoren aangepast, zonder ARM64-binaries te produceren.
+Windows-binaryaudit geslaagd; Linux-pakketten blijven geblokkeerd door de privacyaudit en worden opnieuw gebouwd met padneutralisatie. ARMv7 ELF32-controle en DEB/RPM-pakketcontrole toegevoegd. macOS ZIP/DMG/PKG- en Windows ARM64-generatoren voorbereid, zonder bijbehorende binaries. Windows-installers niet ondertekend; native en echte Raspberry Pi OS-tests blijven open. Build 50 blijft openbaar.
 
 <!-- packaging-preview:end -->
 

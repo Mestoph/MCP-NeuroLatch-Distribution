@@ -46,11 +46,11 @@ Windows x64 : 117 tests Rust réussis, 6 ignorés, aucun échec. Moteur testé s
 <!-- project-status:end -->
 
 <!-- packaging-preview:start -->
-## Build 71 — Préparation des distributions
+## Build 71 - Distribution locale 0.1.70
 
-Prototypes locaux avec le moteur Build 70 : MSI Windows x64 validé par WiX, DEB, RPM et TAR.GZ Linux x64 et ARM64 vérifiés après extraction, avec SHA-256 et notices tierces. DEB et TAR.GZ ARMv7 vérifiés sous QEMU Cortex-A7. Six distributions Desktop Linux x64 et ARM64 (DEB, RPM, TAR.GZ) vérifiées après extraction, avec moteur, interface native et 177 dépendances documentées. Prototype EXE Windows x64 hors ligne : MSI intégré vérifié par SHA-256. Les paquets moteur Linux ARM64 existants ont réussi les tests QEMU Cortex-A72 (GLIBC 2.39 minimum).
+Version 0.1.70+build.71 fabriquée localement : 130 tests Rust et 16 groupes Release Windows réussis. Trois formats Windows x64 (EXE, MSI, ZIP) et quatorze paquets Linux (DEB, RPM, TAR.GZ pour x64/ARM64 Engine et Desktop, DEB/TAR.GZ ARMv7 Engine) vérifiés fonctionnellement. Quatre migrations DEB/RPM 70 vers 71 en racines isolées réussies ; ARM sous QEMU et GTK3 x64 sous Xvfb.
 
-Éditions moteur seul conservées. Tests D-Bus x64 et ARM64 QEMU et GTK3 x64 sous Xvfb réussis. Quatre cycles DEB/RPM d'installation, migration et désinstallation en racines isolées réussis avec dépendances forcées. EXE non signé, installation Windows, qualification Linux native et Raspberry Pi OS réel restantes. Build 50 reste public. Générateurs macOS ZIP, DMG et PKG préparés pour Intel et Apple Silicon ; sept tests sur données fictives réussis sous Linux. Générateurs ZIP et licences Windows ARM64 adaptés, sans binaire ARM64 produit.
+L'audit Windows est passé ; les paquets Linux restent bloqués par l'audit de confidentialité et sont en recompilation avec neutralisation des chemins. Le contrôle ELF32 ARMv7 et la barrière de fabrication DEB/RPM sont ajoutés. Générateurs macOS ZIP/DMG/PKG et Windows ARM64 préparés, sans binaires correspondants. Installateurs Windows non signés, tests natifs et Raspberry Pi OS réel restants. Build 50 reste la version publique.
 
 <!-- packaging-preview:end -->
 
