@@ -45,12 +45,21 @@ Windows x64: 117 Rust tests passed, 6 ignored, no failures. Engine tested on Lin
 
 <!-- project-status:end -->
 
+<!-- development-73:start -->
+## Development - Build 73 (not distributed)
+
+Full and quick administration: shared startup-settings indicator, with restart required or configuration unavailable. Actual active ports and permissions remain distinct from saved preferences. No automatic restart or implied consent; last valid language and appearance are retained if the file disappears.
+
+Read-only local status API, without paths or secrets; refresh does not overwrite drafts or log every poll. HTTP, Win32 panel and GTK3/D-Bus under WSL passed; 54 browser combinations, nine languages, two themes and three widths. Unnumbered development candidate. Build 50 remains public.
+
+<!-- development-73:end -->
+
 <!-- development-72:start -->
 ## Build 72 - 0.1.71 (local candidate)
 
 First local command-line setup assistant: setup with write-free preview, language, theme, distinct ports, optional workspace and read-only or read-write access. Creation requires --apply; --portable is relative to the executable. No service or session permission is enabled automatically. Native Windows first-launch assistant: language, theme, folder picker, read-only or read-write preference and confirmation. --setup-only creates configuration without starting the engine. Native Linux GTK3 setup added with the same nine-language catalogue and secure model as Windows. Missing graphical display fails closed without silent configuration creation.
 
-Exclusive settings.json creation, rejection of existing configurations and protected-directory overlaps. 134 Rust tests passed; Windows integration of nine languages and concurrent creation passed. Exact Build 71 EXE verifier tested (four negative/structural tests). Linux x64 WSL tests passed, including symlink denial and 0600 permissions. Windows graphical tests on an isolated desktop passed: cancellation, creation, overwrite denial and real folder selection with read-write preference. GTK3 x64 WSL/Xvfb tests passed: nine languages, cancellation, real folder selection, read-write preference, overwrite denial and tray regression. Native qualification pending. 135 Windows Rust tests passed; Build 72 numbered locally, not published. Build 50 remains public. Numbered local version 0.1.71+build.72: 17 distributions, verified SHA-256, 17 Windows Release suites, 14 extracted and tested Linux packages, four successful isolated DEB/RPM migrations. ARM64 and ARMv7 tested under QEMU; Raspberry Pi Cortex-A72/A7 emulated. MSI administrative extraction, not actual installation. Unsigned EXE: specific review and WiX obligations remain pending. Native Windows ARM64 remain unavailable.
+Exclusive settings.json creation, rejection of existing configurations and protected-directory overlaps. 134 Rust tests passed; Windows integration of nine languages and concurrent creation passed. Exact Build 71 EXE verifier tested (four negative/structural tests). Linux x64 WSL tests passed, including symlink denial and 0600 permissions. Windows graphical tests on an isolated desktop passed: cancellation, creation, overwrite denial and real folder selection with read-write preference. GTK3 x64 WSL/Xvfb tests passed: nine languages, cancellation, real folder selection, read-write preference, overwrite denial and tray regression. Native qualification pending. 135 Windows Rust tests passed; Build 72 numbered locally, not published. Build 50 remains public. Numbered local version 0.1.71+build.72: 17 distributions, verified SHA-256, 17 Windows Release suites, 14 extracted and tested Linux packages, four successful isolated DEB/RPM migrations. ARM64 and ARMv7 tested under QEMU; Raspberry Pi Cortex-A72/A7 emulated. MSI administrative extraction, not actual installation. Unsigned EXE: exact candidate structural review passed; WiX obligations pending. Native Windows ARM64 remain unavailable.
 
 <!-- development-72:end -->
 

@@ -45,12 +45,21 @@ Windows x64: 117 testów Rust zaliczonych, 6 pominiętych, bez błędów. Silnik
 
 <!-- project-status:end -->
 
+<!-- development-73:start -->
+## Rozwój - Build 73 (nieudostępniony)
+
+Pełna i szybka administracja: wspólny wskaźnik ustawień startowych, wymagany restart lub niedostępna konfiguracja. Aktywne porty i uprawnienia odróżnione od zapisanych preferencji. Bez automatycznego restartu ani domyślnej zgody; ostatni język i wygląd zachowane po zniknięciu pliku.
+
+Lokalne API stanu tylko do odczytu, bez ścieżek i sekretów; odświeżanie bez nadpisywania szkiców i rejestrowania każdego zapytania. HTTP, panel Win32 i GTK3/D-Bus w WSL zaliczone; 54 kombinacje przeglądarki, dziewięć języków, dwa motywy i trzy szerokości. Nienumerowany kandydat rozwojowy. Build 50 pozostaje publiczny.
+
+<!-- development-73:end -->
+
 <!-- development-72:start -->
 ## Build 72 - 0.1.71 (kandydat lokalny)
 
 Pierwszy lokalny asystent wiersza poleceń: setup z podglądem bez zapisu, językiem, motywem, oddzielnymi portami, opcjonalnym katalogiem roboczym i dostępem do odczytu lub odczytu/zapisu. Utworzenie wymaga --apply; --portable jest względem pliku wykonywalnego. Żadna usługa ani uprawnienie sesji nie są aktywowane automatycznie. Natywny asystent Windows przy pierwszym uruchomieniu: język, motyw, wybór katalogu, preferencja odczytu lub odczytu/zapisu i potwierdzenie. --setup-only tworzy konfigurację bez uruchamiania silnika. Natywny asystent GTK3 Linux z tymi samymi dziewięcioma językami i bezpiecznym modelem co Windows. Bez środowiska graficznego konfiguracja nie jest tworzona po cichu.
 
-Wyłączne utworzenie settings.json, odrzucanie istniejących konfiguracji i nakładania się katalogów chronionych. 134 testy Rust zaliczone; integracja Windows dziewięciu języków i równoczesnego tworzenia zaliczona. Dokładny weryfikator EXE Build 71 przetestowany (cztery testy negatywne/strukturalne). Testy Linux x64 w WSL zaliczone, w tym odrzucanie dowiązań symbolicznych i uprawnienia 0600. Testy graficzne Windows na izolowanym pulpicie zaliczone: anulowanie, tworzenie, odmowa nadpisania i rzeczywisty wybór katalogu z preferencją odczytu/zapisu. Testy GTK3 x64 WSL/Xvfb zaliczone: dziewięć języków, anulowanie, rzeczywisty wybór katalogu, preferencja odczytu/zapisu, odmowa nadpisania i regresja zasobnika. Kwalifikacja natywna pozostaje otwarta. 135 testów Rust Windows zaliczonych; Build 72 numerowany lokalnie, nieopublikowany. Build 50 pozostaje publiczny. Numerowana wersja lokalna 0.1.71+build.72: 17 dystrybucji, zweryfikowane SHA-256, 17 zestawów testów Windows Release, 14 rozpakowanych i przetestowanych pakietów Linux, cztery udane izolowane migracje DEB/RPM. ARM64 i ARMv7 testowane w QEMU; Raspberry Pi Cortex-A72/A7 emulowane. Administracyjne rozpakowanie MSI, bez rzeczywistej instalacji. Niepodpisany EXE: przegląd i obowiązki WiX nadal otwarte. Natywne Windows ARM64 niedostępne.
+Wyłączne utworzenie settings.json, odrzucanie istniejących konfiguracji i nakładania się katalogów chronionych. 134 testy Rust zaliczone; integracja Windows dziewięciu języków i równoczesnego tworzenia zaliczona. Dokładny weryfikator EXE Build 71 przetestowany (cztery testy negatywne/strukturalne). Testy Linux x64 w WSL zaliczone, w tym odrzucanie dowiązań symbolicznych i uprawnienia 0600. Testy graficzne Windows na izolowanym pulpicie zaliczone: anulowanie, tworzenie, odmowa nadpisania i rzeczywisty wybór katalogu z preferencją odczytu/zapisu. Testy GTK3 x64 WSL/Xvfb zaliczone: dziewięć języków, anulowanie, rzeczywisty wybór katalogu, preferencja odczytu/zapisu, odmowa nadpisania i regresja zasobnika. Kwalifikacja natywna pozostaje otwarta. 135 testów Rust Windows zaliczonych; Build 72 numerowany lokalnie, nieopublikowany. Build 50 pozostaje publiczny. Numerowana wersja lokalna 0.1.71+build.72: 17 dystrybucji, zweryfikowane SHA-256, 17 zestawów testów Windows Release, 14 rozpakowanych i przetestowanych pakietów Linux, cztery udane izolowane migracje DEB/RPM. ARM64 i ARMv7 testowane w QEMU; Raspberry Pi Cortex-A72/A7 emulowane. Administracyjne rozpakowanie MSI, bez rzeczywistej instalacji. Niepodpisany EXE: przegląd strukturalny dokładnego kandydata zaliczony; obowiązki WiX otwarte. Natywne Windows ARM64 niedostępne.
 
 <!-- development-72:end -->
 

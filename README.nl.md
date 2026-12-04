@@ -45,12 +45,21 @@ Windows x64: 117 Rust-tests geslaagd, 6 overgeslagen, geen fouten. Engine getest
 
 <!-- project-status:end -->
 
+<!-- development-73:start -->
+## Ontwikkeling - Build 73 (niet verspreid)
+
+Volledig en snelbeheer: gedeelde indicator voor opstartinstellingen, met herstart vereist of configuratie niet beschikbaar. Actieve poorten en rechten blijven gescheiden van opgeslagen voorkeuren. Geen automatische herstart of impliciete toestemming; laatste geldige taal en weergave blijven behouden bij een ontbrekend bestand.
+
+Lokale alleen-lezen status-API zonder paden of geheimen; verversen overschrijft geen concepten en logt niet elke peiling. HTTP, Win32-paneel en GTK3/D-Bus onder WSL geslaagd; 54 browsercombinaties, negen talen, twee thema's en drie breedtes. Ongenummerde ontwikkelkandidaat. Build 50 blijft openbaar.
+
+<!-- development-73:end -->
+
 <!-- development-72:start -->
 ## Build 72 - 0.1.71 (lokale kandidaat)
 
 Eerste lokale opdrachtregelassistent: setup met schrijfvrij voorbeeld, taal, thema, afzonderlijke poorten, optionele werkmap en alleen-lezen of lees-schrijftoegang. Aanmaken vereist --apply; --portable is relatief aan het uitvoerbare bestand. Geen service of sessierecht wordt automatisch geactiveerd. Native Windows-assistent bij eerste start: taal, thema, mapkiezer, voorkeur voor lezen of lezen/schrijven en bevestiging. --setup-only maakt de configuratie zonder de engine te starten. Native Linux GTK3-assistent toegevoegd met dezelfde negen talen en hetzelfde veilige model als Windows. Zonder grafische weergave geen stille configuratie.
 
-Exclusieve creatie van settings.json, weigering van bestaande configuraties en overlap met beschermde mappen. 134 Rust-tests geslaagd; Windows-integratie van negen talen en gelijktijdige creatie geslaagd. Exacte Build 71 EXE-verificatie getest (vier negatieve/structurele tests). Linux x64 WSL-tests geslaagd, inclusief weigering van symbolische koppelingen en 0600-rechten. Windows-tests op een geïsoleerd bureaublad geslaagd: annuleren, aanmaken, weigering van overschrijven en echte mapselectie met lees-schrijfvoorkeur. GTK3 x64 WSL/Xvfb-tests geslaagd: negen talen, annuleren, echte mapselectie, lees-schrijfvoorkeur, overschrijfweigering en tray-regressie. Native kwalificatie volgt. 135 Windows Rust-tests geslaagd; Build 72 lokaal genummerd, niet gepubliceerd. Build 50 blijft openbaar. Genummerde lokale versie 0.1.71+build.72: 17 distributies, gecontroleerde SHA-256, 17 Windows Release-testsuites, 14 uitgepakte en geteste Linux-pakketten, vier geslaagde geïsoleerde DEB/RPM-migraties. ARM64 en ARMv7 getest onder QEMU; Raspberry Pi Cortex-A72/A7 geëmuleerd. Administratieve MSI-extractie, geen echte installatie. Ongetekende EXE: specifieke controle en WiX-verplichtingen blijven open. Native Windows ARM64 blijven niet beschikbaar.
+Exclusieve creatie van settings.json, weigering van bestaande configuraties en overlap met beschermde mappen. 134 Rust-tests geslaagd; Windows-integratie van negen talen en gelijktijdige creatie geslaagd. Exacte Build 71 EXE-verificatie getest (vier negatieve/structurele tests). Linux x64 WSL-tests geslaagd, inclusief weigering van symbolische koppelingen en 0600-rechten. Windows-tests op een geïsoleerd bureaublad geslaagd: annuleren, aanmaken, weigering van overschrijven en echte mapselectie met lees-schrijfvoorkeur. GTK3 x64 WSL/Xvfb-tests geslaagd: negen talen, annuleren, echte mapselectie, lees-schrijfvoorkeur, overschrijfweigering en tray-regressie. Native kwalificatie volgt. 135 Windows Rust-tests geslaagd; Build 72 lokaal genummerd, niet gepubliceerd. Build 50 blijft openbaar. Genummerde lokale versie 0.1.71+build.72: 17 distributies, gecontroleerde SHA-256, 17 Windows Release-testsuites, 14 uitgepakte en geteste Linux-pakketten, vier geslaagde geïsoleerde DEB/RPM-migraties. ARM64 en ARMv7 getest onder QEMU; Raspberry Pi Cortex-A72/A7 geëmuleerd. Administratieve MSI-extractie, geen echte installatie. Ongetekende EXE: structurele controle van de exacte kandidaat geslaagd; WiX-verplichtingen open. Native Windows ARM64 blijven niet beschikbaar.
 
 <!-- development-72:end -->
 

@@ -45,12 +45,21 @@ Windows x64: 117 pruebas Rust correctas, 6 omitidas, sin fallos. Motor probado e
 
 <!-- project-status:end -->
 
+<!-- development-73:start -->
+## Desarrollo - Build 73 (no distribuido)
+
+Administración completa y rápida: indicador compartido de ajustes de inicio, reinicio necesario o configuración no disponible. Puertos y permisos activos separados de las preferencias guardadas. Sin reinicio automático ni consentimiento implícito; se conservan idioma y apariencia válidos si desaparece el archivo.
+
+API local de estado de solo lectura, sin rutas ni secretos; actualización sin sobrescribir borradores ni registrar cada consulta. HTTP, panel Win32 y GTK3/D-Bus en WSL superados; 54 combinaciones de navegador, nueve idiomas, dos temas y tres anchos. Candidato de desarrollo sin numerar. Build 50 sigue público.
+
+<!-- development-73:end -->
+
 <!-- development-72:start -->
 ## Build 72 - 0.1.71 (candidato local)
 
 Primer asistente local de línea de comandos: setup con vista previa sin escritura, idioma, tema, puertos distintos, espacio de trabajo opcional y acceso de lectura o lectura-escritura. La creación requiere --apply; --portable es relativo al ejecutable. No se activa automáticamente ningún servicio ni permiso de sesión. Asistente nativo Windows en el primer inicio: idioma, tema, selector de carpeta, preferencia de lectura o lectura-escritura y confirmación. --setup-only crea la configuración sin iniciar el motor. Asistente nativo GTK3 Linux con las mismas nueve lenguas y el mismo modelo seguro de Windows. Sin pantalla gráfica no se crea configuración silenciosamente.
 
-Creación exclusiva de settings.json, rechazo de configuraciones existentes y solapamientos con directorios protegidos. 134 pruebas Rust superadas; integración Windows de nueve idiomas y creación concurrente superada. Verificador exacto EXE Build 71 probado (cuatro pruebas negativas/estructurales). Pruebas Linux x64 en WSL superadas, incluido rechazo de enlaces simbólicos y permisos 0600. Pruebas gráficas Windows en escritorio aislado superadas: cancelación, creación, rechazo de sobrescritura y selección real de carpeta con preferencia de lectura-escritura. Pruebas GTK3 x64 WSL/Xvfb superadas: nueve idiomas, cancelación, selección real de carpeta, preferencia de lectura-escritura, rechazo de sobrescritura y regresión de bandeja. Cualificación nativa pendiente. 135 pruebas Rust Windows superadas; Build 72 numerado localmente, no publicado. Build 50 sigue público. Versión local numerada 0.1.71+build.72: 17 distribuciones, SHA-256 verificados, 17 suites Windows Release, 14 paquetes Linux extraídos y probados, cuatro migraciones DEB/RPM aisladas superadas. ARM64 y ARMv7 probados con QEMU; Raspberry Pi Cortex-A72/A7 emulados. Extracción administrativa MSI, no instalación real. EXE sin firmar: revisión específica y obligaciones WiX pendientes. Windows ARM64 nativos siguen sin estar disponibles.
+Creación exclusiva de settings.json, rechazo de configuraciones existentes y solapamientos con directorios protegidos. 134 pruebas Rust superadas; integración Windows de nueve idiomas y creación concurrente superada. Verificador exacto EXE Build 71 probado (cuatro pruebas negativas/estructurales). Pruebas Linux x64 en WSL superadas, incluido rechazo de enlaces simbólicos y permisos 0600. Pruebas gráficas Windows en escritorio aislado superadas: cancelación, creación, rechazo de sobrescritura y selección real de carpeta con preferencia de lectura-escritura. Pruebas GTK3 x64 WSL/Xvfb superadas: nueve idiomas, cancelación, selección real de carpeta, preferencia de lectura-escritura, rechazo de sobrescritura y regresión de bandeja. Cualificación nativa pendiente. 135 pruebas Rust Windows superadas; Build 72 numerado localmente, no publicado. Build 50 sigue público. Versión local numerada 0.1.71+build.72: 17 distribuciones, SHA-256 verificados, 17 suites Windows Release, 14 paquetes Linux extraídos y probados, cuatro migraciones DEB/RPM aisladas superadas. ARM64 y ARMv7 probados con QEMU; Raspberry Pi Cortex-A72/A7 emulados. Extracción administrativa MSI, no instalación real. EXE sin firmar: revisión estructural del candidato exacto superada; obligaciones WiX pendientes. Windows ARM64 nativos siguen sin estar disponibles.
 
 <!-- development-72:end -->
 

@@ -45,12 +45,21 @@ Windows x64: 117 Rust-Tests bestanden, 6 ignoriert, keine Fehler. Engine unter L
 
 <!-- project-status:end -->
 
+<!-- development-73:start -->
+## Entwicklung - Build 73 (nicht verteilt)
+
+Vollständige und schnelle Verwaltung: gemeinsame Anzeige der Startkonfiguration, mit Neustart erforderlich oder Konfiguration nicht verfügbar. Aktive Ports und Rechte bleiben von gespeicherten Einstellungen getrennt. Kein automatischer Neustart oder implizite Zustimmung; letzte gültige Sprache und Darstellung bleiben bei fehlender Datei erhalten.
+
+Lokale Nur-Lese-Status-API ohne Pfade oder Geheimnisse; Aktualisierung überschreibt keine Entwürfe und protokolliert nicht jede Abfrage. HTTP, Win32-Panel und GTK3/D-Bus unter WSL bestanden; 54 Browserkombinationen, neun Sprachen, zwei Designs und drei Breiten. Unnummerierter Entwicklungskandidat. Build 50 bleibt öffentlich.
+
+<!-- development-73:end -->
+
 <!-- development-72:start -->
 ## Build 72 - 0.1.71 (lokaler Kandidat)
 
 Erster lokaler Kommandozeilenassistent: setup mit schreibfreier Vorschau, Sprache, Design, getrennten Ports, optionalem Arbeitsordner und Lese- oder Lese-/Schreibzugriff. Erstellung erfordert --apply; --portable bezieht sich auf die ausführbare Datei. Kein Dienst oder Sitzungsrecht wird automatisch aktiviert. Nativer Windows-Assistent beim ersten Start: Sprache, Design, Ordnerauswahl, Lese- oder Lese-/Schreibpräferenz und Bestätigung. --setup-only erstellt die Konfiguration ohne Motorstart. Nativer Linux-GTK3-Assistent mit denselben neun Sprachen und demselben sicheren Modell wie Windows. Ohne grafische Anzeige keine stille Konfiguration.
 
-Exklusive Erstellung von settings.json, Ablehnung vorhandener Konfigurationen und Überschneidungen mit geschützten Ordnern. 134 Rust-Tests bestanden; Windows-Integration der neun Sprachen und gleichzeitiger Erstellung bestanden. Exakter Build-71-EXE-Prüfer getestet (vier Negativ-/Strukturtests). Linux-x64-WSL-Tests bestanden, einschließlich Symlink-Ablehnung und 0600-Rechten. Grafische Windows-Tests auf isoliertem Desktop bestanden: Abbruch, Erstellung, Überschreibschutz und echte Ordnerwahl mit Lese-/Schreibpräferenz. GTK3-x64-WSL/Xvfb-Tests bestanden: neun Sprachen, Abbruch, echte Ordnerwahl, Lese-/Schreibpräferenz, Überschreibschutz und Tray-Regression. Native Qualifikation ausstehend. 135 Windows-Rust-Tests bestanden; Build 72 lokal nummeriert, nicht veröffentlicht. Build 50 bleibt öffentlich. Nummerierte lokale Version 0.1.71+build.72: 17 Distributionen, geprüfte SHA-256, 17 Windows-Release-Testsuiten, 14 extrahierte und getestete Linux-Pakete, vier erfolgreiche isolierte DEB/RPM-Migrationen. ARM64 und ARMv7 unter QEMU getestet; Raspberry Pi Cortex-A72/A7 emuliert. Administrative MSI-Extraktion, keine echte Installation. Unsignierte EXE: spezifische Prüfung und WiX-Pflichten noch offen. Natives Windows ARM64 weiterhin nicht verfügbar.
+Exklusive Erstellung von settings.json, Ablehnung vorhandener Konfigurationen und Überschneidungen mit geschützten Ordnern. 134 Rust-Tests bestanden; Windows-Integration der neun Sprachen und gleichzeitiger Erstellung bestanden. Exakter Build-71-EXE-Prüfer getestet (vier Negativ-/Strukturtests). Linux-x64-WSL-Tests bestanden, einschließlich Symlink-Ablehnung und 0600-Rechten. Grafische Windows-Tests auf isoliertem Desktop bestanden: Abbruch, Erstellung, Überschreibschutz und echte Ordnerwahl mit Lese-/Schreibpräferenz. GTK3-x64-WSL/Xvfb-Tests bestanden: neun Sprachen, Abbruch, echte Ordnerwahl, Lese-/Schreibpräferenz, Überschreibschutz und Tray-Regression. Native Qualifikation ausstehend. 135 Windows-Rust-Tests bestanden; Build 72 lokal nummeriert, nicht veröffentlicht. Build 50 bleibt öffentlich. Nummerierte lokale Version 0.1.71+build.72: 17 Distributionen, geprüfte SHA-256, 17 Windows-Release-Testsuiten, 14 extrahierte und getestete Linux-Pakete, vier erfolgreiche isolierte DEB/RPM-Migrationen. ARM64 und ARMv7 unter QEMU getestet; Raspberry Pi Cortex-A72/A7 emuliert. Administrative MSI-Extraktion, keine echte Installation. Unsignierte EXE: Strukturprüfung des exakten Kandidaten bestanden; WiX-Pflichten offen. Natives Windows ARM64 weiterhin nicht verfügbar.
 
 <!-- development-72:end -->
 

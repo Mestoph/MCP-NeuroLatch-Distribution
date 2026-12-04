@@ -45,12 +45,21 @@ Windows x64: 117 teste Rust reușite, 6 ignorate, fără eșecuri. Motor testat 
 
 <!-- project-status:end -->
 
+<!-- development-73:start -->
+## Dezvoltare - Build 73 (nedistribuit)
+
+Administrare completă și rapidă: indicator comun al setărilor de pornire, repornire necesară sau configurație indisponibilă. Porturile și permisiunile active rămân distincte de preferințele salvate. Fără repornire automată sau consimțământ implicit; limba și aspectul valide sunt păstrate dacă fișierul dispare.
+
+API local de stare doar în citire, fără căi sau secrete; actualizare fără suprascrierea schițelor sau jurnalizarea fiecărei interogări. HTTP, panou Win32 și GTK3/D-Bus sub WSL reușite; 54 combinații în browser, nouă limbi, două teme și trei lățimi. Candidat de dezvoltare nenumerotat. Build 50 rămâne public.
+
+<!-- development-73:end -->
+
 <!-- development-72:start -->
 ## Build 72 - 0.1.71 (candidat local)
 
 Primul asistent local în linia de comandă: setup cu previzualizare fără scriere, limbă, temă, porturi distincte, spațiu de lucru opțional și acces doar citire sau citire/scriere. Crearea necesită --apply; --portable este relativ la executabil. Niciun serviciu sau drept de sesiune nu este activat automat. Asistent nativ Windows la prima pornire: limbă, temă, selector de director, preferință de citire sau citire/scriere și confirmare. --setup-only creează configurația fără pornirea motorului. Asistent nativ GTK3 Linux cu aceleași nouă limbi și același model sigur ca Windows. Fără afișaj grafic nu se creează configurația în mod silențios.
 
-Creare exclusivă a settings.json, respingerea configurațiilor existente și suprapunerilor cu directoare protejate. 134 teste Rust reușite; integrare Windows a celor nouă limbi și creare concurentă reușită. Verificator exact EXE Build 71 testat (patru teste negative/structurale). Teste Linux x64 în WSL reușite, inclusiv respingerea legăturilor simbolice și permisiuni 0600. Teste grafice Windows pe desktop izolat reușite: anulare, creare, refuzul suprascrierii și selectarea reală a directorului cu preferință de citire/scriere. Teste GTK3 x64 WSL/Xvfb reușite: nouă limbi, anulare, selectare reală a directorului, preferință citire/scriere, refuzul suprascrierii și regresie tray. Calificare nativă în așteptare. 135 teste Rust Windows reușite; Build 72 numerotat local, nepublicat. Build 50 rămâne public. Versiune locală numerotată 0.1.71+build.72: 17 distribuții, SHA-256 verificate, 17 suite Windows Release, 14 pachete Linux extrase și testate, patru migrări DEB/RPM izolate reușite. ARM64 și ARMv7 testate în QEMU; Raspberry Pi Cortex-A72/A7 emulate. Extragere administrativă MSI, fără instalare reală. EXE nesemnat: verificarea specifică și obligațiile WiX rămân în așteptare. Windows ARM64 native indisponibile.
+Creare exclusivă a settings.json, respingerea configurațiilor existente și suprapunerilor cu directoare protejate. 134 teste Rust reușite; integrare Windows a celor nouă limbi și creare concurentă reușită. Verificator exact EXE Build 71 testat (patru teste negative/structurale). Teste Linux x64 în WSL reușite, inclusiv respingerea legăturilor simbolice și permisiuni 0600. Teste grafice Windows pe desktop izolat reușite: anulare, creare, refuzul suprascrierii și selectarea reală a directorului cu preferință de citire/scriere. Teste GTK3 x64 WSL/Xvfb reușite: nouă limbi, anulare, selectare reală a directorului, preferință citire/scriere, refuzul suprascrierii și regresie tray. Calificare nativă în așteptare. 135 teste Rust Windows reușite; Build 72 numerotat local, nepublicat. Build 50 rămâne public. Versiune locală numerotată 0.1.71+build.72: 17 distribuții, SHA-256 verificate, 17 suite Windows Release, 14 pachete Linux extrase și testate, patru migrări DEB/RPM izolate reușite. ARM64 și ARMv7 testate în QEMU; Raspberry Pi Cortex-A72/A7 emulate. Extragere administrativă MSI, fără instalare reală. EXE nesemnat: verificarea structurală a candidatului exact reușită; obligațiile WiX în așteptare. Windows ARM64 native indisponibile.
 
 <!-- development-72:end -->
 

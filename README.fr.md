@@ -45,12 +45,21 @@ Windows x64 : 117 tests Rust réussis, 6 ignorés, aucun échec. Moteur testé s
 
 <!-- project-status:end -->
 
+<!-- development-73:start -->
+## Développement - Build 73 (non distribué)
+
+Administration complète et rapide : indicateur partagé des réglages de démarrage, avec redémarrage requis ou configuration indisponible. Les ports et droits réellement actifs restent distincts des préférences enregistrées. Aucun redémarrage automatique ni consentement implicite ; les dernières langue et apparence valides sont conservées si le fichier disparaît.
+
+API locale de statut en lecture seule, sans chemin ni secret ; actualisation sans écraser les champs en cours d'édition ni alimenter les journaux à chaque interrogation. Tests HTTP, panneau Win32 et GTK3/D-Bus sous WSL réussis ; 54 combinaisons navigateur, neuf langues, deux thèmes et trois largeurs. Candidat de développement non numéroté . Build 50 reste public.
+
+<!-- development-73:end -->
+
 <!-- development-72:start -->
 ## Build 72 - 0.1.71 (candidat local)
 
 Premier assistant local en ligne de commande : setup avec aperçu sans écriture, langue, thème, ports distincts, répertoire de travail facultatif et accès lecture seule ou lecture-écriture. La création nécessite --apply ; le mode --portable est relatif à l'exécutable. Aucun service ni droit de session n'est activé automatiquement. Assistant natif Windows au premier lancement : langue, thème, sélecteur de dossier, préférence lecture seule ou lecture-écriture et confirmation. --setup-only crée la configuration sans démarrer le moteur. Assistant natif GTK3 Linux ajouté avec le même catalogue de neuf langues et le même modèle sécurisé que Windows. En absence d'affichage, refus sans création silencieuse.
 
-Création exclusive de settings.json, refus des configurations existantes et des chevauchements avec les dossiers protégés. 134 tests Rust réussis, test d'intégration Windows des neuf langues et des créations concurrentes réussi. Vérificateur exact de l'EXE Build 71 testé (quatre tests négatifs/structurels). Tests Linux x64 sous WSL réussis, dont refus des liens symboliques et permissions 0600. Tests graphiques Windows sur bureau isolé réussis : annulations, création, refus d'écrasement et sélection réelle du dossier en lecture-écriture. Tests GTK3 x64 sous WSL/Xvfb : neuf langues, annulations, sélection réelle du dossier, lecture-écriture, refus d'écrasement et régression tray réussis. Qualification native restante. 135 tests Rust Windows réussis ; Build 72 numéroté localement, non publié. Build 50 reste public. Version locale numérotée 0.1.71+build.72 : 17 distributions, SHA-256 vérifiés, 17 suites Windows Release, 14 paquets Linux extraits et testés, quatre migrations DEB/RPM isolées réussies. ARM64 et ARMv7 qualifiés sous QEMU ; Raspberry Pi Cortex-A72/A7 simulés. MSI extrait administrativement, sans installation réelle. EXE non signé : revue spécifique et obligations WiX encore à vérifier. Windows ARM64 natifs restent indisponibles.
+Création exclusive de settings.json, refus des configurations existantes et des chevauchements avec les dossiers protégés. 134 tests Rust réussis, test d'intégration Windows des neuf langues et des créations concurrentes réussi. Vérificateur exact de l'EXE Build 71 testé (quatre tests négatifs/structurels). Tests Linux x64 sous WSL réussis, dont refus des liens symboliques et permissions 0600. Tests graphiques Windows sur bureau isolé réussis : annulations, création, refus d'écrasement et sélection réelle du dossier en lecture-écriture. Tests GTK3 x64 sous WSL/Xvfb : neuf langues, annulations, sélection réelle du dossier, lecture-écriture, refus d'écrasement et régression tray réussis. Qualification native restante. 135 tests Rust Windows réussis ; Build 72 numéroté localement, non publié. Build 50 reste public. Version locale numérotée 0.1.71+build.72 : 17 distributions, SHA-256 vérifiés, 17 suites Windows Release, 14 paquets Linux extraits et testés, quatre migrations DEB/RPM isolées réussies. ARM64 et ARMv7 qualifiés sous QEMU ; Raspberry Pi Cortex-A72/A7 simulés. MSI extrait administrativement, sans installation réelle. EXE non signé : revue structurelle du candidat exact réussie ; obligations WiX à vérifier. Windows ARM64 natifs restent indisponibles.
 
 <!-- development-72:end -->
 
