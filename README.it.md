@@ -45,6 +45,15 @@ Windows x64: 117 test Rust superati, 6 ignorati, nessun errore. Motore testato s
 
 <!-- project-status:end -->
 
+<!-- development-72:start -->
+## Sviluppo - Build 72 (non distribuito)
+
+Primo assistente locale da riga di comando: setup con anteprima senza scrittura, lingua, tema, porte distinte, cartella di lavoro facoltativa e accesso in lettura o lettura/scrittura. La creazione richiede --apply; --portable è relativo all'eseguibile. Nessun servizio o permesso di sessione viene attivato automaticamente.
+
+Creazione esclusiva di settings.json, rifiuto di configurazioni esistenti e sovrapposizioni con cartelle protette. 134 test Rust superati; integrazione Windows delle nove lingue e creazione concorrente superata. Verificatore esatto EXE Build 71 testato (quattro test negativi/strutturali). Test Linux x64 in WSL superati, inclusi rifiuto dei collegamenti simbolici e permessi 0600. Assistente grafico da completare; Build 72 non numerato né distribuito. Build 50 resta pubblico.
+
+<!-- development-72:end -->
+
 <!-- packaging-preview:start -->
 ## 0.1.70 - Build 71
 
