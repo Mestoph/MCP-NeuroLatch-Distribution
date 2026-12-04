@@ -45,6 +45,15 @@ Windows x64: 117 Rust tests passed, 6 ignored, no failures. Engine tested on Lin
 
 <!-- project-status:end -->
 
+<!-- development-72:start -->
+## Development - Build 72 (not distributed)
+
+First local command-line setup assistant: setup with write-free preview, language, theme, distinct ports, optional workspace and read-only or read-write access. Creation requires --apply; --portable is relative to the executable. No service or session permission is enabled automatically.
+
+Exclusive settings.json creation, rejection of existing configurations and protected-directory overlaps. 134 Rust tests passed; Windows integration of nine languages and concurrent creation passed. Exact Build 71 EXE verifier tested (four negative/structural tests). Linux x64 WSL tests passed, including symlink denial and 0600 permissions. Graphical assistant pending; Build 72 not numbered or distributed. Build 50 remains public.
+
+<!-- development-72:end -->
+
 <!-- packaging-preview:start -->
 ## 0.1.70 - Build 71
 

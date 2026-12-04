@@ -45,6 +45,15 @@ Windows x64: 117 testów Rust zaliczonych, 6 pominiętych, bez błędów. Silnik
 
 <!-- project-status:end -->
 
+<!-- development-72:start -->
+## Rozwój - Build 72 (nieudostępniony)
+
+Pierwszy lokalny asystent wiersza poleceń: setup z podglądem bez zapisu, językiem, motywem, oddzielnymi portami, opcjonalnym katalogiem roboczym i dostępem do odczytu lub odczytu/zapisu. Utworzenie wymaga --apply; --portable jest względem pliku wykonywalnego. Żadna usługa ani uprawnienie sesji nie są aktywowane automatycznie.
+
+Wyłączne utworzenie settings.json, odrzucanie istniejących konfiguracji i nakładania się katalogów chronionych. 134 testy Rust zaliczone; integracja Windows dziewięciu języków i równoczesnego tworzenia zaliczona. Dokładny weryfikator EXE Build 71 przetestowany (cztery testy negatywne/strukturalne). Testy Linux x64 w WSL zaliczone, w tym odrzucanie dowiązań symbolicznych i uprawnienia 0600. Asystent graficzny pozostaje otwarty; Build 72 bez numeru i dystrybucji. Build 50 pozostaje publiczny.
+
+<!-- development-72:end -->
+
 <!-- packaging-preview:start -->
 ## 0.1.70 - Build 71
 

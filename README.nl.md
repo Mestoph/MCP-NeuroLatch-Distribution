@@ -45,6 +45,15 @@ Windows x64: 117 Rust-tests geslaagd, 6 overgeslagen, geen fouten. Engine getest
 
 <!-- project-status:end -->
 
+<!-- development-72:start -->
+## Ontwikkeling - Build 72 (niet verspreid)
+
+Eerste lokale opdrachtregelassistent: setup met schrijfvrij voorbeeld, taal, thema, afzonderlijke poorten, optionele werkmap en alleen-lezen of lees-schrijftoegang. Aanmaken vereist --apply; --portable is relatief aan het uitvoerbare bestand. Geen service of sessierecht wordt automatisch geactiveerd.
+
+Exclusieve creatie van settings.json, weigering van bestaande configuraties en overlap met beschermde mappen. 134 Rust-tests geslaagd; Windows-integratie van negen talen en gelijktijdige creatie geslaagd. Exacte Build 71 EXE-verificatie getest (vier negatieve/structurele tests). Linux x64 WSL-tests geslaagd, inclusief weigering van symbolische koppelingen en 0600-rechten. Grafische assistent volgt; Build 72 niet genummerd of verspreid. Build 50 blijft openbaar.
+
+<!-- development-72:end -->
+
 <!-- packaging-preview:start -->
 ## 0.1.70 - Build 71
 
