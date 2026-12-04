@@ -50,7 +50,7 @@ Windows x64: 117 Rust-tests geslaagd, 6 overgeslagen, geen fouten. Engine getest
 
 Versie 0.1.70+build.71 lokaal gebouwd: 130 Rust-tests en 16 Windows Release-testgroepen geslaagd. Drie Windows x64-formaten (EXE, MSI, ZIP) en veertien Linux-pakketten (DEB, RPM, TAR.GZ voor x64/ARM64 Engine en Desktop, ARMv7 Engine DEB/TAR.GZ) functioneel gecontroleerd. Vier geïsoleerde DEB/RPM-migraties van 70 naar 71 geslaagd; ARM onder QEMU en x64 GTK3 onder Xvfb.
 
-Windows-binaryaudit geslaagd; Linux-pakketten blijven geblokkeerd door de privacyaudit en worden opnieuw gebouwd met padneutralisatie. ARMv7 ELF32-controle en DEB/RPM-pakketcontrole toegevoegd. macOS ZIP/DMG/PKG- en Windows ARM64-generatoren voorbereid, zonder bijbehorende binaries. Windows-installers niet ondertekend; native en echte Raspberry Pi OS-tests blijven open. Build 50 blijft openbaar.
+Privacycontrole geslaagd voor beide Windows PE-bestanden en vijf opnieuw gebouwde Linux ELF-bestanden met geneutraliseerde paden; RPM BuildHost-metadata geneutraliseerd. Alle veertien gecorrigeerde Linux-pakketten en vier geïsoleerde migraties opnieuw getest. Lokale SHA-256-inventaris van 17 distributies gecontroleerd. Windows ARM64 en macOS blijven in de generatorfase; ondertekening, Windows-installatie, WiX-licentievermeldingen en native Linux/Raspberry Pi OS-kwalificatie blijven open. Build 50 blijft openbaar.
 
 <!-- packaging-preview:end -->
 
