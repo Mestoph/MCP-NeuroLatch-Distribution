@@ -48,9 +48,9 @@ Windows x64: 117 test Rust superati, 6 ignorati, nessun errore. Motore testato s
 <!-- development-72:start -->
 ## Sviluppo - Build 72 (non distribuito)
 
-Primo assistente locale da riga di comando: setup con anteprima senza scrittura, lingua, tema, porte distinte, cartella di lavoro facoltativa e accesso in lettura o lettura/scrittura. La creazione richiede --apply; --portable è relativo all'eseguibile. Nessun servizio o permesso di sessione viene attivato automaticamente.
+Primo assistente locale da riga di comando: setup con anteprima senza scrittura, lingua, tema, porte distinte, cartella di lavoro facoltativa e accesso in lettura o lettura/scrittura. La creazione richiede --apply; --portable è relativo all'eseguibile. Nessun servizio o permesso di sessione viene attivato automaticamente. Assistente nativo Windows al primo avvio: lingua, tema, selezione cartella, preferenza di lettura o lettura/scrittura e conferma. --setup-only crea la configurazione senza avviare il motore.
 
-Creazione esclusiva di settings.json, rifiuto di configurazioni esistenti e sovrapposizioni con cartelle protette. 134 test Rust superati; integrazione Windows delle nove lingue e creazione concorrente superata. Verificatore esatto EXE Build 71 testato (quattro test negativi/strutturali). Test Linux x64 in WSL superati, inclusi rifiuto dei collegamenti simbolici e permessi 0600. Assistente grafico da completare; Build 72 non numerato né distribuito. Build 50 resta pubblico.
+Creazione esclusiva di settings.json, rifiuto di configurazioni esistenti e sovrapposizioni con cartelle protette. 134 test Rust superati; integrazione Windows delle nove lingue e creazione concorrente superata. Verificatore esatto EXE Build 71 testato (quattro test negativi/strutturali). Test Linux x64 in WSL superati, inclusi rifiuto dei collegamenti simbolici e permessi 0600. Test grafici Windows su desktop isolato superati: annullamento, creazione, rifiuto di sovrascrittura e selezione reale della cartella con preferenza di lettura/scrittura. Assistenti grafici Linux e macOS da completare; Build 72 non numerato né distribuito. Build 50 resta pubblico.
 
 <!-- development-72:end -->
 

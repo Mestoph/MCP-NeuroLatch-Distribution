@@ -48,9 +48,9 @@ Windows x64: 117 pruebas Rust correctas, 6 omitidas, sin fallos. Motor probado e
 <!-- development-72:start -->
 ## Desarrollo - Build 72 (no distribuido)
 
-Primer asistente local de línea de comandos: setup con vista previa sin escritura, idioma, tema, puertos distintos, espacio de trabajo opcional y acceso de lectura o lectura-escritura. La creación requiere --apply; --portable es relativo al ejecutable. No se activa automáticamente ningún servicio ni permiso de sesión.
+Primer asistente local de línea de comandos: setup con vista previa sin escritura, idioma, tema, puertos distintos, espacio de trabajo opcional y acceso de lectura o lectura-escritura. La creación requiere --apply; --portable es relativo al ejecutable. No se activa automáticamente ningún servicio ni permiso de sesión. Asistente nativo Windows en el primer inicio: idioma, tema, selector de carpeta, preferencia de lectura o lectura-escritura y confirmación. --setup-only crea la configuración sin iniciar el motor.
 
-Creación exclusiva de settings.json, rechazo de configuraciones existentes y solapamientos con directorios protegidos. 134 pruebas Rust superadas; integración Windows de nueve idiomas y creación concurrente superada. Verificador exacto EXE Build 71 probado (cuatro pruebas negativas/estructurales). Pruebas Linux x64 en WSL superadas, incluido rechazo de enlaces simbólicos y permisos 0600. Pendiente el asistente gráfico; Build 72 sin numerar ni distribuir. Build 50 sigue público.
+Creación exclusiva de settings.json, rechazo de configuraciones existentes y solapamientos con directorios protegidos. 134 pruebas Rust superadas; integración Windows de nueve idiomas y creación concurrente superada. Verificador exacto EXE Build 71 probado (cuatro pruebas negativas/estructurales). Pruebas Linux x64 en WSL superadas, incluido rechazo de enlaces simbólicos y permisos 0600. Pruebas gráficas Windows en escritorio aislado superadas: cancelación, creación, rechazo de sobrescritura y selección real de carpeta con preferencia de lectura-escritura. Pendientes los asistentes gráficos Linux y macOS; Build 72 sin numerar ni distribuir. Build 50 sigue público.
 
 <!-- development-72:end -->
 
