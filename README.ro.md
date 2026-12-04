@@ -48,7 +48,7 @@ Windows x64: 117 teste Rust reușite, 6 ignorate, fără eșecuri. Motor testat 
 <!-- packaging-preview:start -->
 ## 0.1.70 - Build 71
 
-Versiunea 0.1.70+build.71 construită local: 130 teste Rust și 16 grupuri Release Windows reușite. Trei formate Windows x64 (EXE, MSI, ZIP) și paisprezece pachete Linux (DEB, RPM, TAR.GZ pentru x64/ARM64 Engine și Desktop, DEB/TAR.GZ ARMv7 Engine) verificate funcțional. Patru migrări DEB/RPM izolate de la 70 la 71 reușite; ARM în QEMU și GTK3 x64 în Xvfb.
+Versiunea 0.1.70+build.71 construită local: 130 teste Rust și 16 grupuri Release Windows reușite. Trei formate Windows x64 (EXE, MSI, ZIP) și paisprezece pachete Linux (DEB, RPM, TAR.GZ pentru x64/ARM64 Engine și Desktop, DEB/TAR.GZ ARMv7 Engine) verificate funcțional. Patru migrări DEB/RPM izolate de la 70 la 71 reușite; ARM în QEMU și GTK3 x64 în Xvfb. MSI x64: extragere administrativă nativă verificată, patru fișiere identice, nume stabil al notificărilor. Pachet sursă WiX 5.0.2 pregătit, rețetă EXE reconstruită și MSI integrat verificat; 14 teste de împachetare Windows reușite.
 
 Auditul de confidențialitate a trecut pentru ambele PE Windows și cinci ELF Linux recompilate cu căi neutralizate; metadatele RPM BuildHost neutralizate. Toate cele paisprezece pachete Linux corectate și patru migrări izolate au trecut retestarea. Inventarul local SHA-256 al celor 17 distribuții a fost verificat. Windows ARM64 rămân la stadiul generatoarelor; semnarea, instalarea Windows, notificările WiX și calificarea nativă Linux/Raspberry Pi OS rămân în așteptare. Build 50 rămâne public.
 

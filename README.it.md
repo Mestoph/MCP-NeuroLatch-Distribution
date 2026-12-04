@@ -48,7 +48,7 @@ Windows x64: 117 test Rust superati, 6 ignorati, nessun errore. Motore testato s
 <!-- packaging-preview:start -->
 ## 0.1.70 - Build 71
 
-Versione 0.1.70+build.71 compilata localmente: 130 test Rust e 16 gruppi Release Windows superati. Tre formati Windows x64 (EXE, MSI, ZIP) e quattordici pacchetti Linux (DEB, RPM, TAR.GZ per x64/ARM64 Engine e Desktop, DEB/TAR.GZ ARMv7 Engine) verificati funzionalmente. Quattro migrazioni DEB/RPM isolate da 70 a 71 superate; ARM con QEMU e GTK3 x64 con Xvfb.
+Versione 0.1.70+build.71 compilata localmente: 130 test Rust e 16 gruppi Release Windows superati. Tre formati Windows x64 (EXE, MSI, ZIP) e quattordici pacchetti Linux (DEB, RPM, TAR.GZ per x64/ARM64 Engine e Desktop, DEB/TAR.GZ ARMv7 Engine) verificati funzionalmente. Quattro migrazioni DEB/RPM isolate da 70 a 71 superate; ARM con QEMU e GTK3 x64 con Xvfb. MSI x64: estrazione amministrativa nativa verificata, quattro file identici, nome stabile delle licenze. Pacchetto sorgenti WiX 5.0.2 preparato, ricetta EXE ricostruita e MSI integrato verificato; 14 test di pacchettizzazione Windows superati.
 
 Audit privacy superato per entrambi i PE Windows e cinque ELF Linux ricompilati con percorsi neutralizzati; metadati RPM BuildHost neutralizzati. Tutti i quattordici pacchetti Linux corretti e quattro migrazioni isolate hanno superato i nuovi test. Inventario locale SHA-256 di 17 distribuzioni verificato. Windows ARM64 restano allo stadio dei generatori; firma, installazione Windows, avvisi WiX e qualifica nativa Linux/Raspberry Pi OS da completare. Build 50 resta pubblico.
 
