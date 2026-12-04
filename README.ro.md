@@ -48,9 +48,9 @@ Windows x64: 117 teste Rust reușite, 6 ignorate, fără eșecuri. Motor testat 
 <!-- development-72:start -->
 ## Dezvoltare - Build 72 (nedistribuit)
 
-Primul asistent local în linia de comandă: setup cu previzualizare fără scriere, limbă, temă, porturi distincte, spațiu de lucru opțional și acces doar citire sau citire/scriere. Crearea necesită --apply; --portable este relativ la executabil. Niciun serviciu sau drept de sesiune nu este activat automat.
+Primul asistent local în linia de comandă: setup cu previzualizare fără scriere, limbă, temă, porturi distincte, spațiu de lucru opțional și acces doar citire sau citire/scriere. Crearea necesită --apply; --portable este relativ la executabil. Niciun serviciu sau drept de sesiune nu este activat automat. Asistent nativ Windows la prima pornire: limbă, temă, selector de director, preferință de citire sau citire/scriere și confirmare. --setup-only creează configurația fără pornirea motorului.
 
-Creare exclusivă a settings.json, respingerea configurațiilor existente și suprapunerilor cu directoare protejate. 134 teste Rust reușite; integrare Windows a celor nouă limbi și creare concurentă reușită. Verificator exact EXE Build 71 testat (patru teste negative/structurale). Teste Linux x64 în WSL reușite, inclusiv respingerea legăturilor simbolice și permisiuni 0600. Asistent grafic în așteptare; Build 72 nenumerotat și nedistribuit. Build 50 rămâne public.
+Creare exclusivă a settings.json, respingerea configurațiilor existente și suprapunerilor cu directoare protejate. 134 teste Rust reușite; integrare Windows a celor nouă limbi și creare concurentă reușită. Verificator exact EXE Build 71 testat (patru teste negative/structurale). Teste Linux x64 în WSL reușite, inclusiv respingerea legăturilor simbolice și permisiuni 0600. Teste grafice Windows pe desktop izolat reușite: anulare, creare, refuzul suprascrierii și selectarea reală a directorului cu preferință de citire/scriere. Asistenții grafici Linux rămân în așteptare; Build 72 nenumerotat și nedistribuit. Build 50 rămâne public.
 
 <!-- development-72:end -->
 

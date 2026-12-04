@@ -48,9 +48,9 @@ Windows x64 : 117 tests Rust réussis, 6 ignorés, aucun échec. Moteur testé s
 <!-- development-72:start -->
 ## Développement - Build 72 (non distribué)
 
-Premier assistant local en ligne de commande : setup avec aperçu sans écriture, langue, thème, ports distincts, répertoire de travail facultatif et accès lecture seule ou lecture-écriture. La création nécessite --apply ; le mode --portable est relatif à l'exécutable. Aucun service ni droit de session n'est activé automatiquement.
+Premier assistant local en ligne de commande : setup avec aperçu sans écriture, langue, thème, ports distincts, répertoire de travail facultatif et accès lecture seule ou lecture-écriture. La création nécessite --apply ; le mode --portable est relatif à l'exécutable. Aucun service ni droit de session n'est activé automatiquement. Assistant natif Windows au premier lancement : langue, thème, sélecteur de dossier, préférence lecture seule ou lecture-écriture et confirmation. --setup-only crée la configuration sans démarrer le moteur.
 
-Création exclusive de settings.json, refus des configurations existantes et des chevauchements avec les dossiers protégés. 134 tests Rust réussis, test d'intégration Windows des neuf langues et des créations concurrentes réussi. Vérificateur exact de l'EXE Build 71 testé (quatre tests négatifs/structurels). Tests Linux x64 sous WSL réussis, dont refus des liens symboliques et permissions 0600. Assistant graphique restant ; Build 72 non numéroté ni distribué. Build 50 reste public.
+Création exclusive de settings.json, refus des configurations existantes et des chevauchements avec les dossiers protégés. 134 tests Rust réussis, test d'intégration Windows des neuf langues et des créations concurrentes réussi. Vérificateur exact de l'EXE Build 71 testé (quatre tests négatifs/structurels). Tests Linux x64 sous WSL réussis, dont refus des liens symboliques et permissions 0600. Tests graphiques Windows sur bureau isolé réussis : annulations, création, refus d'écrasement et sélection réelle du dossier en lecture-écriture. Les assistants graphiques Linux restent à développer ; Build 72 non numéroté ni distribué. Build 50 reste public.
 
 <!-- development-72:end -->
 
