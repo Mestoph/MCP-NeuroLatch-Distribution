@@ -37,13 +37,28 @@ MCP-NeuroLatch est un projet personnel indépendant, développé par passion dur
 <!-- project-status:start -->
 ## État du projet et prochaine version
 
-Build 75 (0.1.74) : distribution publique Windows x64 portable. Administration et gestionnaire d’outils améliorés ; statistiques locales facultatives sans télémétrie obligatoire.
+Build 75 (0.1.74) : Windows x64 portable et 14 distributions Linux disponibles publiquement. Administration améliorée et statistiques locales facultatives, sans télémétrie obligatoire.
 
-Build 75 : 17 paquets locaux vérifiés, dont les 14 paquets Linux exécutés sous WSL ou QEMU. Seul Windows x64 portable est distribué publiquement. Installateurs non signés, Windows ARM64 et macOS natifs à qualifier. Auto Update officiel désactivé.
+26 paquets locaux vérifiés. Les 14 paquets Linux ont été exécutés sous WSL ou QEMU ; les neuf DEB et RPM ont passé les cycles d’installation, de migration et de désinstallation avec APT ou DNF. ARM : essais émulés, interface desktop sans affichage natif. Windows ARM64, installateurs Windows et macOS restent privés. Auto Update officiel désactivé.
 
 Historique : les indications de disponibilité des anciens builds décrivent leur état à l’époque, pas la version actuelle.
 
 <!-- project-status:end -->
+
+<!-- linux-build75:start -->
+## Téléchargements Linux
+
+Vérifiez les empreintes SHA-256. RPM : glibc 2.39 minimum. Debian 13 et Fedora 45 testés ; paquets non signés. Pour le bureau portable, GTK3, D-Bus de session et un hôte StatusNotifierItem sont nécessaires.
+
+| Architecture | Moteur | Bureau |
+| --- | --- | --- |
+| x64 (amd64) | [DEB](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v0.1.74-build.75/MCP-NeuroLatch-0.1.74%2Bbuild.75-linux-amd64-engine.deb) · [RPM](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v0.1.74-build.75/MCP-NeuroLatch-0.1.74%2Bbuild.75-linux-x86_64-engine.rpm) · [TAR.GZ](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v0.1.74-build.75/MCP-NeuroLatch-0.1.74%2Bbuild.75-linux-amd64-engine-portable.tar.gz) | [DEB](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v0.1.74-build.75/MCP-NeuroLatch-0.1.74%2Bbuild.75-linux-amd64-desktop.deb) · [RPM](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v0.1.74-build.75/MCP-NeuroLatch-0.1.74%2Bbuild.75-linux-x86_64-desktop.rpm) · [TAR.GZ](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v0.1.74-build.75/MCP-NeuroLatch-0.1.74%2Bbuild.75-linux-amd64-desktop-portable.tar.gz) |
+| ARM64 (aarch64) | [DEB](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v0.1.74-build.75/MCP-NeuroLatch-0.1.74%2Bbuild.75-linux-arm64-engine.deb) · [RPM](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v0.1.74-build.75/MCP-NeuroLatch-0.1.74%2Bbuild.75-linux-aarch64-engine.rpm) · [TAR.GZ](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v0.1.74-build.75/MCP-NeuroLatch-0.1.74%2Bbuild.75-linux-arm64-engine-portable.tar.gz) | [DEB](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v0.1.74-build.75/MCP-NeuroLatch-0.1.74%2Bbuild.75-linux-arm64-desktop.deb) · [RPM](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v0.1.74-build.75/MCP-NeuroLatch-0.1.74%2Bbuild.75-linux-aarch64-desktop.rpm) · [TAR.GZ](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v0.1.74-build.75/MCP-NeuroLatch-0.1.74%2Bbuild.75-linux-arm64-desktop-portable.tar.gz) |
+| Raspberry Pi ARMv7 (armhf) | [DEB](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v0.1.74-build.75/MCP-NeuroLatch-0.1.74%2Bbuild.75-linux-armhf-engine.deb) · [TAR.GZ](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v0.1.74-build.75/MCP-NeuroLatch-0.1.74%2Bbuild.75-linux-armhf-engine-portable.tar.gz) | — |
+
+[SHA-256 (Linux)](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v0.1.74-build.75/SHA256SUMS-LINUX.txt) · [JSON](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v0.1.74-build.75/linux-distributions.json)
+
+<!-- linux-build75:end -->
 
 <!-- development-73:start -->
 ## Développement - Build 73 (non distribué)
