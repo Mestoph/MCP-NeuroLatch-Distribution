@@ -8,11 +8,11 @@
 
 Une passerelle MCP locale en Rust, conçue pour connecter les assistants IA à un espace de travail contrôlé.
 
-**v0.1.49 · Build 50** &nbsp; | &nbsp; Rust · MCP · Local-first
+**v0.1.74 · Build 75** &nbsp; | &nbsp; Rust · MCP · Local-first
 
-[![Release](https://img.shields.io/badge/Build-50-9d2434?style=for-the-badge)](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/tag/v0.1.49-build.50)
-[![Windows x64](https://img.shields.io/badge/Windows-x64-454b55?style=for-the-badge)](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/tag/v0.1.49-build.50)
-[![SHA--256](https://img.shields.io/badge/SHA--256-verified-2b7351?style=for-the-badge)](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/tag/v0.1.49-build.50)
+[![Release](https://img.shields.io/badge/Build-75-9d2434?style=for-the-badge)](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/tag/v0.1.74-build.75)
+[![Windows x64](https://img.shields.io/badge/Windows-x64-454b55?style=for-the-badge)](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/tag/v0.1.74-build.75)
+[![SHA--256](https://img.shields.io/badge/SHA--256-verified-2b7351?style=for-the-badge)](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/tag/v0.1.74-build.75)
 
 [**Site officiel**](https://mcp.mestoph.net/?lang=fr) &nbsp; · &nbsp; [Documentation](https://mcp.mestoph.net/docs/?lang=fr) &nbsp; · &nbsp; [Commandes et outils MCP](https://mcp.mestoph.net/docs/mcp-tools.php?lang=fr) &nbsp; · &nbsp; [Feuille de route](https://mcp.mestoph.net/docs/roadmap.php?lang=fr) &nbsp; · &nbsp; [Gestionnaire d’outils](https://mcp.mestoph.net/docs/tools-manager.php?lang=fr) &nbsp; · &nbsp; [Historique](https://mcp.mestoph.net/docs/changelog.php?lang=fr) &nbsp; · &nbsp; [Plan du site](https://mcp.mestoph.net/sitemap.php?lang=fr)
 
@@ -20,7 +20,7 @@ Une passerelle MCP locale en Rust, conçue pour connecter les assistants IA à u
 
 **Distribution officielle des binaires**
 
-[**⬇ Télécharger pour Windows x64**](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v0.1.49-build.50/MCP-NeuroLatch-0.1.49%2Bbuild.50-windows-x64-portable.zip) &nbsp; · &nbsp; [Notes de version et sommes SHA-256](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/tag/v0.1.49-build.50)
+[**⬇ Télécharger pour Windows x64**](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v0.1.74-build.75/MCP-NeuroLatch-0.1.74%2Bbuild.75-windows-x64-portable.zip) &nbsp; · &nbsp; [Notes de version et sommes SHA-256](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/tag/v0.1.74-build.75)
 
 <a href="https://ko-fi.com/mestoph"><img src="assets/kofi-fr.png" width="220" alt="Ko-fi - Soutenir MCP-NeuroLatch"></a>
 
@@ -37,11 +37,11 @@ MCP-NeuroLatch est un projet personnel indépendant, développé par passion dur
 <!-- project-status:start -->
 ## État du projet et prochaine version
 
-Build 50 (0.1.49) : distribution portable Windows x64, administration rapide et gestionnaire local de continuité. Les projets et tâches disposent de points de reprise, d'un historique, de l'import/export et de l'archivage.
+Build 75 (0.1.74) : distribution publique Windows x64 portable. Administration et gestionnaire d’outils améliorés ; statistiques locales facultatives sans télémétrie obligatoire.
 
-Continuité MCP via STDIO et HTTP OAuth strict : sélection locale du projet, consentements et scopes distincts pour lecture, écriture et récupération, contrôle de révision et révocation. Aucune exécution automatique.
+Build 75 : 17 paquets locaux vérifiés, dont les 14 paquets Linux exécutés sous WSL ou QEMU. Seul Windows x64 portable est distribué publiquement. Installateurs non signés, Windows ARM64 et macOS natifs à qualifier. Auto Update officiel désactivé.
 
-Windows x64 : 117 tests Rust réussis, 6 ignorés, aucun échec. Moteur testé sous Linux x64 WSL et Linux ARM64 QEMU ; aucune qualification native ARM64 ni interface de bureau Unix. Fournisseur OAuth externe et tunnel hébergé non qualifiés. Seul Windows x64 est distribué.
+Historique : les indications de disponibilité des anciens builds décrivent leur état à l’époque, pas la version actuelle.
 
 <!-- project-status:end -->
 
@@ -51,6 +51,8 @@ Windows x64 : 117 tests Rust réussis, 6 ignorés, aucun échec. Moteur testé s
 Administration complète et rapide : indicateur partagé des réglages de démarrage, avec redémarrage requis ou configuration indisponible. Les ports et droits réellement actifs restent distincts des préférences enregistrées. Aucun redémarrage automatique ni consentement implicite ; les dernières langue et apparence valides sont conservées si le fichier disparaît.
 
 API locale de statut en lecture seule, sans chemin ni secret ; actualisation sans écraser les champs en cours d'édition ni alimenter les journaux à chaque interrogation. Tests HTTP, panneau Win32 et GTK3/D-Bus sous WSL réussis ; 54 combinaisons navigateur, neuf langues, deux thèmes et trois largeurs. Candidat de développement non numéroté ; macOS natif non qualifié. Build 50 reste public.
+
+Sous Linux GTK3, un redémarrage manuel exige une confirmation explicite et n’accorde aucun accès aux fichiers. Un refus, des réglages indisponibles ou l’absence d’affichage laissent le moteur actuel en service. Le test d’exécution natif macOS reste à faire.
 
 <!-- development-73:end -->
 
@@ -457,52 +459,154 @@ Build 44 : jusqu’à 33 outils Windows et 32 Linux en STDIO, contre 28/27 en HT
 
 Plafonds du moteur : texte 4 Mio, lecture binaire 16 Mio, JSON-RPC 64 Mio, archives 64 Mio (32 Mio par membre), recherche 128 Mio. Les clients peuvent appliquer des limites inférieures.
 
+
+Catalogue du Build 75 : 143 identifiants de commandes, selon les permissions, le transport et les consentements. Les descriptions techniques ci-dessous proviennent du registre MCP en anglais. Le catalogue actif est retourné par tools/list.
+
 | Outil | Fonction et permissions |
 | --- | --- |
-| `neurolatch_ping` | Diagnostic — Build 29+. Retourne la version et le build du moteur. |
-| `neurolatch_capabilities` | Diagnostic — Build 29+. Retourne les capacités et transports actifs. |
-| `neurolatch_process_check` | Ajout du diagnostic MCP expérimental neurolatch_process_check, exclusivement en STDIO. Il nécessite le lancement local explicite avec --internal-process-check, un profil Full Control et une racine de travail valide, avec les portées réseau Machine. Le consentement appartient à cette connexion ; HTTP, OAuth et les clés clientes individuelles ne peuvent pas l’obtenir. |
-| `neurolatch_system_info` | Famille OS, architecture du moteur, largeur des pointeurs. |
-| `neurolatch_cpu_info` | Parallélisme disponible, pas charge CPU ni cœurs physiques. |
-| `neurolatch_memory_info` | Compteurs mémoire en octets ; pas de quota cgroup ; disponible peut être null. |
-| `neurolatch_uptime_info` | Secondes depuis démarrage, Windows/Linux uniquement. |
-| `neurolatch_list_files` | Lecture — Build 29+. Liste un dossier ; chemin vide = racine. |
-| `neurolatch_read_file` | Lecture — Build 29+. Lit un fichier texte (4 Mio max.), encodage et SHA-256. encoding facultatif. |
-| `neurolatch_inspect_zip` | Deux outils ajoutent la prise en charge des ZIP : neurolatch_inspect_zip et neurolatch_extract_zip_member. Le moteur utilise zip-rs 9.9.0, avec les seules méthodes Stored et Deflate autorisées. Les en-têtes locaux et centraux doivent concorder ; les entrées doivent être contiguës, sans chevauchement. L'archive et le total décompressé sont limités à 64 Mio, chaque membre à 32 Mio et le nombre d'entrées à 256. Les restrictions de read_file/read_file_range sont héritées ; inspect_zip et create_file peuvent également bloquer l'extraction. Chaque clé individuelle exige une sélection explicite. |
-| `neurolatch_extract_zip_member` | Le moteur vérifie les CRC des membres et le SHA-256 de l'archive avant l'extraction d'un seul fichier vers une destination relative explicite. Aucun écrasement, lien ni métadonnée restaurée. Noms ASCII sûrs uniquement ; ZIP64, chiffrement, commentaires, champs supplémentaires, descripteurs de données, volumes multiples et autres méthodes sont refusés. Une erreur d'E/S peut laisser un fichier partiel. La création ZIP et l'extraction globale restent à développer. Les restrictions de read_file/read_file_range sont héritées ; inspect_zip et create_file peuvent également bloquer l'extraction. Chaque clé individuelle exige une sélection explicite. |
-| `neurolatch_inspect_tar` | Le module d'archives ajoute neurolatch_inspect_tar et neurolatch_extract_tar_member. Le premier inspecte un sous-ensemble strict USTAR non compressé : 64 Mio maximum par archive, 32 Mio par membre, 256 entrées, noms ASCII relatifs sûrs, fichiers ordinaires et répertoires. L'inventaire retourne les noms, types, tailles et le SHA-256 de tous les octets de l'archive. Le propriétaire conserve les restrictions de read_file et read_file_range ; désactiver inspect_tar ou create_file interdit aussi l'extraction. Les clés individuelles exigent une sélection explicite et l'écriture exige un profil compatible. |
-| `neurolatch_extract_tar_member` | L'extraction valide toute l'archive et son empreinte attendue, puis crée un seul fichier vers une destination relative explicite, sans écrasement ni restauration des métadonnées. Les liens, entrées spéciales, doublons insensibles à la casse, conflits de chemins et extensions sont refusés. Une erreur d'E/S peut laisser un nouveau fichier partiel. Aucune dépendance externe ajoutée. Le propriétaire conserve les restrictions de read_file et read_file_range ; désactiver inspect_tar ou create_file interdit aussi l'extraction. Les clés individuelles exigent une sélection explicite et l'écriture exige un profil compatible. |
-| `neurolatch_read_file_range` | Deux outils de fichiers en lecture seule étendent le catalogue : neurolatch_read_file_range lit des blocs binaires de 1 à 16 777 216 octets à un décalage exprimé en octets. Le résultat Base64 conserve tous les octets, même pour les fichiers volumineux ou non textuels. L’empreinte SHA-256 concerne seulement le bloc retourné ; le résultat indique la taille du fichier, la fin de fichier et le prochain décalage. La désactivation de read_file bloque aussi read_file_range ; celle de list_files bloque list_directory_page. Une clé individuelle doit sélectionner explicitement chaque outil. |
-| `neurolatch_list_directory_page` | neurolatch_list_directory_page trie les noms et types visibles, 64 par page au maximum. La lecture complète de l’inventaire est limitée à 4 096 entrées et 1 Mio de noms ; au-delà, une erreur est renvoyée. Les pages suivantes exigent snapshotSha256 comme expected_snapshot_sha256 : tout changement détecté des noms/types impose de recommencer. Les restrictions du répertoire, des clés individuelles et des outils parents restent applicables. Ni la pagination ni la lecture par blocs ne constituent un instantané immuable du contenu. La désactivation de read_file bloque aussi read_file_range ; celle de list_files bloque list_directory_page. Une clé individuelle doit sélectionner explicitement chaque outil. |
-| `neurolatch_create_file` | Écriture — Build 29+. Crée un texte UTF-8 sans BOM (4 Mio max.) sans écrasement. |
-| `neurolatch_create_directory` | Écriture — Build 29+. Crée un dossier ; le parent doit exister. |
-| `neurolatch_replace_file` | Écriture — Build 29+. Remplace tout le texte ou un fragment exact et unique (old_text), avec SHA-256 ; conserve l'encodage et le BOM. |
-| `neurolatch_delete_file` | Écriture — Build 29+. Supprime définitivement un fichier texte après contrôle SHA-256 ; pas de dossier. |
-| `neurolatch_move_file` | Écriture — Build 29+. Windows uniquement. Déplace ou renomme un fichier texte sans écrasement, après contrôle SHA-256. |
-| `neurolatch_file_info` | Lecture — Build 30+. Retourne le chemin relatif et la taille en octets d'un fichier ordinaire. |
-| `neurolatch_directory_info` | Lecture - Build 35+. Compte les fichiers et répertoires visibles immédiats (256 entrées examinées maximum). path vide désigne la racine ; truncated signale des comptes partiels. |
-| `neurolatch_directory_tree` | Lecture - Build 35+. Arborescence relative et tailles des fichiers, sans lire leur contenu. depth : 1–8, défaut 3. Maximum 1024 entrées examinées, 256 résultats et 64 Kio de chemins. truncated indique une limite, incomplete une erreur de parcours. |
-| `neurolatch_search_files` | Lecture — Build 30+. Recherche récursive littérale des noms, sans distinction de casse. Limites : 2048 entrées, 128 résultats, profondeur 8, requête 256 octets. |
-| `neurolatch_search_content` | Lecture — Build 30+. Recherche littérale sensible à la casse dans les textes Unicode pris en charge (4 Mio/fichier). Budget 128 Mio, mêmes limites de parcours ; truncated indique un parcours interrompu. |
-| `neurolatch_copy_file` | Écriture — Build 30+. Copie les octets exacts d'un fichier texte après SHA-256, sans conversion ni écrasement. |
-| `neurolatch_transfer_info` | Gestionnaire de transferts  — Build 44 — Taille et SHA-256 intégral. |
-| `neurolatch_transfer_read` | Gestionnaire de transferts  — Build 44 — Lecture Base64 et SHA-256 par bloc. |
-| `neurolatch_transfer_write` | Gestionnaire de transferts  — Build 44 — Écriture par bloc vérifié. |
-| `neurolatch_transfer_status` | Gestionnaire de transferts  — Build 44 — Position de reprise sur disque. |
-| `neurolatch_transfer_finish` | Gestionnaire de transferts  — Build 44 — Vérification et publication exclusive. |
-| `neurolatch_transfer_abort` | Gestionnaire de transferts  — Build 44 — Annulation du fichier temporaire. |
-| `neurolatch_transfer_benchmark` | Gestionnaire de transferts  — Build 44 — Sonde synthétique et suggestion de taille. |
+| `neurolatch_add_ini_key` | Insert a new key in an existing section, no overwrite, original SHA-256 required. Empty section means root. |
+| `neurolatch_append_csv_row` | Append a JSON array of literal strings matching existing column count, original SHA-256 required. No formula evaluation. |
+| `neurolatch_append_file_text` | Append exactly supplied text, no implicit newline. Require original SHA-256; preserve encoding and BOM, atomic replacement; metadata replaced. |
+| `neurolatch_append_json_element` | Append strict JSON text to an existing array identified by JSON Pointer; require original SHA-256. Preserve existing values and encoding. |
+| `neurolatch_append_jsonl_record` | Append one strict JSON value on one physical line. Original SHA-256 required; preserve existing encoding. |
+| `neurolatch_apply_csv_edits` | Apply up to 32 CSV edits in one confirmed conditional write, preserving encoding. All operations must succeed. |
+| `neurolatch_apply_directory_sync` | Recompute the preview plan SHA-256, prevalidate sources, then publish missing files exclusively. No overwrite or deletion. Not atomic across files; reports interrupted progress. |
+| `neurolatch_apply_json_edits` | Apply up to 32 replace or remove operations in one conditional file replacement. Optional exact expected text; all operations must succeed. Confirmation required. |
+| `neurolatch_apply_jsonl_edits` | Apply up to 32 JSON Lines record edits in a single confirmed conditional write. All operations must succeed. |
+| `neurolatch_batch_file_info` | Return metadata for 1 to 16 distinct explicit relative paths. No file contents. All paths must be accessible. |
+| `neurolatch_batch_read_files` | Read 1 to 16 distinct relative text files, at most 64 KiB aggregate original bytes and decoded UTF-8 bytes. Entire call fails if any file is inaccessible or over budget. |
+| `neurolatch_capabilities` | Return available transport and feature flags without accessing personal data. |
+| `neurolatch_compare_directories` | Compare relative names, types and sizes in two bounded directory trees. Partial results never claim equality; equal metadata does not prove equal contents. |
+| `neurolatch_compare_directory_contents` | Compare complete bounded visible inventories by relative name and exact content hash. Page equal and different entries; no immutable snapshot. |
+| `neurolatch_compare_files` | Compare exact bytes of two ordinary files up to 4 MiB each; return hashes, sizes and first differing byte offset. Observations are not immutable snapshots. |
+| `neurolatch_compare_tar_members` | Compare two strict USTAR archives by member type and SHA-256 with pagination. No extraction. |
+| `neurolatch_compare_zip_members` | Compare two strict ZIP archives by member type and SHA-256 with pagination. No extraction. |
 | `neurolatch_continuity_add_task` | STDIO: --continuity-write / HTTP OAuth: explicit project write grant; project_id, expected_revision, description |
 | `neurolatch_continuity_context` | STDIO / HTTP OAuth: project_id, expected_revision?, offset?, limit?; explicit project read grant |
 | `neurolatch_continuity_recover` | STDIO: --continuity-write --continuity-recovery / HTTP OAuth: explicit project recovery grant; project_id, expected_revision, confirm=true |
 | `neurolatch_continuity_transition` | STDIO: --continuity-write / HTTP OAuth: explicit project write grant; project_id, expected_revision, task_id, next, result |
-| `neurolatch_transfer_checkpoint_abort` | path, total_bytes, expected_sha256 |
-| `neurolatch_transfer_checkpoint_status` | path, total_bytes, expected_sha256 |
-| `neurolatch_transfer_job_cancel` | HTTP: job_id |
-| `neurolatch_transfer_job_pause` | HTTP: job_id |
-| `neurolatch_transfer_job_resume` | HTTP: job_id |
-| `neurolatch_transfer_job_status` | HTTP: job_id |
-| `neurolatch_transfer_jobs` | HTTP: {} |
+| `neurolatch_copy_binary_file` | Copy ordinary file bytes up to 32 MiB with full original SHA-256. Exclusive publication, no overwrite, no metadata restoration; requires filesystem hard links. |
+| `neurolatch_copy_file` | Copy exact original text bytes with SHA-256 verification; never overwrite. |
+| `neurolatch_count_file_occurrences` | Count nonoverlapping case-sensitive literal occurrences and matching lines, with original SHA-256. No text returned. |
+| `neurolatch_cpu_info` | Return available parallelism as seen by the engine; not physical cores or utilization. Requires explicit local STDIO system consent. |
+| `neurolatch_create_binary_file` | Create an ordinary binary file from Base64 up to 1 MiB, verify its full SHA-256, publish exclusively without overwrite. Filesystem hard links required. |
+| `neurolatch_create_directory` | Create one relative directory; parents must already exist. |
+| `neurolatch_create_directory_manifest` | Generate a sorted SHA-256 manifest of up to 32 visible files, requiring a complete bounded scan. No writes. Not an atomic snapshot. |
+| `neurolatch_create_file` | Create a new relative UTF-8 text file, up to 4 MiB. Never overwrites an existing file. |
+| `neurolatch_create_tar` | Create an uncompressed strict USTAR from 1 to 16 explicitly named ordinary files and their original SHA-256; ASCII relative member names, 32 MiB aggregate input. Validate complete output; exclusive publication, no overwrite, no source metadata. |
+| `neurolatch_create_zip` | Create a strict deflated ZIP from 1 to 16 explicitly named ordinary files and their original SHA-256; ASCII relative member names, 32 MiB aggregate input. Validate complete output; exclusive publication, no overwrite, no source metadata. |
+| `neurolatch_delete_binary_file` | Permanently delete one ordinary file up to 32 MiB after matching full SHA-256. No directory deletion; no isolation from external processes. |
+| `neurolatch_delete_file` | Permanently delete a relative text file only if its original byte SHA-256 matches read. Reuse the returned encoding. No directory deletion. |
+| `neurolatch_directory_fingerprint` | Hash sorted visible regular file paths, sizes, content digests and directory paths. Refuse incomplete or truncated scan. Excludes unsafe names, links and inaccessible-by-policy entries; not an atomic snapshot. |
+| `neurolatch_directory_hashes` | Bounded visible tree with SHA-256 for ordinary files; 4 MiB per file, 16 MiB aggregate read budget. Partial if any expected hash cannot be obtained. Not an immutable snapshot. |
+| `neurolatch_directory_info` | Count visible immediate files and directories without reading contents. Relative path; empty path means root. At most 256 entries examined; truncated counts are partial. |
+| `neurolatch_directory_summary` | Summarize visible tree by extension, count and size. Bounded traversal; partial flag; metadata only. |
+| `neurolatch_directory_tree` | List relative directory and file paths with file byte sizes, without reading contents. Depth 1-8 (default 3), at most 1024 examined and 256 returned entries, 64 KiB path budget. Truncated or incomplete results are flagged. |
+| `neurolatch_edit_file_fragments` | Apply 1 to 16 unique nonoverlapping original fragments in a single file replacement. Require original SHA-256; total fragment bytes at most 256 KiB; preserve encoding and BOM. No partial edits; metadata replaced. |
+| `neurolatch_extract_tar_member` | Extract one ordinary member of a validated USTAR archive after matching its entire SHA-256. Destination is explicit and relative, existing parent required, never overwrite. No archive permissions or metadata restored. Exclusive publication requires filesystem hard links; no partial destination is exposed. |
+| `neurolatch_extract_zip_member` | Validate the complete strict ZIP archive and match its SHA-256, then create one ordinary file at an explicit relative destination. Existing parent required, never overwrite; no metadata restoration. Exclusive publication requires filesystem hard links; no partial destination is exposed. |
+| `neurolatch_file_info` | Return size and relative path of an ordinary file. |
+| `neurolatch_find_duplicates` | Group same-size ordinary files with equal SHA-256. Bounded tree and byte budget, 4 MiB per file; partial results flagged. No deletion. |
+| `neurolatch_find_file_lines` | Find literal case-sensitive text in one file. Return at most 128 numbered lines and 64 KiB text, SHA-256 and truncation flag. |
+| `neurolatch_glob_files` | Case-sensitive filename-only wildcard matching, * and ?; no path patterns or regex. Bounded tree, up to 128 matches. |
+| `neurolatch_hash_file_range` | Hash a strict byte range of an ordinary file up to 32 MiB. Require full original SHA-256. No returned bytes. |
+| `neurolatch_insert_csv_row` | Insert a JSON array of literal strings before an existing row. Preserve unrelated bytes, width and encoding; original SHA-256 required. |
+| `neurolatch_insert_json_member` | Insert a new key into an existing object identified by JSON Pointer. Strict JSON text, no duplicate key, original SHA-256 required; preserve existing values. |
+| `neurolatch_insert_jsonl_record` | Insert one strict JSON value before an existing zero-based record, preserving other lines and encoding. Original SHA-256 required. |
+| `neurolatch_inspect_tar` | Inspect a strict uncompressed USTAR subset: 64 MiB archive, 32 MiB per member, 256 entries, ASCII safe relative names, ordinary files and directories only. Returns archive SHA-256, names, types and sizes. ZIP, links, extensions and compressed archives are unsupported. |
+| `neurolatch_inspect_zip` | Validate a strict ZIP subset: Stored or Deflate, 64 MiB compressed archive and total decoded bytes, 32 MiB per member, 256 entries, safe ASCII relative names, no links, extensions, encryption or data descriptors. Verifies all member CRCs and returns archive SHA-256, names and sizes. |
+| `neurolatch_list_directory_page` | Sorted visible names and types, up to 64 per page. Directory scan limited to 4096 entries and 1 MiB of names; exceeding either limit is an error. Nonzero offsets require expected_snapshot_sha256 from the preceding listing. Hash covers names/types only. |
+| `neurolatch_list_files` | List a relative directory; an empty path lists the workspace root. |
+| `neurolatch_list_ini_keys` | List up to 64 keys in source order without values. Require original SHA-256. Literal INI subset. |
+| `neurolatch_list_json_children` | Page children in source order without their values, with escaped pointers and value types. Require original SHA-256. Up to 64 entries per page. |
+| `neurolatch_list_jsonl_records` | Read metadata only, up to 64 records, zero-based offset and original SHA-256 required. |
+| `neurolatch_memory_info` | Return aggregate total and available memory bytes. Available may be null; Linux counters are not cgroup quotas. Requires explicit local STDIO system consent. |
+| `neurolatch_move_file` | Windows only. Move or rename a text file without changing its bytes after checking original SHA-256. Reuse the returned encoding. No destination overwrite; parents must exist. |
+| `neurolatch_patch_binary_file` | Replace an existing byte range without changing file length (file up to 32 MiB, patch up to 1 MiB). Require full original and patch SHA-256. One conditional replacement; metadata replaced. |
+| `neurolatch_ping` | Return the running gateway version and build without accessing personal data. |
+| `neurolatch_plan_directory_sync` | Read-only classification of visible differences by name, type, size and SHA-256; no writes, deletes or automatic execution. Incomplete scan returns no operations. Hidden or excluded entries are not represented; revalidate before any later action. |
+| `neurolatch_prepend_file_text` | Prepend exactly supplied text, no implicit newline. Require original SHA-256; preserve encoding and BOM, atomic replacement; metadata replaced. |
+| `neurolatch_preview_csv_edits` | Preview up to 32 literal CSV cell or row edits without writing. Original SHA-256 required; zero-based indices refer to the current in-memory table. |
+| `neurolatch_preview_directory_sync` | Preview up to 32 missing-file copies between distinct existing directories. Conflicts and missing directories block the plan. No overwrite or deletion. |
+| `neurolatch_preview_json_edits` | Simulate up to 32 replace or remove operations on one snapshot with optional exact expected text. Return resulting SHA-256 without writing. |
+| `neurolatch_preview_jsonl_edits` | Preview up to 32 JSON Lines record edits without writing. Original SHA-256 required; zero-based record indices are sequential. |
+| `neurolatch_process_cancel` | Cancel only the engine child owned by this connection; cannot target a system PID. Retains captured output until explicit forget. |
+| `neurolatch_process_cancel_all` | Cancel all running children owned by this connection only. Explicit confirmation required. Report individual failures; retain output. |
+| `neurolatch_process_check` | Run only the current NeuroLatch engine with its fixed version argument. Requires explicit local STDIO consent. No external program, shell or user-supplied command. |
+| `neurolatch_process_forget` | Remove a completed session and its retained output. Refuse running sessions or unfinished capture. No filesystem changes. |
+| `neurolatch_process_forget_completed` | Forget only owned completed sessions with finished captures. Explicit confirmation required; preserve running sessions. |
+| `neurolatch_process_list` | Return only this STDIO connection's session metadata, without output or system PIDs. Up to eight retained sessions. |
+| `neurolatch_process_output` | Read a bounded byte range of stdout or stderr of an owned process; Base64 bytes preserve exact output. No input or interaction with external processes. |
+| `neurolatch_process_profile_info` | Return metadata and remaining launch budget for one authorized fixed profile. No command line or filesystem paths. |
+| `neurolatch_process_profile_verify` | Check an authorized fixed profile without launching it. Windows external programs require separate local consent; verify pinned executable bytes. No paths or arguments returned. |
+| `neurolatch_process_profiles` | List locally approved profiles and resource bounds. No caller-supplied command, path, PID, environment or shell interpretation. |
+| `neurolatch_process_start` | Start a fixed locally approved profile; return an opaque owned session ID. System profiles and Windows external programs require separate local consent. No client command, arguments, or shell interpretation. |
+| `neurolatch_process_status` | Return state, exit code, capture status and output sizes of one owned session. No output contents. |
+| `neurolatch_process_wait` | Wait up to 1000 ms for an owned process and capture completion; return metadata, never arbitrary PID or output contents. |
+| `neurolatch_read_csv_cell` | Read one literal cell at zero-based row and column, original SHA-256 required. |
+| `neurolatch_read_csv_column` | Read literal cells in one zero-based column, with bounded pagination and original SHA-256. |
+| `neurolatch_read_csv_rows` | Read up to 64 rows starting at zero-based offset, original SHA-256 required. Bounded response; no header assumed. |
+| `neurolatch_read_file` | Read relative text (4 MiB on disk) with encoding and SHA-256 of original bytes. Unicode BOMs are detected; specify windows-1252 explicitly for legacy text. |
+| `neurolatch_read_file_lines` | Read up to 200 physical lines, with original line terminators, 64 KiB text budget, nextLine and full original SHA-256. Start line is one-based. |
+| `neurolatch_read_file_range` | Read up to 16777216 raw bytes (use smaller chunks, e.g. 16384, with context-limited clients) from a relative ordinary file at a byte offset, with Base64 and chunk SHA-256. Not a full-file hash or immutable snapshot; chunks may split text encoding units. |
+| `neurolatch_read_ini_value` | Read literal trimmed value, with case-sensitive section and key selection, original SHA-256 required. Empty section means root. |
+| `neurolatch_read_json_pointer` | Read exact original JSON value text via RFC 6901 pointer, including numeric lexemes. Require original SHA-256. Maximum 64 KiB response value. |
+| `neurolatch_read_json_pointers` | Read up to 32 exact values from one original SHA-256 snapshot. json_text is an array of objects containing pointer. |
+| `neurolatch_read_jsonl_pointer` | Read an exact JSON value at an RFC 6901 pointer within a record. Original SHA-256 required. |
+| `neurolatch_read_jsonl_record` | Read exact JSON value text at a zero-based record index, preserving numeric lexemes. Original SHA-256 required. |
+| `neurolatch_read_tar_member_range` | Validate entire USTAR and original archive SHA-256, then read an explicit ordinary member range as Base64, at most 1 MiB. No disk extraction. |
+| `neurolatch_read_zip_member_range` | Validate entire ZIP and original archive SHA-256, then read an explicit ordinary member range as Base64, at most 1 MiB. No disk extraction. |
+| `neurolatch_remove_csv_row` | Remove one zero-based row, preserve other records; require original SHA-256 and confirmation. Cannot remove final row. |
+| `neurolatch_remove_empty_directory` | Remove only an explicitly confirmed ordinary empty directory, never root, links, or directories containing hidden entries. No recursive deletion. |
+| `neurolatch_remove_ini_key` | Remove one existing assignment line, preserve unrelated bytes. Original SHA-256 and confirmation required. |
+| `neurolatch_remove_json_pointer` | Remove one existing object member or array element with necessary comma, preserve unrelated values and original encoding. Root removal forbidden. Require original SHA-256 and confirmation. |
+| `neurolatch_remove_jsonl_pointer` | Remove an existing object member or array element from one JSON Lines record. Root removal forbidden. Original SHA-256 and confirmation required. |
+| `neurolatch_remove_jsonl_record` | Remove one confirmed zero-based record; preserve other lines. Original SHA-256 required; cannot remove final record. |
+| `neurolatch_replace_all_file_text` | Replace nonoverlapping literal matches only if original SHA-256 and expected occurrence count (1 to 4096) both match. Preserve encoding and BOM; metadata replaced. |
+| `neurolatch_replace_csv_cell` | Replace one literal cell while preserving unrelated bytes and original encoding. Original SHA-256 required. |
+| `neurolatch_replace_csv_row` | Replace a complete existing row with a JSON array of literal strings. Preserve row terminator, width and encoding; original SHA-256 required. |
+| `neurolatch_replace_file` | Replace text only if original byte SHA-256 matches read. Optional old_text selects one exact, unique fragment; otherwise content is the entire document. Preserves encoding and BOM; reuse the returned encoding. Outside the fragment, line endings stay unchanged. Up to 4 MiB on disk. Replaces file metadata. |
+| `neurolatch_replace_file_lines` | Replace 1 to 200 complete physical lines, including their terminators, with exact supplied text. Require original SHA-256; preserve encoding and BOM; metadata replaced. |
+| `neurolatch_replace_ini_value` | Replace existing literal value, keep unrelated bytes and encoding. Original SHA-256 required. No interpolation. |
+| `neurolatch_replace_json_pointer` | Replace an existing JSON value with strict JSON text, preserving unrelated original text and encoding. Require original SHA-256. Replacement up to 256 KiB. |
+| `neurolatch_replace_jsonl_pointer` | Replace an existing value in one zero-based JSON Lines record via RFC 6901, without reformatting other text. Original SHA-256 required. |
+| `neurolatch_replace_jsonl_record` | Replace one record value without reformatting other lines. Original SHA-256 required. New value must fit one physical line. |
+| `neurolatch_search_binary_pattern` | Search overlapping binary matches in an ordinary file up to 32 MiB. Pattern Base64 up to 256 bytes. Require full original SHA-256. Up to 128 offsets with continuation. |
+| `neurolatch_search_content` | Literal case-sensitive text search in supported Unicode files up to 4 MiB; bounded recursive traversal. |
+| `neurolatch_search_csv_rows` | Find zero-based row indices with an exact literal match in one column, with bounded pagination and original SHA-256. |
+| `neurolatch_search_file_regex` | Bounded Rust regex, line-local matching without line endings; up to 128 complete matching lines and 64 KiB of text. SHA-256 and encoding returned. |
+| `neurolatch_search_files` | Literal case-insensitive name search; bounded recursive traversal. |
+| `neurolatch_search_workspace_regex` | Bounded Rust regex across visible files, 16 MiB aggregate read budget, 4 MiB per file, 128 matches and 64 KiB response text/path budget. Unsupported text or incomplete traversal flagged partial. |
+| `neurolatch_system_info` | Return the engine OS family, process architecture and pointer width. Does not identify the machine. Requires explicit local STDIO system consent. |
+| `neurolatch_tar_member_hashes` | Validate a strict uncompressed USTAR archive and return member names, sizes, types and SHA-256; directories have null hashes. |
+| `neurolatch_text_encoding_info` | Validate supported text encoding and exact round trip, report BOM and newline counts without content. No automatic Windows-1252 detection. |
+| `neurolatch_text_stats` | Count physical LF/CRLF lines, words, Unicode characters and original bytes; return encoding and SHA-256. No file contents returned. |
+| `neurolatch_transfer_abort` | Discard only the hidden staging file bound to destination, total_bytes and expected_sha256; never deletes final destination. |
+| `neurolatch_transfer_benchmark` | Generate random synthetic Base64 and SHA-256 without accessing files, up to the configured block limit. Start at 64 KiB, verify received bytes, double on success and halve on failure. A successful probe is not proof of a client maximum. |
+| `neurolatch_transfer_checkpoint_abort` | Explicitly discard only the native HTTPS checkpoint identified by relative destination, total_bytes and complete expected_sha256. Never deletes a published destination or ordinary block-transfer staging. Does not cancel a running job; busy storage is refused. |
+| `neurolatch_transfer_checkpoint_status` | Inspect only the native HTTPS checkpoint identified by relative destination, total_bytes and complete expected_sha256. Requires writable workspace and exact identity. Reports existence and byte offset, not content, URL or global history. Checkpoints are shared within the same authorized directory. |
+| `neurolatch_transfer_finish` | Verify exact size and streaming SHA-256 then publish using exclusive hard link; existing destination is refused. Requires filesystem hard-link support. |
+| `neurolatch_transfer_info` | Stream SHA-256 and size of an ordinary relative file, maximum 512 MiB. Verify downloaded bytes against this hash. |
+| `neurolatch_transfer_job_cancel` | Cancel an owned queued or active job cooperatively. Already published files are not removed. |
+| `neurolatch_transfer_job_pause` | Request cooperative pause of an owned job. A strong ETag and remaining pause budget are required. |
+| `neurolatch_transfer_job_resume` | Resume an acknowledged paused owned job without extending its original deadline. |
+| `neurolatch_transfer_job_status` | Inspect progress and terminal status of one job owned by this temporary client grant. |
+| `neurolatch_transfer_jobs` | List only jobs bound to this temporary client grant. No global or restored history. Requires a writable scoped HTTP grant. |
+| `neurolatch_transfer_read` | Read Base64 with chunk SHA-256 and next offset, 64 KiB default, 1 MiB maximum; file maximum 512 MiB. Client adapts block size and verifies final hash. |
+| `neurolatch_transfer_status` | Return persisted staging length for this destination, total_bytes and expected_sha256. Resume at nextOffset. No data returned. |
+| `neurolatch_transfer_write` | Append verified Base64 at exact next offset to a hidden staging file. Bind destination, total_bytes and expected_sha256 on every call. Maximum 1 MiB per chunk and 512 MiB total. Never overwrite final destination. |
+| `neurolatch_uptime_info` | Return aggregate seconds since OS boot, not an absolute boot timestamp. Requires explicit local STDIO system consent. |
+| `neurolatch_validate_csv` | Validate a rectangular comma-separated table with quoted cells, escaped quotes, CRLF or LF records and no implicit header or formula execution. |
+| `neurolatch_validate_ini` | Validate a strict literal INI subset: ASCII identifiers, equals separator, whole-line comments, no duplicate keys or sections ignoring ASCII case, no interpolation. Return metadata and hash. |
+| `neurolatch_validate_json` | Validate strict JSON, reject duplicate decoded keys, excessive nesting and unsupported numeric range. Return metadata and exact source SHA-256 without document content. |
+| `neurolatch_validate_jsonl` | Validate one strict JSON value per physical line, rejecting duplicate keys, blank records and excessive nesting. Return counts and SHA-256. |
+| `neurolatch_verify_directory_fingerprint` | Recompute the bounded visible directory fingerprint and compare with expected SHA-256. Refuse partial scans. No mutation; not an atomic snapshot. |
+| `neurolatch_verify_directory_manifest` | Compare an explicit manifest of up to 32 files with the complete visible scan; report missing, added and modified files. No writes. |
+| `neurolatch_verify_files` | Verify up to 32 explicit path and expected_sha256 pairs in a bounded JSON manifest. No file contents returned. |
+| `neurolatch_verify_json_values` | Verify up to 32 pointer and expected pairs against exact JSON text. No write; original SHA-256 required. |
+| `neurolatch_verify_tar_members` | Validate a strict USTAR and its full SHA-256, compare up to 16 explicit member hashes. Missing or different members are reported. No extraction. |
+| `neurolatch_verify_zip_members` | Validate a strict ZIP and its full SHA-256, compare up to 16 explicit member hashes. Missing or different members are reported. No extraction. |
+| `neurolatch_zip_member_hashes` | Validate a strict ZIP archive and return all member names, sizes, types and SHA-256 of decoded files; directories have null hashes. Bounded by existing ZIP limits. |
 
 Moteur local : fichiers jusqu’à 512 Mio, bloc initial 64 Kio, bloc maximal 1 Mio, adaptation par le client, reprise sur disque et SHA-256 obligatoire. Les sept outils sont inclus dans le Build 44 local Windows. Windows HTTP/STDIO : transfert complet de 512 Mio dans chaque sens sur chaque transport, redémarrage à 256 Mio, SHA-256 conforme ; 151,17 s en STDIO et 167,38 s en HTTP (Debug). Build 44 Release (Windows x64) : 512 Mio écrits puis relus, reprise à 256 Mio et SHA-256 conforme, 37,94 s en STDIO et 56,08 s en HTTP. ChatGPT (Build 42 privé) : 256 Kio de texte et 64 Kio binaires par bloc vérifiés, pas un plafond universel. Claude, Codex, Gemini, Cursor et Copilot : tests réels en attente. Quota temporaire partagé : 1 Gio et 64 transferts par espace de travail.
 
@@ -523,8 +627,8 @@ initialize négocie la version ; notifications/initialized ne reçoit pas de ré
 
 ## Démarrage rapide
 
-1. [**Télécharger pour Windows x64**](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v0.1.49-build.50/MCP-NeuroLatch-0.1.49%2Bbuild.50-windows-x64-portable.zip)
-2. [Notes de version et sommes SHA-256](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/tag/v0.1.49-build.50)
+1. [**Télécharger pour Windows x64**](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v0.1.74-build.75/MCP-NeuroLatch-0.1.74%2Bbuild.75-windows-x64-portable.zip)
+2. [Notes de version et sommes SHA-256](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/tag/v0.1.74-build.75)
 3. Télécharge le ZIP portable, vérifie son SHA-256, extrais-le, lance Start NeuroLatch.cmd puis sélectionne un espace autorisé. Garde l’accès aux fichiers désactivé tant qu’il n’est pas nécessaire.
 
 ```text
