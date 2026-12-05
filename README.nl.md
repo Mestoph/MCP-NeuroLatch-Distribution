@@ -37,13 +37,28 @@ MCP-NeuroLatch is een onafhankelijk persoonlijk project dat ik met passie in mij
 <!-- project-status:start -->
 ## Projectstatus en volgende versie
 
-Build 75 (0.1.74): openbare draagbare Windows x64-release. Verbeterd beheer en gereedschapsbeheer; optionele lokale statistieken zonder verplichte telemetrie.
+Build 75 (0.1.74): Windows x64 portable en 14 Linux-distributies openbaar beschikbaar. Verbeterd beheer en optionele lokale statistieken zonder verplichte telemetrie.
 
-Build 75: 17 lokale pakketten geverifieerd, waarvan 14 Linux-pakketten onder WSL of QEMU uitgevoerd. Alleen Windows x64 portable is openbaar. Installers niet ondertekend; native Windows ARM64 nog te kwalificeren. Officiële Auto Update uitgeschakeld.
+26 lokale pakketten geverifieerd. Alle 14 Linux-pakketten draaiden onder WSL of QEMU; alle negen DEB- en RPM-varianten doorstonden installatie, upgrade en verwijdering met APT of DNF. ARM-tests zijn geëmuleerd; desktoptests zonder grafische omgeving. Windows ARM64, Windows-installers blijven privé. Officiële Auto Update uitgeschakeld.
 
 Geschiedenis: beschikbaarheidsmeldingen van oudere builds gelden voor dat moment, niet voor de huidige release.
 
 <!-- project-status:end -->
+
+<!-- linux-build75:start -->
+## Linux-downloads
+
+Controleer SHA-256. RPM: glibc 2.39 minimaal. Debian 13 en Fedora 45 getest; pakketten niet ondertekend. Portable desktop vereist GTK3, een D-Bus-sessie en een StatusNotifierItem-host.
+
+| Architecture | Engine | Desktop |
+| --- | --- | --- |
+| x64 (amd64) | [DEB](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v0.1.74-build.75/MCP-NeuroLatch-0.1.74%2Bbuild.75-linux-amd64-engine.deb) · [RPM](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v0.1.74-build.75/MCP-NeuroLatch-0.1.74%2Bbuild.75-linux-x86_64-engine.rpm) · [TAR.GZ](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v0.1.74-build.75/MCP-NeuroLatch-0.1.74%2Bbuild.75-linux-amd64-engine-portable.tar.gz) | [DEB](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v0.1.74-build.75/MCP-NeuroLatch-0.1.74%2Bbuild.75-linux-amd64-desktop.deb) · [RPM](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v0.1.74-build.75/MCP-NeuroLatch-0.1.74%2Bbuild.75-linux-x86_64-desktop.rpm) · [TAR.GZ](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v0.1.74-build.75/MCP-NeuroLatch-0.1.74%2Bbuild.75-linux-amd64-desktop-portable.tar.gz) |
+| ARM64 (aarch64) | [DEB](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v0.1.74-build.75/MCP-NeuroLatch-0.1.74%2Bbuild.75-linux-arm64-engine.deb) · [RPM](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v0.1.74-build.75/MCP-NeuroLatch-0.1.74%2Bbuild.75-linux-aarch64-engine.rpm) · [TAR.GZ](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v0.1.74-build.75/MCP-NeuroLatch-0.1.74%2Bbuild.75-linux-arm64-engine-portable.tar.gz) | [DEB](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v0.1.74-build.75/MCP-NeuroLatch-0.1.74%2Bbuild.75-linux-arm64-desktop.deb) · [RPM](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v0.1.74-build.75/MCP-NeuroLatch-0.1.74%2Bbuild.75-linux-aarch64-desktop.rpm) · [TAR.GZ](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v0.1.74-build.75/MCP-NeuroLatch-0.1.74%2Bbuild.75-linux-arm64-desktop-portable.tar.gz) |
+| Raspberry Pi ARMv7 (armhf) | [DEB](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v0.1.74-build.75/MCP-NeuroLatch-0.1.74%2Bbuild.75-linux-armhf-engine.deb) · [TAR.GZ](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v0.1.74-build.75/MCP-NeuroLatch-0.1.74%2Bbuild.75-linux-armhf-engine-portable.tar.gz) | — |
+
+[SHA-256 (Linux)](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v0.1.74-build.75/SHA256SUMS-LINUX.txt) · [JSON](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v0.1.74-build.75/linux-distributions.json)
+
+<!-- linux-build75:end -->
 
 <!-- development-73:start -->
 ## Ontwikkeling - Build 73 (niet verspreid)
