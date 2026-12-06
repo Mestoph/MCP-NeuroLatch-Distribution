@@ -38,13 +38,15 @@ MCP-NeuroLatch est un projet personnel indépendant, développé par passion dur
 
 ## État du projet et prochaine version
 
-Build 79 (1.0.0): Première version stable de MCP-NeuroLatch : passerelle MCP locale, gratuite, sans abonnement ni quota artificiel. 15 distributions qualifiées : Windows x64 portable, Linux x64 et ARM64 (moteur et Desktop, DEB/RPM/TAR.GZ), Raspberry Pi ARMv7 (moteur DEB/TAR.GZ). Les neuf variantes DEB/RPM ont réussi les cycles d'installation, migration depuis le Build 78 et désinstallation. Les deux moteurs x64 ont réussi les transferts de 512 Mio dans chaque sens avec reprise et SHA-256. Vérification des mises à jour uniquement sur demande. Windows ARM64, installateurs Windows restent en développement. Tests ARM sous QEMU, Desktop ARM sans affichage natif ; RPM : glibc 2.39 minimum. Paquets non signés, SHA-256 pour l'intégrité, pas de certification de modèles distants. Trois avertissements de maintenance de dépendances Linux, aucune vulnérabilité connue dans l'audit du 6 décembre 2026.
+Build 79 (1.0.0): Première version stable de MCP-NeuroLatch : passerelle MCP locale, gratuite, sans abonnement ni quota artificiel. 17 distributions qualifiées : Windows x64 (ZIP, MSI, EXE), Linux x64 et ARM64 (moteur et Desktop, DEB/RPM/TAR.GZ), Raspberry Pi ARMv7 (moteur DEB/TAR.GZ). Les neuf variantes DEB/RPM ont réussi les cycles d'installation, migration depuis le Build 78 et désinstallation. Les deux moteurs x64 ont réussi les transferts de 512 Mio dans chaque sens avec reprise et SHA-256. Vérification des mises à jour uniquement sur demande. Windows ARM64 restent en développement. Tests ARM sous QEMU, Desktop ARM sans affichage natif ; RPM : glibc 2.39 minimum. Paquets non signés, SHA-256 pour l'intégrité, pas de certification de modèles distants. Trois avertissements de maintenance de dépendances Linux, aucune vulnérabilité connue dans l'audit du 6 décembre 2026. Les installateurs MSI et EXE x64 ont réussi les essais silencieux dans Windows Sandbox : installation du Build 78, migration vers 79, refus de rétrogradation et désinstallation avec conservation des données. Ils ne sont pas signés.
 
-Périmètre de publication : Windows x64 portable et 14 distributions Linux. Les 14 paquets Linux ont été exécutés sous WSL ou QEMU ; les neuf variantes DEB/RPM ont passé leurs cycles d’installation, mise à niveau et désinstallation sous Debian 13 ou Fedora 45. Les essais ARM sont émulés et les contrôles Desktop ARM sont sans affichage natif. Windows ARM64, les installateurs Windows restent privés. Les paquets ne sont pas signés ; les RPM nécessitent glibc 2.39 ou ultérieur. Les sommes SHA-256 vérifient l’intégrité, pas une signature numérique.
+Périmètre de publication : Windows x64 (ZIP, MSI, EXE) et 14 distributions Linux. Les 14 paquets Linux ont été exécutés sous WSL ou QEMU ; les neuf variantes DEB/RPM ont passé leurs cycles d’installation, mise à niveau et désinstallation sous Debian 13 ou Fedora 45. Les essais ARM sont émulés et les contrôles Desktop ARM sont sans affichage natif. Windows ARM64 restent privés. Les paquets ne sont pas signés ; les RPM nécessitent glibc 2.39 ou ultérieur. Les sommes SHA-256 vérifient l’intégrité, pas une signature numérique. Les installateurs MSI et EXE x64 ont réussi les essais silencieux dans Windows Sandbox : installation du Build 78, migration vers 79, refus de rétrogradation et désinstallation avec conservation des données. Ils ne sont pas signés.
 
 Historique : les indications de disponibilité des anciens builds décrivent leur état à l’époque, pas la version actuelle.
 
 <!-- project-status:end -->
+
+Windows x64: [EXE](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.0-build.79/MCP-NeuroLatch-1.0.0%2Bbuild.79-windows-x64-setup.exe) · [MSI](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.0-build.79/MCP-NeuroLatch-1.0.0%2Bbuild.79-windows-x64.msi) · [SHA-256](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.0-build.79/SHA256SUMS-WINDOWS-INSTALLERS.txt) · [Sources et licence WiX (MS-RL)](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.0-build.79/MCP-NeuroLatch-1.0.0%2Bbuild.79-windows-x64-wix-source-companion.zip)
 
 <!-- linux-build75:start -->
 
@@ -134,7 +136,7 @@ Mesures sur Windows x64, Build 77, sans outils désactivés manuellement. HTTP l
 | Linux x64 | Moteur et bureau : DEB, RPM, TAR.GZ — publiés ; tests WSL |
 | Linux ARM64 | Moteur et bureau : DEB, RPM, TAR.GZ — publiés ; tests QEMU, bureau sans affichage natif |
 | Raspberry Pi ARMv7 | Moteur : DEB et TAR.GZ — publiés ; tests QEMU |
-| Windows x64 (MSI / EXE) | Compilés ; installation/désinstallation native à qualifier — non publiés |
+| Windows x64 (MSI / EXE) | Publiés ; cycles MSI/EXE vérifiés dans Windows Sandbox x64 |
 | Windows ARM64 (ZIP / MSI / EXE) | Compilés ; exécution native à qualifier — non publiés |
 
 

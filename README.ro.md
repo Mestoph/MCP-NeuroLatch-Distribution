@@ -38,13 +38,15 @@ MCP-NeuroLatch este un proiect personal independent, dezvoltat cu pasiune în ti
 
 ## Starea proiectului și versiunea următoare
 
-Build 79 (1.0.0): Prima versiune stabilă a MCP-NeuroLatch: gateway MCP local și gratuit, fără abonament sau cote artificiale. 15 distribuții calificate: Windows x64 portabil, Linux x64 și ARM64 (motor și Desktop, DEB/RPM/TAR.GZ), Raspberry Pi ARMv7 (motor DEB/TAR.GZ). Toate cele nouă variante DEB/RPM au trecut instalarea, actualizarea de la Build 78 și dezinstalarea. Ambele motoare x64 au trecut transferuri de 512 MiB în ambele direcții cu reluare și verificare SHA-256. Verificarea actualizărilor numai la cerere. Windows ARM64, instalatoarele Windows rămân în dezvoltare. ARM testat cu QEMU, Desktop ARM fără interfață grafică; RPM necesită glibc 2.39 sau mai nouă. Pachete nesemnate, SHA-256 pentru integritate, fără certificarea modelelor la distanță. Trei avertismente de întreținere a dependențelor Linux, nicio vulnerabilitate cunoscută la auditul din 6 decembrie 2026.
+Build 79 (1.0.0): Prima versiune stabilă a MCP-NeuroLatch: gateway MCP local și gratuit, fără abonament sau cote artificiale. 17 distribuții calificate: Windows x64 (ZIP, MSI, EXE), Linux x64 și ARM64 (motor și Desktop, DEB/RPM/TAR.GZ), Raspberry Pi ARMv7 (motor DEB/TAR.GZ). Toate cele nouă variante DEB/RPM au trecut instalarea, actualizarea de la Build 78 și dezinstalarea. Ambele motoare x64 au trecut transferuri de 512 MiB în ambele direcții cu reluare și verificare SHA-256. Verificarea actualizărilor numai la cerere. Windows ARM64 rămân în dezvoltare. ARM testat cu QEMU, Desktop ARM fără interfață grafică; RPM necesită glibc 2.39 sau mai nouă. Pachete nesemnate, SHA-256 pentru integritate, fără certificarea modelelor la distanță. Trei avertismente de întreținere a dependențelor Linux, nicio vulnerabilitate cunoscută la auditul din 6 decembrie 2026. Instalatoarele MSI și EXE x64 au trecut testele silențioase în Windows Sandbox: instalarea Build 78, actualizarea la 79, refuzul revenirii la versiunea veche și dezinstalarea cu păstrarea datelor utilizatorului. Nu sunt semnate.
 
-Publicare: Windows x64 portabil și 14 distribuții Linux. Toate cele 14 pachete Linux au rulat în WSL sau QEMU; cele nouă variante DEB/RPM au trecut instalarea, actualizarea și dezinstalarea în Debian 13 sau Fedora 45. Testele ARM au fost emulate, iar verificările Desktop ARM au fost fără interfață grafică. Windows ARM64, instalatoarele Windows rămân private. Pachetele nu sunt semnate; RPM necesită glibc 2.39 sau o versiune ulterioară. SHA-256 verifică integritatea, nu o semnătură digitală.
+Publicare: Windows x64 (ZIP, MSI, EXE) și 14 distribuții Linux. Toate cele 14 pachete Linux au rulat în WSL sau QEMU; cele nouă variante DEB/RPM au trecut instalarea, actualizarea și dezinstalarea în Debian 13 sau Fedora 45. Testele ARM au fost emulate, iar verificările Desktop ARM au fost fără interfață grafică. Windows ARM64 rămân private. Pachetele nu sunt semnate; RPM necesită glibc 2.39 sau o versiune ulterioară. SHA-256 verifică integritatea, nu o semnătură digitală. Instalatoarele MSI și EXE x64 au trecut testele silențioase în Windows Sandbox: instalarea Build 78, actualizarea la 79, refuzul revenirii la versiunea veche și dezinstalarea cu păstrarea datelor utilizatorului. Nu sunt semnate.
 
 Istoric: disponibilitatea build-urilor anterioare descrie starea lor de atunci, nu versiunea curentă.
 
 <!-- project-status:end -->
+
+Windows x64: [EXE](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.0-build.79/MCP-NeuroLatch-1.0.0%2Bbuild.79-windows-x64-setup.exe) · [MSI](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.0-build.79/MCP-NeuroLatch-1.0.0%2Bbuild.79-windows-x64.msi) · [SHA-256](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.0-build.79/SHA256SUMS-WINDOWS-INSTALLERS.txt) · [Surse și licență WiX (MS-RL)](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.0-build.79/MCP-NeuroLatch-1.0.0%2Bbuild.79-windows-x64-wix-source-companion.zip)
 
 <!-- linux-build75:start -->
 
@@ -134,7 +136,7 @@ Măsurat pe Windows x64, Build 77, fără instrumente dezactivate manual. HTTP l
 | Linux x64 | Motor și desktop: DEB, RPM, TAR.GZ — publicate; teste WSL |
 | Linux ARM64 | Motor și desktop: DEB, RPM, TAR.GZ — publicate; teste QEMU, desktop fără interfață grafică |
 | Raspberry Pi ARMv7 | Motor: DEB și TAR.GZ — publicate; teste QEMU |
-| Windows x64 (MSI / EXE) | Compilate; instalarea/dezinstalarea nativă de verificat — nepublicate |
+| Windows x64 (MSI / EXE) | Publicate; ciclul MSI/EXE verificat în Windows Sandbox x64 |
 | Windows ARM64 (ZIP / MSI / EXE) | Compilate; execuția nativă de verificat — nepublicate |
 
 

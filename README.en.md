@@ -38,13 +38,15 @@ MCP-NeuroLatch is an independent personal project developed with passion in my s
 
 ## Project status and next release
 
-Build 79 (1.0.0): First stable release of MCP-NeuroLatch: local-first, free MCP gateway, no subscription or artificial quota. 15 qualified distributions: Windows x64 portable, Linux x64 and ARM64 (engine and Desktop, DEB/RPM/TAR.GZ), Raspberry Pi ARMv7 (engine DEB/TAR.GZ). All nine DEB/RPM variants passed installation, upgrade from Build 78 and removal. Both x64 engines passed 512 MiB transfers in each direction with resume and SHA-256 verification. Update checks are manual only. Windows ARM64, Windows installers remain in development. ARM tested under QEMU, ARM Desktop headless; RPM requires glibc 2.39 or later. Unsigned packages, SHA-256 for integrity, no remote-model certification. Three Linux dependency maintenance warnings, zero known vulnerabilities in the December 6, 2026 audit.
+Build 79 (1.0.0): First stable release of MCP-NeuroLatch: local-first, free MCP gateway, no subscription or artificial quota. 17 qualified distributions: Windows x64 (ZIP, MSI, EXE), Linux x64 and ARM64 (engine and Desktop, DEB/RPM/TAR.GZ), Raspberry Pi ARMv7 (engine DEB/TAR.GZ). All nine DEB/RPM variants passed installation, upgrade from Build 78 and removal. Both x64 engines passed 512 MiB transfers in each direction with resume and SHA-256 verification. Update checks are manual only. Windows ARM64 remain in development. ARM tested under QEMU, ARM Desktop headless; RPM requires glibc 2.39 or later. Unsigned packages, SHA-256 for integrity, no remote-model certification. Three Linux dependency maintenance warnings, zero known vulnerabilities in the December 6, 2026 audit. The x64 MSI and EXE installers passed quiet-mode lifecycle tests in Windows Sandbox: Build 78 installation, upgrade to 79, downgrade rejection and removal preserving user data. They are unsigned.
 
-Published release scope: Windows x64 portable and 14 Linux distributions. All 14 Linux packages ran under WSL or QEMU; all nine DEB/RPM variants passed installation, upgrade and removal under Debian 13 or Fedora 45. ARM tests were emulated and ARM desktop checks were headless. Windows ARM64, Windows installers remain private. Packages are unsigned; RPM requires glibc 2.39 or later. SHA-256 checks integrity, not a digital signature.
+Published release scope: Windows x64 (ZIP, MSI, EXE) and 14 Linux distributions. All 14 Linux packages ran under WSL or QEMU; all nine DEB/RPM variants passed installation, upgrade and removal under Debian 13 or Fedora 45. ARM tests were emulated and ARM desktop checks were headless. Windows ARM64 remain private. Packages are unsigned; RPM requires glibc 2.39 or later. SHA-256 checks integrity, not a digital signature. The x64 MSI and EXE installers passed quiet-mode lifecycle tests in Windows Sandbox: Build 78 installation, upgrade to 79, downgrade rejection and removal preserving user data. They are unsigned.
 
 History: availability statements for older builds describe their status at the time, not the current release.
 
 <!-- project-status:end -->
+
+Windows x64: [EXE](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.0-build.79/MCP-NeuroLatch-1.0.0%2Bbuild.79-windows-x64-setup.exe) · [MSI](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.0-build.79/MCP-NeuroLatch-1.0.0%2Bbuild.79-windows-x64.msi) · [SHA-256](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.0-build.79/SHA256SUMS-WINDOWS-INSTALLERS.txt) · [WiX source and license (MS-RL)](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.0-build.79/MCP-NeuroLatch-1.0.0%2Bbuild.79-windows-x64-wix-source-companion.zip)
 
 <!-- linux-build75:start -->
 
@@ -134,7 +136,7 @@ Measured on Windows x64, Build 77, with no manually disabled tools. Local token-
 | Linux x64 | Engine and desktop: DEB, RPM, TAR.GZ — published; WSL tests |
 | Linux ARM64 | Engine and desktop: DEB, RPM, TAR.GZ — published; QEMU tests, headless desktop |
 | Raspberry Pi ARMv7 | Engine: DEB and TAR.GZ — published; QEMU tests |
-| Windows x64 (MSI / EXE) | Built; native installation/removal pending — unpublished |
+| Windows x64 (MSI / EXE) | Published; MSI/EXE lifecycle tested in Windows Sandbox x64 |
 | Windows ARM64 (ZIP / MSI / EXE) | Built; native runtime pending — unpublished |
 
 

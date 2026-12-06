@@ -38,13 +38,15 @@ MCP-NeuroLatch to niezależny projekt osobisty rozwijany z pasją w wolnym czasi
 
 ## Stan projektu i następna wersja
 
-Build 79 (1.0.0): Pierwsza stabilna wersja MCP-NeuroLatch: lokalna, bezpłatna brama MCP, bez abonamentu i sztucznych limitów. 15 zakwalifikowanych dystrybucji: Windows x64 przenośny, Linux x64 i ARM64 (silnik i Desktop, DEB/RPM/TAR.GZ), Raspberry Pi ARMv7 (silnik DEB/TAR.GZ). Wszystkie dziewięć wariantów DEB/RPM przeszło instalację, aktualizację z Build 78 i odinstalowanie. Oba silniki x64 przeszły transfery 512 MiB w obu kierunkach ze wznowieniem i kontrolą SHA-256. Sprawdzanie aktualizacji tylko na żądanie. Windows ARM64, instalatory Windows pozostają w rozwoju. ARM testowano pod QEMU, Desktop ARM bez środowiska graficznego; RPM wymaga glibc 2.39 lub nowszej. Pakiety niepodpisane, SHA-256 do kontroli integralności, bez certyfikacji modeli zdalnych. Trzy ostrzeżenia dotyczące utrzymania zależności Linux, brak znanych luk w audycie z 6 grudnia 2026.
+Build 79 (1.0.0): Pierwsza stabilna wersja MCP-NeuroLatch: lokalna, bezpłatna brama MCP, bez abonamentu i sztucznych limitów. 17 zakwalifikowanych dystrybucji: Windows x64 (ZIP, MSI, EXE), Linux x64 i ARM64 (silnik i Desktop, DEB/RPM/TAR.GZ), Raspberry Pi ARMv7 (silnik DEB/TAR.GZ). Wszystkie dziewięć wariantów DEB/RPM przeszło instalację, aktualizację z Build 78 i odinstalowanie. Oba silniki x64 przeszły transfery 512 MiB w obu kierunkach ze wznowieniem i kontrolą SHA-256. Sprawdzanie aktualizacji tylko na żądanie. Windows ARM64 pozostają w rozwoju. ARM testowano pod QEMU, Desktop ARM bez środowiska graficznego; RPM wymaga glibc 2.39 lub nowszej. Pakiety niepodpisane, SHA-256 do kontroli integralności, bez certyfikacji modeli zdalnych. Trzy ostrzeżenia dotyczące utrzymania zależności Linux, brak znanych luk w audycie z 6 grudnia 2026. Instalatory MSI i EXE x64 przeszły testy w trybie cichym w Windows Sandbox: instalację Build 78, aktualizację do 79, odrzucenie obniżenia wersji i odinstalowanie z zachowaniem danych użytkownika. Nie są podpisane.
 
-Zakres publikacji: przenośny Windows x64 i 14 dystrybucji Linux. Wszystkie 14 pakietów Linux uruchomiono w WSL lub QEMU; dziewięć wariantów DEB/RPM przeszło instalację, aktualizację i odinstalowanie w Debian 13 lub Fedora 45. Testy ARM były emulowane, a testy Desktop ARM wykonano bez interfejsu graficznego. Windows ARM64, instalatory Windows pozostają prywatne. Pakiety nie są podpisane; RPM wymaga glibc 2.39 lub nowszej. SHA-256 sprawdza integralność, nie podpis cyfrowy.
+Zakres publikacji: Windows x64 (ZIP, MSI, EXE) i 14 dystrybucji Linux. Wszystkie 14 pakietów Linux uruchomiono w WSL lub QEMU; dziewięć wariantów DEB/RPM przeszło instalację, aktualizację i odinstalowanie w Debian 13 lub Fedora 45. Testy ARM były emulowane, a testy Desktop ARM wykonano bez interfejsu graficznego. Windows ARM64 pozostają prywatne. Pakiety nie są podpisane; RPM wymaga glibc 2.39 lub nowszej. SHA-256 sprawdza integralność, nie podpis cyfrowy. Instalatory MSI i EXE x64 przeszły testy w trybie cichym w Windows Sandbox: instalację Build 78, aktualizację do 79, odrzucenie obniżenia wersji i odinstalowanie z zachowaniem danych użytkownika. Nie są podpisane.
 
 Historia: informacje o dostępności starszych buildów dotyczą ich ówczesnego stanu, nie aktualnej wersji.
 
 <!-- project-status:end -->
+
+Windows x64: [EXE](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.0-build.79/MCP-NeuroLatch-1.0.0%2Bbuild.79-windows-x64-setup.exe) · [MSI](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.0-build.79/MCP-NeuroLatch-1.0.0%2Bbuild.79-windows-x64.msi) · [SHA-256](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.0-build.79/SHA256SUMS-WINDOWS-INSTALLERS.txt) · [Kod źródłowy i licencja WiX (MS-RL)](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.0-build.79/MCP-NeuroLatch-1.0.0%2Bbuild.79-windows-x64-wix-source-companion.zip)
 
 <!-- linux-build75:start -->
 
@@ -134,7 +136,7 @@ Pomiar na Windows x64, Build 77, bez ręcznie wyłączonych narzędzi. Lokalne H
 | Linux x64 | Silnik i pulpit: DEB, RPM, TAR.GZ — opublikowane; testy WSL |
 | Linux ARM64 | Silnik i pulpit: DEB, RPM, TAR.GZ — opublikowane; testy QEMU, pulpit bez interfejsu graficznego |
 | Raspberry Pi ARMv7 | Silnik: DEB i TAR.GZ — opublikowane; testy QEMU |
-| Windows x64 (MSI / EXE) | Skompilowane; natywna instalacja i odinstalowanie do sprawdzenia — nieopublikowane |
+| Windows x64 (MSI / EXE) | Opublikowane; cykl MSI/EXE sprawdzony w Windows Sandbox x64 |
 | Windows ARM64 (ZIP / MSI / EXE) | Skompilowane; natywne uruchomienie do sprawdzenia — nieopublikowane |
 
 
