@@ -679,7 +679,7 @@ Kwalificatiedoelen, geen gecertificeerde clients. Integratie hangt af van client
 | Alibaba | [Qwen Code](https://qwenlm.github.io/qwen-code-docs/en/users/features/mcp/) | STDIO / HTTP / SSE | MCP gedocumenteerd · test volgt | Geen clienttest |
 | Mistral AI | [Vibe / Le Chat](https://docs.mistral.ai/vibe/code/cli/mcp-servers) | MCP | MCP gedocumenteerd · test volgt | Geen clienttest |
 | Microsoft / GitHub | [VS Code / Copilot](https://code.visualstudio.com/docs/agent-customization/mcp-servers) | STDIO / HTTP | MCP gedocumenteerd · test volgt | Geen clienttest |
-| OpenCode | [OpenCode](https://opencode.ai/docs/mcp-servers/) | STDIO / HTTP | MCP gedocumenteerd · test volgt | Geen clienttest |
+| OpenCode | [OpenCode](https://opencode.ai/docs/mcp-servers/) | STDIO / HTTP | Verbinding en ontdekking getest — Build 77 | OpenCode 2.4.5 onder WSL Linux x64: STDIO 2/70/117 tools afhankelijk van toestemming; lokale HTTP 2 tools. Automatisch, modern en historisch protocol; blijvende STDIO-configuratie getest. Modelgestuurde aanroepen en OAuth niet getest. |
 | Cursor | [Cursor](https://cursor.com/docs/mcp) | MCP | MCP gedocumenteerd · test volgt | Geen clienttest |
 | Windsurf | Windsurf | — | Doel · kwalificatie volgt | Geen clienttest |
 | Cline | Cline | — | Doel · kwalificatie volgt | Geen clienttest |
@@ -694,7 +694,7 @@ Kwalificatiedoelen, geen gecertificeerde clients. Integratie hangt af van client
 | Open WebUI | [Open WebUI](https://docs.openwebui.com/features/extensibility/mcp/) | Streamable HTTP | MCP gedocumenteerd · test volgt | Geen clienttest |
 | Overige | MCP-clients | — | Doel · kwalificatie volgt | Geen clienttest |
 
-De transporten komen uit clientdocumentatie en garanderen geen NeuroLatch-compatibiliteit of certificering. Windows x64 Build 44 lokaal getest via STDIO en HTTP: 28 standaardtools, 33 met extra STDIO-toestemming; 512 MiB lezen en schrijven, hervatten en SHA-256 getest. Clientlimieten moeten nog worden gemeten.
+De matrix onderscheidt echte tests van gedocumenteerde transporten. De eerdere Build 42-tests zijn historisch. Build 77 is getest met officiële MCP-SDK’s via STDIO en HTTP; limieten en functies per client moeten nog worden gekwalificeerd. Geen resultaat is een leverancierscertificering.
 
 
 ### Beoogde modulecatalogus

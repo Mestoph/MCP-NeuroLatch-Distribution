@@ -630,7 +630,7 @@ Obiettivi di qualifica, non client certificati. L’integrazione dipende da vers
 | Alibaba | [Qwen Code](https://qwenlm.github.io/qwen-code-docs/en/users/features/mcp/) | STDIO / HTTP / SSE | MCP documentato · test da fare | Nessun test del client |
 | Mistral AI | [Vibe / Le Chat](https://docs.mistral.ai/vibe/code/cli/mcp-servers) | MCP | MCP documentato · test da fare | Nessun test del client |
 | Microsoft / GitHub | [VS Code / Copilot](https://code.visualstudio.com/docs/agent-customization/mcp-servers) | STDIO / HTTP | MCP documentato · test da fare | Nessun test del client |
-| OpenCode | [OpenCode](https://opencode.ai/docs/mcp-servers/) | STDIO / HTTP | MCP documentato · test da fare | Nessun test del client |
+| OpenCode | [OpenCode](https://opencode.ai/docs/mcp-servers/) | STDIO / HTTP | Connessione e rilevamento testati — Build 77 | OpenCode 2.4.5 su WSL Linux x64: STDIO 2/70/117 strumenti secondo il consenso; HTTP locale 2 strumenti. Protocolli automatico, moderno e storico; configurazione STDIO persistente testata. Chiamate tramite modello IA e OAuth non testati. |
 | Cursor | [Cursor](https://cursor.com/docs/mcp) | MCP | MCP documentato · test da fare | Nessun test del client |
 | Windsurf | Windsurf | — | Obiettivo · qualifica da fare | Nessun test del client |
 | Cline | Cline | — | Obiettivo · qualifica da fare | Nessun test del client |
@@ -645,7 +645,7 @@ Obiettivi di qualifica, non client certificati. L’integrazione dipende da vers
 | Open WebUI | [Open WebUI](https://docs.openwebui.com/features/extensibility/mcp/) | Streamable HTTP | MCP documentato · test da fare | Nessun test del client |
 | Altri | Client MCP | — | Obiettivo · qualifica da fare | Nessun test del client |
 
-I trasporti provengono dalla documentazione dei client e non garantiscono compatibilità o certificazione NeuroLatch. Windows x64 Build 44 testato localmente via STDIO e HTTP: 28 strumenti standard, 33 con consensi STDIO aggiuntivi; lettura e scrittura di 512 MiB, ripresa e SHA-256 verificati. Limiti dei client da misurare.
+La matrice distingue i test reali dai trasporti documentati. I test precedenti del Build 42 sono storici. Build 77 è stato testato con SDK MCP ufficiali via STDIO e HTTP; limiti e funzioni dei singoli client restano da qualificare. Nessun risultato costituisce certificazione del fornitore.
 
 
 ### Catalogo moduli previsto

@@ -679,7 +679,7 @@ Obiective de calificare, nu clienți certificați. Integrarea depinde de versiun
 | Alibaba | [Qwen Code](https://qwenlm.github.io/qwen-code-docs/en/users/features/mcp/) | STDIO / HTTP / SSE | MCP documentat · teste în așteptare | Fără test de client |
 | Mistral AI | [Vibe / Le Chat](https://docs.mistral.ai/vibe/code/cli/mcp-servers) | MCP | MCP documentat · teste în așteptare | Fără test de client |
 | Microsoft / GitHub | [VS Code / Copilot](https://code.visualstudio.com/docs/agent-customization/mcp-servers) | STDIO / HTTP | MCP documentat · teste în așteptare | Fără test de client |
-| OpenCode | [OpenCode](https://opencode.ai/docs/mcp-servers/) | STDIO / HTTP | MCP documentat · teste în așteptare | Fără test de client |
+| OpenCode | [OpenCode](https://opencode.ai/docs/mcp-servers/) | STDIO / HTTP | Conectare și descoperire testate — Build 77 | OpenCode 2.4.5 în WSL Linux x64: STDIO 2/70/117 instrumente după acord; HTTP local 2 instrumente. Protocoale automat, modern și istoric; configurație STDIO persistentă testată. Apeluri prin model IA și OAuth netestate. |
 | Cursor | [Cursor](https://cursor.com/docs/mcp) | MCP | MCP documentat · teste în așteptare | Fără test de client |
 | Windsurf | Windsurf | — | Țintă · calificare în așteptare | Fără test de client |
 | Cline | Cline | — | Țintă · calificare în așteptare | Fără test de client |
@@ -694,7 +694,7 @@ Obiective de calificare, nu clienți certificați. Integrarea depinde de versiun
 | Open WebUI | [Open WebUI](https://docs.openwebui.com/features/extensibility/mcp/) | Streamable HTTP | MCP documentat · teste în așteptare | Fără test de client |
 | Alții | Clienți MCP | — | Țintă · calificare în așteptare | Fără test de client |
 
-Transporturile provin din documentația clienților și nu garantează compatibilitatea sau certificarea NeuroLatch. Windows x64 Build 44 testat local prin STDIO și HTTP: 28 instrumente standard, 33 cu acorduri STDIO suplimentare; citire și scriere de 512 MiB, reluare și SHA-256 verificate. Limitele clienților trebuie măsurate.
+Matricea distinge testele reale de transporturile documentate. Testele Build 42 anterioare sunt istorice. Build 77 a fost testat cu SDK-uri MCP oficiale prin STDIO și HTTP; limitele și funcțiile fiecărui client trebuie calificate. Niciun rezultat nu reprezintă certificare din partea furnizorului.
 
 
 ### Catalog de module vizat

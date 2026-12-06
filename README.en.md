@@ -679,7 +679,7 @@ Qualification targets, not a list of certified clients. Integration depends on c
 | Alibaba | [Qwen Code](https://qwenlm.github.io/qwen-code-docs/en/users/features/mcp/) | STDIO / HTTP / SSE | MCP documented · tests pending | No client test |
 | Mistral AI | [Vibe / Le Chat](https://docs.mistral.ai/vibe/code/cli/mcp-servers) | MCP | MCP documented · tests pending | No client test |
 | Microsoft / GitHub | [VS Code / Copilot](https://code.visualstudio.com/docs/agent-customization/mcp-servers) | STDIO / HTTP | MCP documented · tests pending | No client test |
-| OpenCode | [OpenCode](https://opencode.ai/docs/mcp-servers/) | STDIO / HTTP | MCP documented · tests pending | No client test |
+| OpenCode | [OpenCode](https://opencode.ai/docs/mcp-servers/) | STDIO / HTTP | Connection and discovery tested — Build 77 | OpenCode 2.4.5 under WSL Linux x64: STDIO 2/70/117 tools depending on consent; local HTTP 2 tools. Auto, modern and legacy protocols; persistent STDIO configuration tested. Model-driven calls and OAuth not tested. |
 | Cursor | [Cursor](https://cursor.com/docs/mcp) | MCP | MCP documented · tests pending | No client test |
 | Windsurf | Windsurf | — | Target · qualification pending | No client test |
 | Cline | Cline | — | Target · qualification pending | No client test |
@@ -694,7 +694,7 @@ Qualification targets, not a list of certified clients. Integration depends on c
 | Open WebUI | [Open WebUI](https://docs.openwebui.com/features/extensibility/mcp/) | Streamable HTTP | MCP documented · tests pending | No client test |
 | Other | MCP hosts | — | Target · qualification pending | No client test |
 
-Listed transports come from client documentation and do not guarantee NeuroLatch compatibility or certification. The Windows x64 Build 44 engine was tested locally over STDIO and HTTP: 28 standard tools, 33 with additional STDIO consents; 512 MiB file reads and writes, resume and SHA-256 verified. Per-client limits remain to be measured.
+The matrix distinguishes real tests from documented transports. Earlier Build 42 tests are historical. Build 77 has been tested with official MCP SDKs over STDIO and HTTP; each client’s limits and features still require qualification. No result constitutes vendor certification.
 
 
 ### Target module catalogue

@@ -679,7 +679,7 @@ Cele kwalifikacji, nie certyfikowani klienci. Integracja zależy od wersji, tran
 | Alibaba | [Qwen Code](https://qwenlm.github.io/qwen-code-docs/en/users/features/mcp/) | STDIO / HTTP / SSE | MCP udokumentowany · testy oczekują | Brak testu klienta |
 | Mistral AI | [Vibe / Le Chat](https://docs.mistral.ai/vibe/code/cli/mcp-servers) | MCP | MCP udokumentowany · testy oczekują | Brak testu klienta |
 | Microsoft / GitHub | [VS Code / Copilot](https://code.visualstudio.com/docs/agent-customization/mcp-servers) | STDIO / HTTP | MCP udokumentowany · testy oczekują | Brak testu klienta |
-| OpenCode | [OpenCode](https://opencode.ai/docs/mcp-servers/) | STDIO / HTTP | MCP udokumentowany · testy oczekują | Brak testu klienta |
+| OpenCode | [OpenCode](https://opencode.ai/docs/mcp-servers/) | STDIO / HTTP | Połączenie i wykrywanie przetestowane — Build 77 | OpenCode 2.4.5 w WSL Linux x64: STDIO 2/70/117 narzędzi zależnie od zgody; lokalne HTTP 2 narzędzia. Protokoły automatyczny, nowoczesny i historyczny; trwała konfiguracja STDIO przetestowana. Wywołania przez model AI i OAuth nieprzetestowane. |
 | Cursor | [Cursor](https://cursor.com/docs/mcp) | MCP | MCP udokumentowany · testy oczekują | Brak testu klienta |
 | Windsurf | Windsurf | — | Cel · kwalifikacja oczekuje | Brak testu klienta |
 | Cline | Cline | — | Cel · kwalifikacja oczekuje | Brak testu klienta |
@@ -694,7 +694,7 @@ Cele kwalifikacji, nie certyfikowani klienci. Integracja zależy od wersji, tran
 | Open WebUI | [Open WebUI](https://docs.openwebui.com/features/extensibility/mcp/) | Streamable HTTP | MCP udokumentowany · testy oczekują | Brak testu klienta |
 | Inni | Klienci MCP | — | Cel · kwalifikacja oczekuje | Brak testu klienta |
 
-Transporty pochodzą z dokumentacji klientów i nie gwarantują zgodności ani certyfikacji NeuroLatch. Windows x64 Build 44 testowany lokalnie przez STDIO i HTTP: 28 standardowych narzędzi, 33 z dodatkowymi zgodami STDIO; odczyt i zapis 512 MiB, wznawianie i SHA-256 sprawdzone. Limity klientów wymagają pomiaru.
+Macierz rozróżnia rzeczywiste testy od udokumentowanych transportów. Wcześniejsze testy Build 42 są historyczne. Build 77 przetestowano z oficjalnymi SDK MCP przez STDIO i HTTP; limity i funkcje poszczególnych klientów wymagają kwalifikacji. Żaden wynik nie stanowi certyfikacji dostawcy.
 
 
 ### Docelowy katalog modułów

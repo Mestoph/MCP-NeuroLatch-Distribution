@@ -679,7 +679,7 @@ Objetivos de cualificación, no clientes certificados. La integración depende d
 | Alibaba | [Qwen Code](https://qwenlm.github.io/qwen-code-docs/en/users/features/mcp/) | STDIO / HTTP / SSE | MCP documentado · pruebas pendientes | Sin prueba del cliente |
 | Mistral AI | [Vibe / Le Chat](https://docs.mistral.ai/vibe/code/cli/mcp-servers) | MCP | MCP documentado · pruebas pendientes | Sin prueba del cliente |
 | Microsoft / GitHub | [VS Code / Copilot](https://code.visualstudio.com/docs/agent-customization/mcp-servers) | STDIO / HTTP | MCP documentado · pruebas pendientes | Sin prueba del cliente |
-| OpenCode | [OpenCode](https://opencode.ai/docs/mcp-servers/) | STDIO / HTTP | MCP documentado · pruebas pendientes | Sin prueba del cliente |
+| OpenCode | [OpenCode](https://opencode.ai/docs/mcp-servers/) | STDIO / HTTP | Conexión y descubrimiento probados — Build 77 | OpenCode 2.4.5 en WSL Linux x64: STDIO 2/70/117 herramientas según consentimiento; HTTP local 2 herramientas. Protocolos automático, moderno y antiguo; configuración STDIO persistente probada. Llamadas mediante modelo IA y OAuth no probadas. |
 | Cursor | [Cursor](https://cursor.com/docs/mcp) | MCP | MCP documentado · pruebas pendientes | Sin prueba del cliente |
 | Windsurf | Windsurf | — | Objetivo · cualificación pendiente | Sin prueba del cliente |
 | Cline | Cline | — | Objetivo · cualificación pendiente | Sin prueba del cliente |
@@ -694,7 +694,7 @@ Objetivos de cualificación, no clientes certificados. La integración depende d
 | Open WebUI | [Open WebUI](https://docs.openwebui.com/features/extensibility/mcp/) | Streamable HTTP | MCP documentado · pruebas pendientes | Sin prueba del cliente |
 | Otros | Clientes MCP | — | Objetivo · cualificación pendiente | Sin prueba del cliente |
 
-Los transportes proceden de la documentación de los clientes y no garantizan compatibilidad ni certificación de NeuroLatch. Windows x64 Build 44 probado localmente por STDIO y HTTP: 28 herramientas estándar, 33 con permisos STDIO adicionales; lectura y escritura de 512 MiB, reanudación y SHA-256 verificados. Falta medir los límites por cliente.
+La matriz distingue las pruebas reales de los transportes documentados. Las pruebas anteriores del Build 42 son históricas. Build 77 se ha probado con SDK MCP oficiales por STDIO y HTTP; los límites y funciones de cada cliente aún deben cualificarse. Ningún resultado constituye una certificación del proveedor.
 
 
 ### Catálogo objetivo de módulos

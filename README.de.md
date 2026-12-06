@@ -679,7 +679,7 @@ Qualifikationsziele, keine zertifizierten Clients. Integration hängt von Client
 | Alibaba | [Qwen Code](https://qwenlm.github.io/qwen-code-docs/en/users/features/mcp/) | STDIO / HTTP / SSE | MCP dokumentiert · Tests offen | Kein Clienttest |
 | Mistral AI | [Vibe / Le Chat](https://docs.mistral.ai/vibe/code/cli/mcp-servers) | MCP | MCP dokumentiert · Tests offen | Kein Clienttest |
 | Microsoft / GitHub | [VS Code / Copilot](https://code.visualstudio.com/docs/agent-customization/mcp-servers) | STDIO / HTTP | MCP dokumentiert · Tests offen | Kein Clienttest |
-| OpenCode | [OpenCode](https://opencode.ai/docs/mcp-servers/) | STDIO / HTTP | MCP dokumentiert · Tests offen | Kein Clienttest |
+| OpenCode | [OpenCode](https://opencode.ai/docs/mcp-servers/) | STDIO / HTTP | Verbindung und Erkennung getestet — Build 77 | OpenCode 2.4.5 unter WSL Linux x64: STDIO 2/70/117 Werkzeuge je nach Zustimmung; lokales HTTP 2 Werkzeuge. Automatisch, modern und historisch; dauerhafte STDIO-Konfiguration getestet. Modellgesteuerte Aufrufe und OAuth nicht getestet. |
 | Cursor | [Cursor](https://cursor.com/docs/mcp) | MCP | MCP dokumentiert · Tests offen | Kein Clienttest |
 | Windsurf | Windsurf | — | Ziel · Qualifikation offen | Kein Clienttest |
 | Cline | Cline | — | Ziel · Qualifikation offen | Kein Clienttest |
@@ -694,7 +694,7 @@ Qualifikationsziele, keine zertifizierten Clients. Integration hängt von Client
 | Open WebUI | [Open WebUI](https://docs.openwebui.com/features/extensibility/mcp/) | Streamable HTTP | MCP dokumentiert · Tests offen | Kein Clienttest |
 | Weitere | MCP-Clients | — | Ziel · Qualifikation offen | Kein Clienttest |
 
-Die Transporte stammen aus Client-Dokumentationen und garantieren weder NeuroLatch-Kompatibilität noch Zertifizierung. Windows x64 Build 44 lokal über STDIO und HTTP getestet: 28 Standardtools, 33 mit zusätzlichen STDIO-Freigaben; 512 MiB Lesen und Schreiben, Fortsetzung und SHA-256 geprüft. Clientgrenzen sind noch zu messen.
+Die Matrix unterscheidet reale Tests von dokumentierten Transporten. Frühere Build-42-Tests sind historisch. Build 77 wurde mit offiziellen MCP-SDKs über STDIO und HTTP getestet; Grenzen und Funktionen einzelner Clients sind noch zu qualifizieren. Kein Ergebnis ist eine Anbieterzertifizierung.
 
 
 ### Ziel-Modulkatalog
