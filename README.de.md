@@ -8,11 +8,11 @@
 
 Ein lokales MCP-Gateway in Rust, das KI-Assistenten mit einem kontrollierten Arbeitsbereich verbindet.
 
-**v0.1.77 · Build 78** &nbsp; | &nbsp; Rust · MCP · Local-first
+**v1.0.0 · Build 79** &nbsp; | &nbsp; Rust · MCP · Local-first
 
-[![Release](https://img.shields.io/badge/Build-78-9d2434?style=for-the-badge)](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/tag/v0.1.77-build.78)
-[![Windows x64](https://img.shields.io/badge/Windows-x64-454b55?style=for-the-badge)](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/tag/v0.1.77-build.78)
-[![SHA--256](https://img.shields.io/badge/SHA--256-verified-2b7351?style=for-the-badge)](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/tag/v0.1.77-build.78)
+[![Release](https://img.shields.io/badge/Build-79-9d2434?style=for-the-badge)](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/tag/v1.0.0-build.79)
+[![Windows x64](https://img.shields.io/badge/Windows-x64-454b55?style=for-the-badge)](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/tag/v1.0.0-build.79)
+[![SHA--256](https://img.shields.io/badge/SHA--256-verified-2b7351?style=for-the-badge)](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/tag/v1.0.0-build.79)
 
 [**Website**](https://mcp.mestoph.net/?lang=de) &nbsp; · &nbsp; [Dokumentation](https://mcp.mestoph.net/docs/?lang=de) &nbsp; · &nbsp; [MCP-Befehle und Werkzeuge](https://mcp.mestoph.net/docs/mcp-tools.php?lang=de) &nbsp; · &nbsp; [Roadmap](https://mcp.mestoph.net/docs/roadmap.php?lang=de) &nbsp; · &nbsp; [Werkzeugverwaltung](https://mcp.mestoph.net/docs/tools-manager.php?lang=de) &nbsp; · &nbsp; [Änderungen](https://mcp.mestoph.net/docs/changelog.php?lang=de) &nbsp; · &nbsp; [Sitemap](https://mcp.mestoph.net/sitemap.php?lang=de)
 
@@ -20,7 +20,7 @@ Ein lokales MCP-Gateway in Rust, das KI-Assistenten mit einem kontrollierten Arb
 
 **Offizielle Binärdistribution**
 
-[**⬇ Download für Windows x64**](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v0.1.77-build.78/MCP-NeuroLatch-0.1.77%2Bbuild.78-windows-x64-portable.zip) &nbsp; · &nbsp; [Versionshinweise und Prüfsummen](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/tag/v0.1.77-build.78)
+[**⬇ Download für Windows x64**](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.0-build.79/MCP-NeuroLatch-1.0.0%2Bbuild.79-windows-x64-portable.zip) &nbsp; · &nbsp; [Versionshinweise und Prüfsummen](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/tag/v1.0.0-build.79)
 
 <a href="https://ko-fi.com/mestoph"><img src="assets/kofi-de.png" width="220" alt="Ko-fi - MCP-NeuroLatch unterstützen"></a>
 
@@ -37,7 +37,7 @@ MCP-NeuroLatch ist ein unabhängiges persönliches Projekt, das ich mit Leidensc
 <!-- project-status:start -->
 ## Projektstatus und nächste Version
 
-Build 78 (0.1.77): Windows x64 portable und 14 Linux-Distributionen. Das native Schnellpanel ist kompakter und bietet Zugriff auf die manuelle Updateprüfung. Automatische Versionsprüfungen und Hintergrunddownloads werden nicht ausgelöst. Portable Einstellungen lassen sich exportieren, vorab prüfen und wiederherstellen, ohne Geheimnisse, Berechtigungen oder private Pfade zu ändern. Der STDIO-Assistent verlangt eine ausdrückliche Berechtigung für Dateiwerkzeuge. Der lokale STDIO-Konfigurationsgenerator bietet acht Formate, darunter Claude Code, Codex CLI (TOML), OpenCode 2.x, Gemini CLI und Qwen Code. Die Zustimmung zum Dateizugriff bleibt ausdrücklich, standardmäßig deaktiviert und wird nicht gespeichert.
+Build 79 (1.0.0): Erste stabile Version von MCP-NeuroLatch: lokales, kostenloses MCP-Gateway ohne Abonnement oder künstliche Kontingente. 15 qualifizierte Distributionen: Windows x64 Portable, Linux x64 und ARM64 (Engine und Desktop, DEB/RPM/TAR.GZ), Raspberry Pi ARMv7 (Engine DEB/TAR.GZ). Alle neun DEB/RPM-Varianten bestanden Installation, Upgrade von Build 78 und Deinstallation. Beide x64-Engines bestanden Transfers von 512 MiB in beide Richtungen mit Wiederaufnahme und SHA-256-Prüfung. Updates werden nur auf Anforderung geprüft. Windows ARM64, Windows-Installer bleiben in Entwicklung. ARM unter QEMU getestet, ARM-Desktop ohne grafische Oberfläche; RPM benötigt glibc 2.39 oder neuer. Unsignierte Pakete, SHA-256 zur Integritätsprüfung, keine Zertifizierung externer Modelle. Drei Wartungswarnungen für Linux-Abhängigkeiten, keine bekannten Schwachstellen im Audit vom 6. Dezember 2026.
 
 Veröffentlichungsumfang: Windows x64 Portable und 14 Linux-Distributionen. Alle 14 Linux-Pakete wurden unter WSL oder QEMU ausgeführt; alle neun DEB/RPM-Varianten bestanden Installation, Upgrade und Deinstallation unter Debian 13 oder Fedora 45. ARM-Tests wurden emuliert, ARM-Desktop-Tests ohne grafische Oberfläche durchgeführt. Windows ARM64, Windows-Installer bleiben privat. Die Pakete sind unsigniert; RPM benötigt glibc 2.39 oder neuer. SHA-256 prüft Integrität, keine digitale Signatur.
 
@@ -52,11 +52,11 @@ SHA-256 prüfen. RPM: mindestens glibc 2.39. Debian 13 und Fedora 45 getestet; P
 
 | Architecture | Engine | Desktop |
 | --- | --- | --- |
-| x64 (amd64) | [DEB](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v0.1.77-build.78/MCP-NeuroLatch-0.1.77%2Bbuild.78-linux-amd64-engine.deb) · [RPM](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v0.1.77-build.78/MCP-NeuroLatch-0.1.77%2Bbuild.78-linux-x86_64-engine.rpm) · [TAR.GZ](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v0.1.77-build.78/MCP-NeuroLatch-0.1.77%2Bbuild.78-linux-amd64-engine-portable.tar.gz) | [DEB](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v0.1.77-build.78/MCP-NeuroLatch-0.1.77%2Bbuild.78-linux-amd64-desktop.deb) · [RPM](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v0.1.77-build.78/MCP-NeuroLatch-0.1.77%2Bbuild.78-linux-x86_64-desktop.rpm) · [TAR.GZ](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v0.1.77-build.78/MCP-NeuroLatch-0.1.77%2Bbuild.78-linux-amd64-desktop-portable.tar.gz) |
-| ARM64 (aarch64) | [DEB](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v0.1.77-build.78/MCP-NeuroLatch-0.1.77%2Bbuild.78-linux-arm64-engine.deb) · [RPM](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v0.1.77-build.78/MCP-NeuroLatch-0.1.77%2Bbuild.78-linux-aarch64-engine.rpm) · [TAR.GZ](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v0.1.77-build.78/MCP-NeuroLatch-0.1.77%2Bbuild.78-linux-arm64-engine-portable.tar.gz) | [DEB](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v0.1.77-build.78/MCP-NeuroLatch-0.1.77%2Bbuild.78-linux-arm64-desktop.deb) · [RPM](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v0.1.77-build.78/MCP-NeuroLatch-0.1.77%2Bbuild.78-linux-aarch64-desktop.rpm) · [TAR.GZ](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v0.1.77-build.78/MCP-NeuroLatch-0.1.77%2Bbuild.78-linux-arm64-desktop-portable.tar.gz) |
-| Raspberry Pi ARMv7 (armhf) | [DEB](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v0.1.77-build.78/MCP-NeuroLatch-0.1.77%2Bbuild.78-linux-armhf-engine.deb) · [TAR.GZ](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v0.1.77-build.78/MCP-NeuroLatch-0.1.77%2Bbuild.78-linux-armhf-engine-portable.tar.gz) | — |
+| x64 (amd64) | [DEB](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.0-build.79/MCP-NeuroLatch-1.0.0%2Bbuild.79-linux-amd64-engine.deb) · [RPM](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.0-build.79/MCP-NeuroLatch-1.0.0%2Bbuild.79-linux-x86_64-engine.rpm) · [TAR.GZ](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.0-build.79/MCP-NeuroLatch-1.0.0%2Bbuild.79-linux-amd64-engine-portable.tar.gz) | [DEB](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.0-build.79/MCP-NeuroLatch-1.0.0%2Bbuild.79-linux-amd64-desktop.deb) · [RPM](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.0-build.79/MCP-NeuroLatch-1.0.0%2Bbuild.79-linux-x86_64-desktop.rpm) · [TAR.GZ](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.0-build.79/MCP-NeuroLatch-1.0.0%2Bbuild.79-linux-amd64-desktop-portable.tar.gz) |
+| ARM64 (aarch64) | [DEB](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.0-build.79/MCP-NeuroLatch-1.0.0%2Bbuild.79-linux-arm64-engine.deb) · [RPM](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.0-build.79/MCP-NeuroLatch-1.0.0%2Bbuild.79-linux-aarch64-engine.rpm) · [TAR.GZ](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.0-build.79/MCP-NeuroLatch-1.0.0%2Bbuild.79-linux-arm64-engine-portable.tar.gz) | [DEB](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.0-build.79/MCP-NeuroLatch-1.0.0%2Bbuild.79-linux-arm64-desktop.deb) · [RPM](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.0-build.79/MCP-NeuroLatch-1.0.0%2Bbuild.79-linux-aarch64-desktop.rpm) · [TAR.GZ](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.0-build.79/MCP-NeuroLatch-1.0.0%2Bbuild.79-linux-arm64-desktop-portable.tar.gz) |
+| Raspberry Pi ARMv7 (armhf) | [DEB](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.0-build.79/MCP-NeuroLatch-1.0.0%2Bbuild.79-linux-armhf-engine.deb) · [TAR.GZ](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.0-build.79/MCP-NeuroLatch-1.0.0%2Bbuild.79-linux-armhf-engine-portable.tar.gz) | — |
 
-[SHA-256 (Linux)](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v0.1.77-build.78/SHA256SUMS-LINUX.txt) · [JSON](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v0.1.77-build.78/linux-distributions.json)
+[SHA-256 (Linux)](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.0-build.79/SHA256SUMS-LINUX.txt) · [JSON](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.0-build.79/linux-distributions.json)
 
 <!-- linux-build75:end -->
 
@@ -643,8 +643,8 @@ initialize handelt die Version aus; notifications/initialized bleibt ohne Antwor
 
 ## Schnellstart
 
-1. [**Download für Windows x64**](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v0.1.77-build.78/MCP-NeuroLatch-0.1.77%2Bbuild.78-windows-x64-portable.zip)
-2. [Versionshinweise und Prüfsummen](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/tag/v0.1.77-build.78)
+1. [**Download für Windows x64**](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.0-build.79/MCP-NeuroLatch-1.0.0%2Bbuild.79-windows-x64-portable.zip)
+2. [Versionshinweise und Prüfsummen](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/tag/v1.0.0-build.79)
 3. Portable ZIP herunterladen, SHA-256 prüfen, entpacken, Start NeuroLatch.cmd starten und einen freigegebenen Arbeitsbereich wählen. Dateizugriff nur bei Bedarf aktivieren.
 
 ```text
