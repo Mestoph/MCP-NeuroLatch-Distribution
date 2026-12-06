@@ -543,12 +543,12 @@ Kwalificatiedoelen, geen gecertificeerde clients. Integratie hangt af van client
 | Anthropic | Claude Web | — | Doel · kwalificatie volgt | Geen clienttest |
 | Google | [Gemini CLI](https://geminicli.com/docs/tools/mcp-server/) | STDIO / HTTP / SSE | Gesimuleerde diagnoseaanroep — Build 77 | Gemini CLI 0.72.0, WSL Linux x64: drie STDIO-sessies, twee diagnosetools en echte ping via een gesimuleerde lokale provider. Bestandsaanroepen, HTTP, OAuth en extern model niet gekwalificeerd. |
 | Google | Gemini API / Gemini app | — | Doel · kwalificatie volgt | Geen clienttest |
-| xAI | [Grok / API](https://docs.x.ai/developers/tools/remote-mcp) | Remote MCP | MCP gedocumenteerd · test volgt | Geen clienttest |
+| xAI | [Grok / API](https://docs.grok.com/developers/tools/remote-mcp) | Remote MCP | MCP gedocumenteerd · test volgt | Geen clienttest |
 | Alibaba | [Qwen Code](https://qwenlm.github.io/qwen-code-docs/en/users/features/mcp/) | STDIO / HTTP / SSE | Gesimuleerde diagnoseaanroep — Build 77 | Qwen Code 0.29.4, WSL Linux x64: drie STDIO-sessies, twee diagnosetools en echte ping via een gesimuleerde lokale provider; geweigerd zonder expliciete toestemming. Bestandsaanroepen, HTTP, OAuth en extern model niet gekwalificeerd. |
 | Mistral AI | [Vibe / Le Chat](https://docs.mistral.ai/vibe/code/cli/mcp-servers) | MCP | MCP gedocumenteerd · test volgt | Geen clienttest |
 | Microsoft / GitHub | [VS Code / Copilot](https://code.visualstudio.com/docs/agent-customization/mcp-servers) | STDIO / HTTP | MCP gedocumenteerd · test volgt | Geen clienttest |
 | OpenCode | [OpenCode](https://opencode.ai/docs/mcp-servers/) | STDIO / HTTP | Gesimuleerde diagnoseaanroep — Build 77 | OpenCode 2.4.5, WSL Linux x64: STDIO 2/70/117 tools, lokale HTTP 2; automatisch, modern en historisch protocol, blijvende STDIO-configuratie. Echte ping via gesimuleerde lokale provider; OAuth en extern model niet gekwalificeerd. |
-| Cursor | [Cursor](https://cursor.com/docs/mcp) | MCP | MCP gedocumenteerd · test volgt | Geen clienttest |
+| Grok Build | [Grok Build (Cursor)](https://docs.grok.com/build/agents-window/mcp) | MCP | MCP gedocumenteerd · test volgt | Geen clienttest |
 | Windsurf | Windsurf | — | Doel · kwalificatie volgt | Geen clienttest |
 | Cline | Cline | — | Doel · kwalificatie volgt | Geen clienttest |
 | Roo Code | Roo Code | — | Doel · kwalificatie volgt | Geen clienttest |
@@ -562,7 +562,7 @@ Kwalificatiedoelen, geen gecertificeerde clients. Integratie hangt af van client
 | Open WebUI | [Open WebUI](https://docs.openwebui.com/features/extensibility/mcp/) | Streamable HTTP | MCP gedocumenteerd · test volgt | Geen clienttest |
 | Overige | MCP-clients | — | Doel · kwalificatie volgt | Geen clienttest |
 
-De matrix onderscheidt echte tests van gedocumenteerde transporten. De eerdere Build 42-tests zijn historisch. Build 77 is getest met officiële MCP-SDK’s via STDIO en HTTP; limieten en functies per client moeten nog worden gekwalificeerd. Geen resultaat is een leverancierscertificering.
+De matrix onderscheidt echte tests van gedocumenteerde transporten. Clienttests van Builds 42 en 77 zijn historisch. Build 79 slaagde voor enginetests met officiële MCP-SDK’s via STDIO en HTTP. Grok Build (voorheen Cursor) is gedocumenteerd, maar de huidige versie is niet getest. Geen resultaat is een leverancierscertificering.
 
 
 ### Beoogde modulecatalogus

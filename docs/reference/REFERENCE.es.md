@@ -543,12 +543,12 @@ Objetivos de cualificación, no clientes certificados. La integración depende d
 | Anthropic | Claude Web | — | Objetivo · cualificación pendiente | Sin prueba del cliente |
 | Google | [Gemini CLI](https://geminicli.com/docs/tools/mcp-server/) | STDIO / HTTP / SSE | Llamada de diagnóstico simulada — Build 77 | Gemini CLI 0.72.0, WSL Linux x64: tres sesiones STDIO, dos herramientas de diagnóstico y ping real mediante proveedor local simulado. Archivos, HTTP, OAuth y modelo remoto no cualificados. |
 | Google | Gemini API / Gemini app | — | Objetivo · cualificación pendiente | Sin prueba del cliente |
-| xAI | [Grok / API](https://docs.x.ai/developers/tools/remote-mcp) | Remote MCP | MCP documentado · pruebas pendientes | Sin prueba del cliente |
+| xAI | [Grok / API](https://docs.grok.com/developers/tools/remote-mcp) | Remote MCP | MCP documentado · pruebas pendientes | Sin prueba del cliente |
 | Alibaba | [Qwen Code](https://qwenlm.github.io/qwen-code-docs/en/users/features/mcp/) | STDIO / HTTP / SSE | Llamada de diagnóstico simulada — Build 77 | Qwen Code 0.29.4, WSL Linux x64: tres sesiones STDIO, dos herramientas de diagnóstico y ping real mediante proveedor local simulado; rechazo sin autorización explícita. Archivos, HTTP, OAuth y modelo remoto no cualificados. |
 | Mistral AI | [Vibe / Le Chat](https://docs.mistral.ai/vibe/code/cli/mcp-servers) | MCP | MCP documentado · pruebas pendientes | Sin prueba del cliente |
 | Microsoft / GitHub | [VS Code / Copilot](https://code.visualstudio.com/docs/agent-customization/mcp-servers) | STDIO / HTTP | MCP documentado · pruebas pendientes | Sin prueba del cliente |
 | OpenCode | [OpenCode](https://opencode.ai/docs/mcp-servers/) | STDIO / HTTP | Llamada de diagnóstico simulada — Build 77 | OpenCode 2.4.5, WSL Linux x64: STDIO 2/70/117 herramientas, HTTP local 2; protocolos automático, moderno y antiguo, configuración STDIO persistente. Ping real mediante proveedor local simulado; OAuth y modelo remoto no cualificados. |
-| Cursor | [Cursor](https://cursor.com/docs/mcp) | MCP | MCP documentado · pruebas pendientes | Sin prueba del cliente |
+| Grok Build | [Grok Build (Cursor)](https://docs.grok.com/build/agents-window/mcp) | MCP | MCP documentado · pruebas pendientes | Sin prueba del cliente |
 | Windsurf | Windsurf | — | Objetivo · cualificación pendiente | Sin prueba del cliente |
 | Cline | Cline | — | Objetivo · cualificación pendiente | Sin prueba del cliente |
 | Roo Code | Roo Code | — | Objetivo · cualificación pendiente | Sin prueba del cliente |
@@ -562,7 +562,7 @@ Objetivos de cualificación, no clientes certificados. La integración depende d
 | Open WebUI | [Open WebUI](https://docs.openwebui.com/features/extensibility/mcp/) | Streamable HTTP | MCP documentado · pruebas pendientes | Sin prueba del cliente |
 | Otros | Clientes MCP | — | Objetivo · cualificación pendiente | Sin prueba del cliente |
 
-La matriz distingue las pruebas reales de los transportes documentados. Las pruebas anteriores del Build 42 son históricas. Build 77 se ha probado con SDK MCP oficiales por STDIO y HTTP; los límites y funciones de cada cliente aún deben cualificarse. Ningún resultado constituye una certificación del proveedor.
+La matriz distingue pruebas reales y transportes documentados. Las pruebas de clientes de los Builds 42 y 77 son históricas. Build 79 superó pruebas del motor con SDK MCP oficiales por STDIO y HTTP. Grok Build (antes Cursor) está documentado, pero su versión actual no se ha probado. Ningún resultado certifica al proveedor.
 
 
 ### Catálogo objetivo de módulos

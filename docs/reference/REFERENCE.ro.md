@@ -543,12 +543,12 @@ Obiective de calificare, nu clienți certificați. Integrarea depinde de versiun
 | Anthropic | Claude Web | — | Țintă · calificare în așteptare | Fără test de client |
 | Google | [Gemini CLI](https://geminicli.com/docs/tools/mcp-server/) | STDIO / HTTP / SSE | Apel de diagnostic simulat — Build 77 | Gemini CLI 0.72.0, WSL Linux x64: trei sesiuni STDIO, două instrumente de diagnostic și ping real prin furnizor local simulat. Fișiere, HTTP, OAuth și model la distanță necalificate. |
 | Google | Gemini API / Gemini app | — | Țintă · calificare în așteptare | Fără test de client |
-| xAI | [Grok / API](https://docs.x.ai/developers/tools/remote-mcp) | Remote MCP | MCP documentat · teste în așteptare | Fără test de client |
+| xAI | [Grok / API](https://docs.grok.com/developers/tools/remote-mcp) | Remote MCP | MCP documentat · teste în așteptare | Fără test de client |
 | Alibaba | [Qwen Code](https://qwenlm.github.io/qwen-code-docs/en/users/features/mcp/) | STDIO / HTTP / SSE | Apel de diagnostic simulat — Build 77 | Qwen Code 0.29.4, WSL Linux x64: trei sesiuni STDIO, două instrumente de diagnostic și ping real prin furnizor local simulat; refuz fără acord explicit. Fișiere, HTTP, OAuth și model la distanță necalificate. |
 | Mistral AI | [Vibe / Le Chat](https://docs.mistral.ai/vibe/code/cli/mcp-servers) | MCP | MCP documentat · teste în așteptare | Fără test de client |
 | Microsoft / GitHub | [VS Code / Copilot](https://code.visualstudio.com/docs/agent-customization/mcp-servers) | STDIO / HTTP | MCP documentat · teste în așteptare | Fără test de client |
 | OpenCode | [OpenCode](https://opencode.ai/docs/mcp-servers/) | STDIO / HTTP | Apel de diagnostic simulat — Build 77 | OpenCode 2.4.5, WSL Linux x64: STDIO 2/70/117 instrumente, HTTP local 2; protocoale automat, modern și istoric, configurație STDIO persistentă. Ping real prin furnizor local simulat; OAuth și model la distanță necalificate. |
-| Cursor | [Cursor](https://cursor.com/docs/mcp) | MCP | MCP documentat · teste în așteptare | Fără test de client |
+| Grok Build | [Grok Build (Cursor)](https://docs.grok.com/build/agents-window/mcp) | MCP | MCP documentat · teste în așteptare | Fără test de client |
 | Windsurf | Windsurf | — | Țintă · calificare în așteptare | Fără test de client |
 | Cline | Cline | — | Țintă · calificare în așteptare | Fără test de client |
 | Roo Code | Roo Code | — | Țintă · calificare în așteptare | Fără test de client |
@@ -562,7 +562,7 @@ Obiective de calificare, nu clienți certificați. Integrarea depinde de versiun
 | Open WebUI | [Open WebUI](https://docs.openwebui.com/features/extensibility/mcp/) | Streamable HTTP | MCP documentat · teste în așteptare | Fără test de client |
 | Alții | Clienți MCP | — | Țintă · calificare în așteptare | Fără test de client |
 
-Matricea distinge testele reale de transporturile documentate. Testele Build 42 anterioare sunt istorice. Build 77 a fost testat cu SDK-uri MCP oficiale prin STDIO și HTTP; limitele și funcțiile fiecărui client trebuie calificate. Niciun rezultat nu reprezintă certificare din partea furnizorului.
+Matricea distinge testele reale de transporturile documentate. Testele clienților din Build 42 și 77 sunt istorice. Build 79 a trecut testele motorului cu SDK-uri MCP oficiale prin STDIO și HTTP. Grok Build (fostul Cursor) este documentat, dar versiunea actuală nu a fost testată. Niciun rezultat nu certifică furnizorul.
 
 
 ### Catalog de module vizat

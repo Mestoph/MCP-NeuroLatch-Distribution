@@ -543,12 +543,12 @@ Cele kwalifikacji, nie certyfikowani klienci. Integracja zależy od wersji, tran
 | Anthropic | Claude Web | — | Cel · kwalifikacja oczekuje | Brak testu klienta |
 | Google | [Gemini CLI](https://geminicli.com/docs/tools/mcp-server/) | STDIO / HTTP / SSE | Symulowane wywołanie diagnostyczne — Build 77 | Gemini CLI 0.72.0, WSL Linux x64: trzy sesje STDIO, dwa narzędzia diagnostyczne i rzeczywisty ping przez symulowanego lokalnego dostawcę. Pliki, HTTP, OAuth i zdalny model niezakwalifikowane. |
 | Google | Gemini API / Gemini app | — | Cel · kwalifikacja oczekuje | Brak testu klienta |
-| xAI | [Grok / API](https://docs.x.ai/developers/tools/remote-mcp) | Remote MCP | MCP udokumentowany · testy oczekują | Brak testu klienta |
+| xAI | [Grok / API](https://docs.grok.com/developers/tools/remote-mcp) | Remote MCP | MCP udokumentowany · testy oczekują | Brak testu klienta |
 | Alibaba | [Qwen Code](https://qwenlm.github.io/qwen-code-docs/en/users/features/mcp/) | STDIO / HTTP / SSE | Symulowane wywołanie diagnostyczne — Build 77 | Qwen Code 0.29.4, WSL Linux x64: trzy sesje STDIO, dwa narzędzia diagnostyczne i rzeczywisty ping przez symulowanego lokalnego dostawcę; odmowa bez jawnej zgody. Pliki, HTTP, OAuth i zdalny model niezakwalifikowane. |
 | Mistral AI | [Vibe / Le Chat](https://docs.mistral.ai/vibe/code/cli/mcp-servers) | MCP | MCP udokumentowany · testy oczekują | Brak testu klienta |
 | Microsoft / GitHub | [VS Code / Copilot](https://code.visualstudio.com/docs/agent-customization/mcp-servers) | STDIO / HTTP | MCP udokumentowany · testy oczekują | Brak testu klienta |
 | OpenCode | [OpenCode](https://opencode.ai/docs/mcp-servers/) | STDIO / HTTP | Symulowane wywołanie diagnostyczne — Build 77 | OpenCode 2.4.5, WSL Linux x64: STDIO 2/70/117 narzędzi, lokalne HTTP 2; protokoły automatyczny, nowoczesny i historyczny, trwała konfiguracja STDIO. Rzeczywisty ping przez symulowanego lokalnego dostawcę; OAuth i zdalny model niezakwalifikowane. |
-| Cursor | [Cursor](https://cursor.com/docs/mcp) | MCP | MCP udokumentowany · testy oczekują | Brak testu klienta |
+| Grok Build | [Grok Build (Cursor)](https://docs.grok.com/build/agents-window/mcp) | MCP | MCP udokumentowany · testy oczekują | Brak testu klienta |
 | Windsurf | Windsurf | — | Cel · kwalifikacja oczekuje | Brak testu klienta |
 | Cline | Cline | — | Cel · kwalifikacja oczekuje | Brak testu klienta |
 | Roo Code | Roo Code | — | Cel · kwalifikacja oczekuje | Brak testu klienta |
@@ -562,7 +562,7 @@ Cele kwalifikacji, nie certyfikowani klienci. Integracja zależy od wersji, tran
 | Open WebUI | [Open WebUI](https://docs.openwebui.com/features/extensibility/mcp/) | Streamable HTTP | MCP udokumentowany · testy oczekują | Brak testu klienta |
 | Inni | Klienci MCP | — | Cel · kwalifikacja oczekuje | Brak testu klienta |
 
-Macierz rozróżnia rzeczywiste testy od udokumentowanych transportów. Wcześniejsze testy Build 42 są historyczne. Build 77 przetestowano z oficjalnymi SDK MCP przez STDIO i HTTP; limity i funkcje poszczególnych klientów wymagają kwalifikacji. Żaden wynik nie stanowi certyfikacji dostawcy.
+Macierz rozróżnia rzeczywiste testy i udokumentowane transporty. Testy klientów z Build 42 i 77 są historyczne. Build 79 przeszedł testy silnika z oficjalnymi SDK MCP przez STDIO i HTTP. Grok Build (dawniej Cursor) jest udokumentowany, lecz aktualna wersja nie została przetestowana. Żaden wynik nie stanowi certyfikacji dostawcy.
 
 
 ### Docelowy katalog modułów

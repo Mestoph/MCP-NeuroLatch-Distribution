@@ -543,12 +543,12 @@ Cibles de qualification, pas une liste de clients certifiés. L’intégration d
 | Anthropic | Claude Web | — | Cible · à qualifier | Aucun essai client |
 | Google | [Gemini CLI](https://geminicli.com/docs/tools/mcp-server/) | STDIO / HTTP / SSE | Appel de diagnostic simulé — Build 77 | Gemini CLI 0.72.0, WSL Linux x64 : trois sessions STDIO, catalogue diagnostic 2 outils et ping réel via un fournisseur local simulé. Fichiers, HTTP, OAuth et modèle distant non qualifiés. |
 | Google | Gemini API / Gemini app | — | Cible · à qualifier | Aucun essai client |
-| xAI | [Grok / API](https://docs.x.ai/developers/tools/remote-mcp) | Remote MCP | MCP documenté · à tester | Aucun essai client |
+| xAI | [Grok / API](https://docs.grok.com/developers/tools/remote-mcp) | Remote MCP | MCP documenté · à tester | Aucun essai client |
 | Alibaba | [Qwen Code](https://qwenlm.github.io/qwen-code-docs/en/users/features/mcp/) | STDIO / HTTP / SSE | Appel de diagnostic simulé — Build 77 | Qwen Code 0.29.4, WSL Linux x64 : trois sessions STDIO, catalogue diagnostic 2 outils et ping réel via un fournisseur local simulé ; refus sans autorisation explicite. Fichiers, HTTP, OAuth et modèle distant non qualifiés. |
 | Mistral AI | [Vibe / Le Chat](https://docs.mistral.ai/vibe/code/cli/mcp-servers) | MCP | MCP documenté · à tester | Aucun essai client |
 | Microsoft / GitHub | [VS Code / Copilot](https://code.visualstudio.com/docs/agent-customization/mcp-servers) | STDIO / HTTP | MCP documenté · à tester | Aucun essai client |
 | OpenCode | [OpenCode](https://opencode.ai/docs/mcp-servers/) | STDIO / HTTP | Appel de diagnostic simulé — Build 77 | OpenCode 2.4.5, WSL Linux x64 : STDIO 2/70/117 outils, HTTP local 2 ; protocoles automatique, moderne et historique, configuration STDIO persistante. Ping réel via fournisseur local simulé ; OAuth et modèle distant non qualifiés. |
-| Cursor | [Cursor](https://cursor.com/docs/mcp) | MCP | MCP documenté · à tester | Aucun essai client |
+| Grok Build | [Grok Build (Cursor)](https://docs.grok.com/build/agents-window/mcp) | MCP | MCP documenté · à tester | Aucun essai client |
 | Windsurf | Windsurf | — | Cible · à qualifier | Aucun essai client |
 | Cline | Cline | — | Cible · à qualifier | Aucun essai client |
 | Roo Code | Roo Code | — | Cible · à qualifier | Aucun essai client |
@@ -562,7 +562,7 @@ Cibles de qualification, pas une liste de clients certifiés. L’intégration d
 | Open WebUI | [Open WebUI](https://docs.openwebui.com/features/extensibility/mcp/) | Streamable HTTP | MCP documenté · à tester | Aucun essai client |
 | Autres | Clients MCP | — | Cible · à qualifier | Aucun essai client |
 
-La matrice distingue les essais réels des transports documentés. Les anciens essais Build 42 sont historiques. Le Build 77 est testé avec les SDK MCP officiels en STDIO et HTTP ; les limites et fonctionnalités de chaque client restent à qualifier. Aucun résultat ne constitue une certification fournisseur.
+La matrice distingue les essais réels des transports documentés. Les essais clients des Builds 42 et 77 sont historiques. Le Build 79 a passé les contrôles du moteur avec les SDK MCP officiels en STDIO et HTTP. Grok Build (anciennement Cursor) est documenté, mais sa version actuelle n’a pas été testée. Aucun résultat ne constitue une certification fournisseur.
 
 
 ### Catalogue cible des modules
