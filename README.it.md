@@ -587,10 +587,15 @@ initialize negozia la versione; notifications/initialized non riceve risposta; p
 
 ## Compatibilità
 
-| Platform | Status |
+| Piattaforma | Disponibilità e qualifica |
 | --- | --- |
-| Windows x64 | Windows x64 portatile — pubblicato e testato localmente |
-| Linux / ARM64 | Linux e ARM64 — nessun binario in questa versione |
+| Windows x64 (ZIP) | ZIP portatile — pubblicato; testato su Windows x64 |
+| Linux x64 | Motore e desktop: DEB, RPM, TAR.GZ — pubblicati; test WSL |
+| Linux ARM64 | Motore e desktop: DEB, RPM, TAR.GZ — pubblicati; test QEMU, desktop senza interfaccia grafica |
+| Raspberry Pi ARMv7 | Motore: DEB e TAR.GZ — pubblicati; test QEMU |
+| Windows x64 (MSI / EXE) | Compilati; installazione/disinstallazione nativa da verificare — non pubblicati |
+| Windows ARM64 (ZIP / MSI / EXE) | Compilati; esecuzione nativa da verificare — non pubblicati |
+
 
 ## Avvio rapido
 

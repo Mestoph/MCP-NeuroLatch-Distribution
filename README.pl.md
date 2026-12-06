@@ -636,10 +636,15 @@ initialize negocjuje wersję; notifications/initialized nie otrzymuje odpowiedzi
 
 ## Zgodność
 
-| Platform | Status |
+| Platforma | Dostępność i kwalifikacja |
 | --- | --- |
-| Windows x64 | Windows x64 portable — opublikowany i testowany lokalnie |
-| Linux / ARM64 | Linux i ARM64 — brak plików binarnych w tym wydaniu |
+| Windows x64 (ZIP) | Przenośny ZIP — opublikowany; testowany w Windows x64 |
+| Linux x64 | Silnik i pulpit: DEB, RPM, TAR.GZ — opublikowane; testy WSL |
+| Linux ARM64 | Silnik i pulpit: DEB, RPM, TAR.GZ — opublikowane; testy QEMU, pulpit bez interfejsu graficznego |
+| Raspberry Pi ARMv7 | Silnik: DEB i TAR.GZ — opublikowane; testy QEMU |
+| Windows x64 (MSI / EXE) | Skompilowane; natywna instalacja i odinstalowanie do sprawdzenia — nieopublikowane |
+| Windows ARM64 (ZIP / MSI / EXE) | Skompilowane; natywne uruchomienie do sprawdzenia — nieopublikowane |
+
 
 ## Szybki start
 

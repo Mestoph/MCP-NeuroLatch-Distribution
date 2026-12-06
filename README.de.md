@@ -636,10 +636,15 @@ initialize handelt die Version aus; notifications/initialized bleibt ohne Antwor
 
 ## Plattformunterstützung
 
-| Platform | Status |
+| Plattform | Verfügbarkeit und Qualifizierung |
 | --- | --- |
-| Windows x64 | Windows x64 portable — veröffentlicht und lokal getestet |
-| Linux / ARM64 | Linux und ARM64 — keine Binärdateien in dieser Version |
+| Windows x64 (ZIP) | Portable ZIP — veröffentlicht; unter Windows x64 getestet |
+| Linux x64 | Engine und Desktop: DEB, RPM, TAR.GZ — veröffentlicht; WSL-Tests |
+| Linux ARM64 | Engine und Desktop: DEB, RPM, TAR.GZ — veröffentlicht; QEMU-Tests, Desktop ohne grafische Anzeige |
+| Raspberry Pi ARMv7 | Engine: DEB und TAR.GZ — veröffentlicht; QEMU-Tests |
+| Windows x64 (MSI / EXE) | Erstellt; native Installation/Deinstallation noch zu prüfen — unveröffentlicht |
+| Windows ARM64 (ZIP / MSI / EXE) | Erstellt; native Ausführung noch zu prüfen — unveröffentlicht |
+
 
 ## Schnellstart
 

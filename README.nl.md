@@ -636,10 +636,15 @@ initialize onderhandelt de versie; notifications/initialized heeft geen antwoord
 
 ## Platformondersteuning
 
-| Platform | Status |
+| Platform | Beschikbaarheid en kwalificatie |
 | --- | --- |
-| Windows x64 | Windows x64 portable — gepubliceerd en lokaal getest |
-| Linux / ARM64 | Linux en ARM64 — geen binaries in deze release |
+| Windows x64 (ZIP) | Draagbare ZIP — gepubliceerd; getest op Windows x64 |
+| Linux x64 | Engine en desktop: DEB, RPM, TAR.GZ — gepubliceerd; WSL-tests |
+| Linux ARM64 | Engine en desktop: DEB, RPM, TAR.GZ — gepubliceerd; QEMU-tests, desktop zonder grafische omgeving |
+| Raspberry Pi ARMv7 | Engine: DEB en TAR.GZ — gepubliceerd; QEMU-tests |
+| Windows x64 (MSI / EXE) | Gebouwd; native installatie/verwijdering nog te testen — niet gepubliceerd |
+| Windows ARM64 (ZIP / MSI / EXE) | Gebouwd; native uitvoering nog te testen — niet gepubliceerd |
+
 
 ## Snel starten
 

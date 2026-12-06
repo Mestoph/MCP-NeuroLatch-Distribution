@@ -636,10 +636,15 @@ initialize negotiates the version; notifications/initialized has no response; pi
 
 ## Platform support
 
-| Platform | Status |
+| Platform | Availability and qualification |
 | --- | --- |
-| Windows x64 | Windows x64 portable — published and tested locally |
-| Linux / ARM64 | Linux and ARM64 — no binaries in this release |
+| Windows x64 (ZIP) | Portable ZIP — published; tested on Windows x64 |
+| Linux x64 | Engine and desktop: DEB, RPM, TAR.GZ — published; WSL tests |
+| Linux ARM64 | Engine and desktop: DEB, RPM, TAR.GZ — published; QEMU tests, headless desktop |
+| Raspberry Pi ARMv7 | Engine: DEB and TAR.GZ — published; QEMU tests |
+| Windows x64 (MSI / EXE) | Built; native installation/removal pending — unpublished |
+| Windows ARM64 (ZIP / MSI / EXE) | Built; native runtime pending — unpublished |
+
 
 ## Quick start
 

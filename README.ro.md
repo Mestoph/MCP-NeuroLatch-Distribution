@@ -636,10 +636,15 @@ initialize negociază versiunea; notifications/initialized nu primește răspuns
 
 ## Compatibilitate
 
-| Platform | Status |
+| Platformă | Disponibilitate și calificare |
 | --- | --- |
-| Windows x64 | Windows x64 portabil — publicat și testat local |
-| Linux / ARM64 | Linux și ARM64 — fără binare în această versiune |
+| Windows x64 (ZIP) | ZIP portabil — publicat; testat pe Windows x64 |
+| Linux x64 | Motor și desktop: DEB, RPM, TAR.GZ — publicate; teste WSL |
+| Linux ARM64 | Motor și desktop: DEB, RPM, TAR.GZ — publicate; teste QEMU, desktop fără interfață grafică |
+| Raspberry Pi ARMv7 | Motor: DEB și TAR.GZ — publicate; teste QEMU |
+| Windows x64 (MSI / EXE) | Compilate; instalarea/dezinstalarea nativă de verificat — nepublicate |
+| Windows ARM64 (ZIP / MSI / EXE) | Compilate; execuția nativă de verificat — nepublicate |
+
 
 ## Pornire rapidă
 
