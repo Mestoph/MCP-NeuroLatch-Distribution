@@ -719,7 +719,7 @@ La matriz distingue las pruebas reales de los transportes documentados. Las prue
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/previews/tools-es-dark.png">
   <source media="(prefers-color-scheme: light)" srcset="assets/previews/tools-es-light.png">
-  <img src="assets/previews/tools-es-light.png" alt="MCP NeuroLatch Tools Manager - Build 44" width="100%">
+  <img src="assets/previews/tools-es-light.png" alt="MCP-NeuroLatch — Gestor de herramientas — Build 78" width="100%">
 </picture>
 
 [Tema claro](assets/previews/tools-es-light.png) | [Tema oscuro](assets/previews/tools-es-dark.png)
@@ -729,7 +729,7 @@ La matriz distingue las pruebas reales de los transportes documentados. Las prue
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/previews/clients-es-dark.png">
   <source media="(prefers-color-scheme: light)" srcset="assets/previews/clients-es-light.png">
-  <img src="assets/previews/clients-es-light.png" alt="MCP NeuroLatch Individual client keys - Build 44" width="100%">
+  <img src="assets/previews/clients-es-light.png" alt="MCP-NeuroLatch — Generador de configuraciones STDIO (Codex TOML) — Build 78" width="100%">
 </picture>
 
 [Tema claro](assets/previews/clients-es-light.png) | [Tema oscuro](assets/previews/clients-es-dark.png)

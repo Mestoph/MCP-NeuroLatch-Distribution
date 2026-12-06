@@ -719,7 +719,7 @@ De matrix onderscheidt echte tests van gedocumenteerde transporten. De eerdere B
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/previews/tools-nl-dark.png">
   <source media="(prefers-color-scheme: light)" srcset="assets/previews/tools-nl-light.png">
-  <img src="assets/previews/tools-nl-light.png" alt="MCP NeuroLatch Tools Manager - Build 44" width="100%">
+  <img src="assets/previews/tools-nl-light.png" alt="MCP-NeuroLatch — Gereedschapsbeheer — Build 78" width="100%">
 </picture>
 
 [Licht thema](assets/previews/tools-nl-light.png) | [Donker thema](assets/previews/tools-nl-dark.png)
@@ -729,7 +729,7 @@ De matrix onderscheidt echte tests van gedocumenteerde transporten. De eerdere B
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/previews/clients-nl-dark.png">
   <source media="(prefers-color-scheme: light)" srcset="assets/previews/clients-nl-light.png">
-  <img src="assets/previews/clients-nl-light.png" alt="MCP NeuroLatch Individual client keys - Build 44" width="100%">
+  <img src="assets/previews/clients-nl-light.png" alt="MCP-NeuroLatch — STDIO-configuratiegenerator (Codex TOML) — Build 78" width="100%">
 </picture>
 
 [Licht thema](assets/previews/clients-nl-light.png) | [Donker thema](assets/previews/clients-nl-dark.png)

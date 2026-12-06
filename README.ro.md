@@ -719,7 +719,7 @@ Matricea distinge testele reale de transporturile documentate. Testele Build 42 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/previews/tools-ro-dark.png">
   <source media="(prefers-color-scheme: light)" srcset="assets/previews/tools-ro-light.png">
-  <img src="assets/previews/tools-ro-light.png" alt="MCP NeuroLatch Tools Manager - Build 44" width="100%">
+  <img src="assets/previews/tools-ro-light.png" alt="MCP-NeuroLatch — Manager de instrumente — Build 78" width="100%">
 </picture>
 
 [Tema deschisa](assets/previews/tools-ro-light.png) | [Tema inchisa](assets/previews/tools-ro-dark.png)
@@ -729,7 +729,7 @@ Matricea distinge testele reale de transporturile documentate. Testele Build 42 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/previews/clients-ro-dark.png">
   <source media="(prefers-color-scheme: light)" srcset="assets/previews/clients-ro-light.png">
-  <img src="assets/previews/clients-ro-light.png" alt="MCP NeuroLatch Individual client keys - Build 44" width="100%">
+  <img src="assets/previews/clients-ro-light.png" alt="MCP-NeuroLatch — Generator de configurații STDIO (Codex TOML) — Build 78" width="100%">
 </picture>
 
 [Tema deschisa](assets/previews/clients-ro-light.png) | [Tema inchisa](assets/previews/clients-ro-dark.png)

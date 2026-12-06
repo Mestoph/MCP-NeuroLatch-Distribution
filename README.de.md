@@ -719,7 +719,7 @@ Die Matrix unterscheidet reale Tests von dokumentierten Transporten. Frühere Bu
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/previews/tools-de-dark.png">
   <source media="(prefers-color-scheme: light)" srcset="assets/previews/tools-de-light.png">
-  <img src="assets/previews/tools-de-light.png" alt="MCP NeuroLatch Tools Manager - Build 44" width="100%">
+  <img src="assets/previews/tools-de-light.png" alt="MCP-NeuroLatch — Werkzeugverwaltung — Build 78" width="100%">
 </picture>
 
 [Helles Design](assets/previews/tools-de-light.png) | [Dunkles Design](assets/previews/tools-de-dark.png)
@@ -729,7 +729,7 @@ Die Matrix unterscheidet reale Tests von dokumentierten Transporten. Frühere Bu
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/previews/clients-de-dark.png">
   <source media="(prefers-color-scheme: light)" srcset="assets/previews/clients-de-light.png">
-  <img src="assets/previews/clients-de-light.png" alt="MCP NeuroLatch Individual client keys - Build 44" width="100%">
+  <img src="assets/previews/clients-de-light.png" alt="MCP-NeuroLatch — STDIO-Konfigurationsgenerator (Codex TOML) — Build 78" width="100%">
 </picture>
 
 [Helles Design](assets/previews/clients-de-light.png) | [Dunkles Design](assets/previews/clients-de-dark.png)

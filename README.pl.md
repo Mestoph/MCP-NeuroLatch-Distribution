@@ -719,7 +719,7 @@ Macierz rozróżnia rzeczywiste testy od udokumentowanych transportów. Wcześni
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/previews/tools-pl-dark.png">
   <source media="(prefers-color-scheme: light)" srcset="assets/previews/tools-pl-light.png">
-  <img src="assets/previews/tools-pl-light.png" alt="MCP NeuroLatch Tools Manager - Build 44" width="100%">
+  <img src="assets/previews/tools-pl-light.png" alt="MCP-NeuroLatch — Menedżer narzędzi — Build 78" width="100%">
 </picture>
 
 [Jasny motyw](assets/previews/tools-pl-light.png) | [Ciemny motyw](assets/previews/tools-pl-dark.png)
@@ -729,7 +729,7 @@ Macierz rozróżnia rzeczywiste testy od udokumentowanych transportów. Wcześni
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/previews/clients-pl-dark.png">
   <source media="(prefers-color-scheme: light)" srcset="assets/previews/clients-pl-light.png">
-  <img src="assets/previews/clients-pl-light.png" alt="MCP NeuroLatch Individual client keys - Build 44" width="100%">
+  <img src="assets/previews/clients-pl-light.png" alt="MCP-NeuroLatch — Generator konfiguracji STDIO (Codex TOML) — Build 78" width="100%">
 </picture>
 
 [Jasny motyw](assets/previews/clients-pl-light.png) | [Ciemny motyw](assets/previews/clients-pl-dark.png)
