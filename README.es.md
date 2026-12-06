@@ -668,15 +668,15 @@ Objetivos de cualificación, no clientes certificados. La integración depende d
 | Proveedor | Cliente | Transporte documentado | Estado de NeuroLatch | Cobertura actual |
 | --- | --- | --- | --- | --- |
 | OpenAI | [ChatGPT](https://developers.openai.com/plugins/deploy/connect-chatgpt) | OpenAI Secure MCP Tunnel / HTTP | Prueba privada Build 42 | 13 / 21 herramientas según perfil; 256 KiB de texto y 64 KiB binarios por bloque verificados. Build 44 remoto pendiente. |
-| OpenAI | [Codex](https://developers.openai.com/api/docs/guides/secure-mcp-tunnels) | STDIO / HTTP | MCP documentado · pruebas pendientes | Sin prueba del cliente |
+| OpenAI | [Codex](https://developers.openai.com/api/docs/guides/secure-mcp-tunnels) | STDIO / HTTP | Llamadas directas probadas — Build 77 | Codex 0.174.0, WSL Linux x64: STDIO 2/70/117 herramientas, HTTP local 2; ping, lectura/escritura y rechazo en solo lectura probados. Sin llamadas por modelo ni OAuth. |
 | OpenAI | [Responses API](https://developers.openai.com/api/docs/guides/tools-connectors-mcp) | HTTP / SSE | MCP documentado · pruebas pendientes | Sin prueba del cliente |
 | Anthropic | [Claude Desktop](https://support.claude.com/en/articles/10949351-getting-started-with-local-mcp-servers-on-claude-desktop) | STDIO | MCP documentado · pruebas pendientes | Sin prueba del cliente |
-| Anthropic | [Claude Code](https://code.claude.com/docs/en/mcp) | STDIO / HTTP / SSE | MCP documentado · pruebas pendientes | Sin prueba del cliente |
+| Anthropic | [Claude Code](https://code.claude.com/docs/en/mcp) | STDIO / HTTP / SSE | Conexión y descubrimiento probados — Build 77 | Claude Code 2.1.337, WSL Linux x64: STDIO 2/70/117 herramientas; carpeta de prueba autorizada. Llamadas y HTTP no probados. |
 | Anthropic | Claude Web | — | Objetivo · cualificación pendiente | Sin prueba del cliente |
-| Google | [Gemini CLI](https://geminicli.com/docs/tools/mcp-server/) | STDIO / HTTP / SSE | MCP documentado · pruebas pendientes | Sin prueba del cliente |
+| Google | [Gemini CLI](https://geminicli.com/docs/tools/mcp-server/) | STDIO / HTTP / SSE | Conexión probada — catálogo pendiente | Gemini CLI 0.72.0, WSL Linux x64: tres sesiones STDIO establecidas; catálogo y llamadas no probados. |
 | Google | Gemini API / Gemini app | — | Objetivo · cualificación pendiente | Sin prueba del cliente |
 | xAI | [Grok / API](https://docs.x.ai/developers/tools/remote-mcp) | Remote MCP | MCP documentado · pruebas pendientes | Sin prueba del cliente |
-| Alibaba | [Qwen Code](https://qwenlm.github.io/qwen-code-docs/en/users/features/mcp/) | STDIO / HTTP / SSE | MCP documentado · pruebas pendientes | Sin prueba del cliente |
+| Alibaba | [Qwen Code](https://qwenlm.github.io/qwen-code-docs/en/users/features/mcp/) | STDIO / HTTP / SSE | Conexión probada — catálogo pendiente | Qwen Code 0.29.4, WSL Linux x64: tres sesiones STDIO establecidas; catálogo y llamadas no probados. |
 | Mistral AI | [Vibe / Le Chat](https://docs.mistral.ai/vibe/code/cli/mcp-servers) | MCP | MCP documentado · pruebas pendientes | Sin prueba del cliente |
 | Microsoft / GitHub | [VS Code / Copilot](https://code.visualstudio.com/docs/agent-customization/mcp-servers) | STDIO / HTTP | MCP documentado · pruebas pendientes | Sin prueba del cliente |
 | OpenCode | [OpenCode](https://opencode.ai/docs/mcp-servers/) | STDIO / HTTP | Conexión y descubrimiento probados — Build 77 | OpenCode 2.4.5 en WSL Linux x64: STDIO 2/70/117 herramientas según consentimiento; HTTP local 2 herramientas. Protocolos automático, moderno y antiguo; configuración STDIO persistente probada. Llamadas mediante modelo IA y OAuth no probadas. |

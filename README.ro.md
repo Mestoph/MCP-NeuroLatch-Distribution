@@ -668,15 +668,15 @@ Obiective de calificare, nu clienți certificați. Integrarea depinde de versiun
 | Furnizor | Client | Transport documentat | Stare NeuroLatch | Acoperire actuală |
 | --- | --- | --- | --- | --- |
 | OpenAI | [ChatGPT](https://developers.openai.com/plugins/deploy/connect-chatgpt) | OpenAI Secure MCP Tunnel / HTTP | Test Build 42 | 13 / 21 instrumente în funcție de profil; 256 KiB text și 64 KiB binar pe bloc verificate. Build 44 la distanță necalificat. |
-| OpenAI | [Codex](https://developers.openai.com/api/docs/guides/secure-mcp-tunnels) | STDIO / HTTP | MCP documentat · teste în așteptare | Fără test de client |
+| OpenAI | [Codex](https://developers.openai.com/api/docs/guides/secure-mcp-tunnels) | STDIO / HTTP | Apeluri directe testate — Build 77 | Codex 0.174.0, WSL Linux x64: STDIO 2/70/117 instrumente, HTTP local 2; ping, citire/scriere și refuz în mod citire testate. Fără apeluri prin model sau OAuth. |
 | OpenAI | [Responses API](https://developers.openai.com/api/docs/guides/tools-connectors-mcp) | HTTP / SSE | MCP documentat · teste în așteptare | Fără test de client |
 | Anthropic | [Claude Desktop](https://support.claude.com/en/articles/10949351-getting-started-with-local-mcp-servers-on-claude-desktop) | STDIO | MCP documentat · teste în așteptare | Fără test de client |
-| Anthropic | [Claude Code](https://code.claude.com/docs/en/mcp) | STDIO / HTTP / SSE | MCP documentat · teste în așteptare | Fără test de client |
+| Anthropic | [Claude Code](https://code.claude.com/docs/en/mcp) | STDIO / HTTP / SSE | Conectare și descoperire testate — Build 77 | Claude Code 2.1.337, WSL Linux x64: STDIO 2/70/117 instrumente; dosar de test aprobat. Apeluri și HTTP netestate. |
 | Anthropic | Claude Web | — | Țintă · calificare în așteptare | Fără test de client |
-| Google | [Gemini CLI](https://geminicli.com/docs/tools/mcp-server/) | STDIO / HTTP / SSE | MCP documentat · teste în așteptare | Fără test de client |
+| Google | [Gemini CLI](https://geminicli.com/docs/tools/mcp-server/) | STDIO / HTTP / SSE | Conectare testată — catalog în așteptare | Gemini CLI 0.72.0, WSL Linux x64: trei sesiuni STDIO stabilite; catalog și apeluri netestate. |
 | Google | Gemini API / Gemini app | — | Țintă · calificare în așteptare | Fără test de client |
 | xAI | [Grok / API](https://docs.x.ai/developers/tools/remote-mcp) | Remote MCP | MCP documentat · teste în așteptare | Fără test de client |
-| Alibaba | [Qwen Code](https://qwenlm.github.io/qwen-code-docs/en/users/features/mcp/) | STDIO / HTTP / SSE | MCP documentat · teste în așteptare | Fără test de client |
+| Alibaba | [Qwen Code](https://qwenlm.github.io/qwen-code-docs/en/users/features/mcp/) | STDIO / HTTP / SSE | Conectare testată — catalog în așteptare | Qwen Code 0.29.4, WSL Linux x64: trei sesiuni STDIO stabilite; catalog și apeluri netestate. |
 | Mistral AI | [Vibe / Le Chat](https://docs.mistral.ai/vibe/code/cli/mcp-servers) | MCP | MCP documentat · teste în așteptare | Fără test de client |
 | Microsoft / GitHub | [VS Code / Copilot](https://code.visualstudio.com/docs/agent-customization/mcp-servers) | STDIO / HTTP | MCP documentat · teste în așteptare | Fără test de client |
 | OpenCode | [OpenCode](https://opencode.ai/docs/mcp-servers/) | STDIO / HTTP | Conectare și descoperire testate — Build 77 | OpenCode 2.4.5 în WSL Linux x64: STDIO 2/70/117 instrumente după acord; HTTP local 2 instrumente. Protocoale automat, modern și istoric; configurație STDIO persistentă testată. Apeluri prin model IA și OAuth netestate. |
