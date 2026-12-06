@@ -671,7 +671,7 @@ Cibles de qualification, pas une liste de clients certifiés. L’intégration d
 | OpenAI | [Codex](https://developers.openai.com/api/docs/guides/secure-mcp-tunnels) | STDIO / HTTP | Appels directs testés — Build 77 | Codex 0.174.0, WSL Linux x64 : STDIO 2/70/117 outils, HTTP local 2 ; appels ping, lecture/écriture et refus en lecture seule testés. Aucun appel piloté par modèle ni OAuth. |
 | OpenAI | [Responses API](https://developers.openai.com/api/docs/guides/tools-connectors-mcp) | HTTP / SSE | MCP documenté · à tester | Aucun essai client |
 | Anthropic | [Claude Desktop](https://support.claude.com/en/articles/10949351-getting-started-with-local-mcp-servers-on-claude-desktop) | STDIO | MCP documenté · à tester | Aucun essai client |
-| Anthropic | [Claude Code](https://code.claude.com/docs/en/mcp) | STDIO / HTTP / SSE | Connexion et découverte testées — Build 77 | Claude Code 2.1.337, WSL Linux x64 : STDIO 2/70/117 outils ; dossier de test approuvé. Appels et HTTP non testés. |
+| Anthropic | [Claude Code](https://code.claude.com/docs/en/mcp) | STDIO / HTTP / SSE | Appel de diagnostic simulé — Build 77 | Claude Code 2.1.337, WSL Linux x64 : STDIO 2/70/117 outils, dossier de test approuvé. Ping réel via fournisseur local simulé avec découverte directe et autorisation limitée. HTTP, OAuth et modèle distant non qualifiés. |
 | Anthropic | Claude Web | — | Cible · à qualifier | Aucun essai client |
 | Google | [Gemini CLI](https://geminicli.com/docs/tools/mcp-server/) | STDIO / HTTP / SSE | Appel de diagnostic simulé — Build 77 | Gemini CLI 0.72.0, WSL Linux x64 : trois sessions STDIO, catalogue diagnostic 2 outils et ping réel via un fournisseur local simulé. Fichiers, HTTP, OAuth et modèle distant non qualifiés. |
 | Google | Gemini API / Gemini app | — | Cible · à qualifier | Aucun essai client |
@@ -679,7 +679,7 @@ Cibles de qualification, pas une liste de clients certifiés. L’intégration d
 | Alibaba | [Qwen Code](https://qwenlm.github.io/qwen-code-docs/en/users/features/mcp/) | STDIO / HTTP / SSE | Appel de diagnostic simulé — Build 77 | Qwen Code 0.29.4, WSL Linux x64 : trois sessions STDIO, catalogue diagnostic 2 outils et ping réel via un fournisseur local simulé ; refus sans autorisation explicite. Fichiers, HTTP, OAuth et modèle distant non qualifiés. |
 | Mistral AI | [Vibe / Le Chat](https://docs.mistral.ai/vibe/code/cli/mcp-servers) | MCP | MCP documenté · à tester | Aucun essai client |
 | Microsoft / GitHub | [VS Code / Copilot](https://code.visualstudio.com/docs/agent-customization/mcp-servers) | STDIO / HTTP | MCP documenté · à tester | Aucun essai client |
-| OpenCode | [OpenCode](https://opencode.ai/docs/mcp-servers/) | STDIO / HTTP | Connexion et découverte testées — Build 77 | OpenCode 2.4.5 sous WSL Linux x64 : STDIO 2/70/117 outils selon consentement ; HTTP local 2 outils. Protocoles automatique, moderne et historique ; configuration STDIO persistante testée. Appels par modèle IA et OAuth non testés. |
+| OpenCode | [OpenCode](https://opencode.ai/docs/mcp-servers/) | STDIO / HTTP | Appel de diagnostic simulé — Build 77 | OpenCode 2.4.5, WSL Linux x64 : STDIO 2/70/117 outils, HTTP local 2 ; protocoles automatique, moderne et historique, configuration STDIO persistante. Ping réel via fournisseur local simulé ; OAuth et modèle distant non qualifiés. |
 | Cursor | [Cursor](https://cursor.com/docs/mcp) | MCP | MCP documenté · à tester | Aucun essai client |
 | Windsurf | Windsurf | — | Cible · à qualifier | Aucun essai client |
 | Cline | Cline | — | Cible · à qualifier | Aucun essai client |
