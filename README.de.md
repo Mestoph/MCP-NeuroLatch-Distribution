@@ -456,7 +456,7 @@ Build-77-Oberfläche.
 
 
 <table>
-<tr><td width="25%"><strong>Rust</strong><br>STDIO / HTTP</td><td width="25%"><strong>512 MiB</strong><br>Maximale Dateigröße · SHA-256</td><td width="25%"><strong>33</strong><br>Maximum mit Freigabe · STDIO</td><td width="25%"><strong>9</strong><br>Oberflächensprachen</td></tr>
+<tr><td width="25%"><strong>Rust</strong><br>STDIO / HTTP</td><td width="25%"><strong>512 MiB</strong><br>Maximale Dateigröße · SHA-256</td><td width="25%"><strong>143</strong><br>Katalogkennungen</td><td width="25%"><strong>9</strong><br>Oberflächensprachen</td></tr>
 </table>
 
 ### Zugriffsprofile
@@ -464,15 +464,14 @@ Build-77-Oberfläche.
 | MCP | Tools |
 | --- | ---: |
 | Nur Diagnose | 2 |
-| Schreibgeschützter Arbeitsbereich | 16 |
-| Standard Lesen und Schreiben | 28 |
-| STDIO mit zusätzlichen Freigaben | 33 max |
+| Nur Lesen mit Zustimmung | 70 |
+| Lesen/Schreiben mit Zustimmung | 118 |
+
+Gemessen unter Windows x64, Build 77, ohne manuell deaktivierte Werkzeuge. Lokales HTTP ohne Token und STDIO ohne Dateizustimmung: 2 Werkzeuge. Mit ausdrücklicher Zustimmung und autorisiertem Arbeitsbereich: 70 nur lesend, 118 lesend/schreibend. Der aktive Katalog hängt von Rechten, Plattform und Zustimmung ab.
 
 [↗ MCP-Tools / JSON-RPC](https://mcp.mestoph.net/docs/mcp-tools.php?lang=de) · [↗ Roadmap](https://mcp.mestoph.net/docs/roadmap.php?lang=de)
 
 ### MCP-Befehle und Werkzeuge
-
-Build 44: maximal 33 Windows- und 32 Linux-Werkzeuge über STDIO, gegenüber 28/27 über HTTP. Der Katalog folgt den tatsächlichen Rechten. Dateiwerkzeuge erfordern erlaubten Arbeitsbereich und ausdrückliche Zustimmung; Schreiben ein passendes Profil. System- und interne Prozessdiagnosen benötigen getrennte STDIO-Zustimmungen.
 
 Engine-Grenzen: Text 4 MiB, binäre Leseblöcke 16 MiB, JSON-RPC 64 MiB, Archive 64 MiB (32 MiB pro Eintrag), Suche 128 MiB. Clients können niedrigere Grenzen setzen.
 

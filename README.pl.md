@@ -456,7 +456,7 @@ Szybkie zarządzanie, menu powiadomień i administracja webowa.
 
 
 <table>
-<tr><td width="25%"><strong>Rust</strong><br>STDIO / HTTP</td><td width="25%"><strong>512 MiB</strong><br>Maksymalny rozmiar pliku · SHA-256</td><td width="25%"><strong>33</strong><br>Maksimum za zgodą · STDIO</td><td width="25%"><strong>9</strong><br>Języki interfejsu</td></tr>
+<tr><td width="25%"><strong>Rust</strong><br>STDIO / HTTP</td><td width="25%"><strong>512 MiB</strong><br>Maksymalny rozmiar pliku · SHA-256</td><td width="25%"><strong>143</strong><br>Identyfikatory katalogu</td><td width="25%"><strong>9</strong><br>Języki interfejsu</td></tr>
 </table>
 
 ### Profile dostępu
@@ -464,15 +464,14 @@ Szybkie zarządzanie, menu powiadomień i administracja webowa.
 | MCP | Narzędzia |
 | --- | ---: |
 | Tylko diagnostyka | 2 |
-| Obszar tylko do odczytu | 16 |
-| Standardowy odczyt i zapis | 28 |
-| STDIO z dodatkowymi zgodami | 33 max |
+| Tylko odczyt za zgodą | 70 |
+| Odczyt/zapis za zgodą | 118 |
+
+Pomiar na Windows x64, Build 77, bez ręcznie wyłączonych narzędzi. Lokalne HTTP bez tokenu i STDIO bez zgody na pliki: 2 narzędzia. Z jawną zgodą i autoryzowanym obszarem: 70 tylko do odczytu, 118 do odczytu/zapisu. Aktywny katalog zależy od uprawnień, platformy i zgody.
 
 [↗ Narzędzia MCP / JSON-RPC](https://mcp.mestoph.net/docs/mcp-tools.php?lang=pl) · [↗ Plan rozwoju](https://mcp.mestoph.net/docs/roadmap.php?lang=pl)
 
 ### Polecenia i narzędzia MCP
-
-Build 44: do 33 narzędzi Windows i 32 Linux przez STDIO, wobec 28/27 przez HTTP. Katalog odzwierciedla faktyczne uprawnienia. Pliki wymagają dozwolonego obszaru i jawnej zgody; zapis odpowiedniego profilu. Diagnostyka systemu i procesów wymaga oddzielnych zgód STDIO.
 
 Limity silnika: tekst 4 MiB, odczyt binarny 16 MiB, JSON-RPC 64 MiB, archiwa 64 MiB (32 MiB na element), wyszukiwanie 128 MiB. Klienci mogą stosować niższe limity.
 

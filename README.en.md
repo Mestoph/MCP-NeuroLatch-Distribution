@@ -456,7 +456,7 @@ Quick administration, notification menu and web administration.
 
 
 <table>
-<tr><td width="25%"><strong>Rust</strong><br>STDIO / HTTP</td><td width="25%"><strong>512 MiB</strong><br>File ceiling · SHA-256</td><td width="25%"><strong>33</strong><br>Maximum with consent · STDIO</td><td width="25%"><strong>9</strong><br>UI languages</td></tr>
+<tr><td width="25%"><strong>Rust</strong><br>STDIO / HTTP</td><td width="25%"><strong>512 MiB</strong><br>File ceiling · SHA-256</td><td width="25%"><strong>143</strong><br>Catalogue identifiers</td><td width="25%"><strong>9</strong><br>UI languages</td></tr>
 </table>
 
 ### Access profiles
@@ -464,15 +464,14 @@ Quick administration, notification menu and web administration.
 | MCP | Tools |
 | --- | ---: |
 | Diagnostics only | 2 |
-| Read-only workspace | 16 |
-| Standard read/write | 28 |
-| STDIO with additional consent | 33 max |
+| Read-only with consent | 70 |
+| Read/write with consent | 118 |
+
+Measured on Windows x64, Build 77, with no manually disabled tools. Local token-free HTTP and STDIO without file consent: 2 tools. With explicit consent and an authorized workspace: 70 read-only, 118 read/write. The active catalogue depends on permissions, platform and consent.
 
 [↗ MCP tools / JSON-RPC](https://mcp.mestoph.net/docs/mcp-tools.php?lang=en) · [↗ Roadmap](https://mcp.mestoph.net/docs/roadmap.php?lang=en)
 
 ### MCP commands and tools
-
-Build 44: up to 33 Windows and 32 Linux tools over STDIO, versus 28/27 over HTTP. The catalogue reflects effective permissions. File tools require an authorized workspace and explicit consent; writes require a suitable profile. System and internal-process diagnostics require separate STDIO consents.
 
 Engine limits: text 4 MiB, binary ranges 16 MiB, JSON-RPC 64 MiB, archives 64 MiB (32 MiB per member), search 128 MiB. Clients may apply lower limits.
 

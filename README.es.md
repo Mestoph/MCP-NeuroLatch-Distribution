@@ -456,7 +456,7 @@ Administración rápida, menú de notificación y administración web.
 
 
 <table>
-<tr><td width="25%"><strong>Rust</strong><br>STDIO / HTTP</td><td width="25%"><strong>512 MiB</strong><br>Tamaño máximo de archivo · SHA-256</td><td width="25%"><strong>33</strong><br>Máximo con permisos · STDIO</td><td width="25%"><strong>9</strong><br>Idiomas de la interfaz</td></tr>
+<tr><td width="25%"><strong>Rust</strong><br>STDIO / HTTP</td><td width="25%"><strong>512 MiB</strong><br>Tamaño máximo de archivo · SHA-256</td><td width="25%"><strong>143</strong><br>Identificadores del catálogo</td><td width="25%"><strong>9</strong><br>Idiomas de la interfaz</td></tr>
 </table>
 
 ### Perfiles de acceso
@@ -464,15 +464,14 @@ Administración rápida, menú de notificación y administración web.
 | MCP | Herramientas |
 | --- | ---: |
 | Solo diagnóstico | 2 |
-| Espacio de solo lectura | 16 |
-| Lectura y escritura estándar | 28 |
-| STDIO con permisos adicionales | 33 max |
+| Solo lectura con consentimiento | 70 |
+| Lectura/escritura con consentimiento | 118 |
+
+Medido en Windows x64, Build 77, sin herramientas desactivadas manualmente. HTTP local sin token y STDIO sin consentimiento de archivos: 2 herramientas. Con consentimiento explícito y espacio autorizado: 70 de solo lectura, 118 de lectura/escritura. El catálogo activo depende de permisos, plataforma y consentimiento.
 
 [↗ Herramientas MCP / JSON-RPC](https://mcp.mestoph.net/docs/mcp-tools.php?lang=es) · [↗ Hoja de ruta](https://mcp.mestoph.net/docs/roadmap.php?lang=es)
 
 ### Comandos y herramientas MCP
-
-Build 44: hasta 33 herramientas Windows y 32 Linux por STDIO, frente a 28/27 por HTTP. El catálogo refleja los permisos efectivos. Archivos requieren espacio autorizado y consentimiento explícito; escritura, perfil adecuado. Diagnósticos de sistema y procesos internos requieren consentimientos STDIO separados.
 
 Límites del motor: texto 4 MiB, lectura binaria 16 MiB, JSON-RPC 64 MiB, archivos comprimidos 64 MiB (32 MiB por miembro), búsqueda 128 MiB. Los clientes pueden aplicar límites inferiores.
 

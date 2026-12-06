@@ -456,7 +456,7 @@ Administração rápida, menu de notificação e administração web.
 
 
 <table>
-<tr><td width="25%"><strong>Rust</strong><br>STDIO / HTTP</td><td width="25%"><strong>512 MiB</strong><br>Tamanho máximo por ficheiro · SHA-256</td><td width="25%"><strong>33</strong><br>Máximo com consentimento · STDIO</td><td width="25%"><strong>9</strong><br>Idiomas da interface</td></tr>
+<tr><td width="25%"><strong>Rust</strong><br>STDIO / HTTP</td><td width="25%"><strong>512 MiB</strong><br>Tamanho máximo por ficheiro · SHA-256</td><td width="25%"><strong>143</strong><br>Identificadores do catálogo</td><td width="25%"><strong>9</strong><br>Idiomas da interface</td></tr>
 </table>
 
 ### Perfis de acesso
@@ -464,15 +464,14 @@ Administração rápida, menu de notificação e administração web.
 | MCP | Ferramentas |
 | --- | ---: |
 | Apenas diagnóstico | 2 |
-| Espaço só de leitura | 16 |
-| Leitura e escrita padrão | 28 |
-| STDIO com consentimentos adicionais | 33 max |
+| Só leitura com consentimento | 70 |
+| Leitura/escrita com consentimento | 118 |
+
+Medido em Windows x64, Build 77, sem ferramentas desativadas manualmente. HTTP local sem token e STDIO sem consentimento de ficheiros: 2 ferramentas. Com consentimento explícito e espaço autorizado: 70 em leitura, 118 em leitura/escrita. O catálogo ativo depende das permissões, plataforma e consentimento.
 
 [↗ Ferramentas MCP / JSON-RPC](https://mcp.mestoph.net/docs/mcp-tools.php?lang=pt) · [↗ Roteiro](https://mcp.mestoph.net/docs/roadmap.php?lang=pt)
 
 ### Comandos e ferramentas MCP
-
-Build 44: até 33 ferramentas Windows e 32 Linux via STDIO, contra 28/27 via HTTP. O catálogo reflete permissões efetivas. Ficheiros exigem área autorizada e consentimento explícito; escrita exige perfil adequado. Diagnósticos de sistema e processos internos exigem consentimentos STDIO separados.
 
 Limites do motor: texto 4 MiB, leitura binária 16 MiB, JSON-RPC 64 MiB, arquivos 64 MiB (32 MiB por membro), pesquisa 128 MiB. Os clientes podem impor limites inferiores.
 

@@ -407,7 +407,7 @@ Consulta file di testo, prepara modifiche, esamina un’area autorizzata e diagn
 
 
 <table>
-<tr><td width="25%"><strong>Rust</strong><br>STDIO / HTTP</td><td width="25%"><strong>512 MiB</strong><br>Dimensione massima del file · SHA-256</td><td width="25%"><strong>33</strong><br>Massimo con consenso · STDIO</td><td width="25%"><strong>9</strong><br>Lingue dell’interfaccia</td></tr>
+<tr><td width="25%"><strong>Rust</strong><br>STDIO / HTTP</td><td width="25%"><strong>512 MiB</strong><br>Dimensione massima del file · SHA-256</td><td width="25%"><strong>143</strong><br>Identificatori del catalogo</td><td width="25%"><strong>9</strong><br>Lingue dell’interfaccia</td></tr>
 </table>
 
 ### Profili di accesso
@@ -415,15 +415,14 @@ Consulta file di testo, prepara modifiche, esamina un’area autorizzata e diagn
 | MCP | Strumenti |
 | --- | ---: |
 | Solo diagnostica | 2 |
-| Area di lavoro in sola lettura | 16 |
-| Lettura e scrittura standard | 28 |
-| STDIO con consensi aggiuntivi | 33 max |
+| Sola lettura con consenso | 70 |
+| Lettura/scrittura con consenso | 118 |
+
+Misurato su Windows x64, Build 77, senza strumenti disattivati manualmente. HTTP locale senza token e STDIO senza consenso ai file: 2 strumenti. Con consenso esplicito e area autorizzata: 70 in sola lettura, 118 in lettura/scrittura. Il catalogo attivo dipende da permessi, piattaforma e consenso.
 
 [↗ Strumenti MCP / JSON-RPC](https://mcp.mestoph.net/docs/mcp-tools.php?lang=it) · [↗ Tabella di marcia](https://mcp.mestoph.net/docs/roadmap.php?lang=it)
 
 ### Comandi e strumenti MCP
-
-Build 44: fino a 33 strumenti Windows e 32 Linux via STDIO, contro 28/27 via HTTP. Il catalogo riflette i permessi effettivi. File richiedono area autorizzata e consenso esplicito; scrittura richiede profilo adeguato. Diagnostica sistema e processi interni richiede consensi STDIO separati.
 
 Limiti del motore: testo 4 MiB, lettura binaria 16 MiB, JSON-RPC 64 MiB, archivi 64 MiB (32 MiB per membro), ricerca 128 MiB. I client possono imporre limiti inferiori.
 

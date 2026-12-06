@@ -456,7 +456,7 @@ Snelbeheer, meldingsmenu en webbeheer.
 
 
 <table>
-<tr><td width="25%"><strong>Rust</strong><br>STDIO / HTTP</td><td width="25%"><strong>512 MiB</strong><br>Maximale bestandsgrootte · SHA-256</td><td width="25%"><strong>33</strong><br>Maximum met toestemming · STDIO</td><td width="25%"><strong>9</strong><br>Interfacetalen</td></tr>
+<tr><td width="25%"><strong>Rust</strong><br>STDIO / HTTP</td><td width="25%"><strong>512 MiB</strong><br>Maximale bestandsgrootte · SHA-256</td><td width="25%"><strong>143</strong><br>Catalogusidentificatoren</td><td width="25%"><strong>9</strong><br>Interfacetalen</td></tr>
 </table>
 
 ### Toegangsprofielen
@@ -464,15 +464,14 @@ Snelbeheer, meldingsmenu en webbeheer.
 | MCP | Tools |
 | --- | ---: |
 | Alleen diagnostiek | 2 |
-| Alleen-lezen werkruimte | 16 |
-| Standaard lezen en schrijven | 28 |
-| STDIO met extra toestemming | 33 max |
+| Alleen-lezen met toestemming | 70 |
+| Lezen/schrijven met toestemming | 118 |
+
+Gemeten op Windows x64, Build 77, zonder handmatig uitgeschakelde tools. Lokale HTTP zonder token en STDIO zonder bestandstoestemming: 2 tools. Met expliciete toestemming en toegestane werkruimte: 70 alleen-lezen, 118 lezen/schrijven. De actieve catalogus hangt af van rechten, platform en toestemming.
 
 [↗ MCP-tools / JSON-RPC](https://mcp.mestoph.net/docs/mcp-tools.php?lang=nl) · [↗ Roadmap](https://mcp.mestoph.net/docs/roadmap.php?lang=nl)
 
 ### MCP-opdrachten en tools
-
-Build 44: maximaal 33 Windows- en 32 Linux-tools via STDIO, tegenover 28/27 via HTTP. De catalogus volgt de werkelijke rechten. Bestanden vereisen een toegestane werkruimte en expliciete toestemming; schrijven vereist een passend profiel. Systeem- en procesdiagnostiek vereisen afzonderlijke STDIO-toestemming.
 
 Enginelimieten: tekst 4 MiB, binaire leesblokken 16 MiB, JSON-RPC 64 MiB, archieven 64 MiB (32 MiB per lid), zoeken 128 MiB. Clients kunnen lagere limieten hanteren.
 

@@ -456,7 +456,7 @@ Administration rapide, menu de notification et administration web.
 
 
 <table>
-<tr><td width="25%"><strong>Rust</strong><br>STDIO / HTTP</td><td width="25%"><strong>512 MiB</strong><br>Taille maximale par fichier · SHA-256</td><td width="25%"><strong>33</strong><br>Maximum avec consentement · STDIO</td><td width="25%"><strong>9</strong><br>Langues de l’interface</td></tr>
+<tr><td width="25%"><strong>Rust</strong><br>STDIO / HTTP</td><td width="25%"><strong>512 MiB</strong><br>Taille maximale par fichier · SHA-256</td><td width="25%"><strong>143</strong><br>Identifiants du catalogue</td><td width="25%"><strong>9</strong><br>Langues de l’interface</td></tr>
 </table>
 
 ### Profils d’accès
@@ -464,15 +464,14 @@ Administration rapide, menu de notification et administration web.
 | MCP | Outils |
 | --- | ---: |
 | Diagnostics uniquement | 2 |
-| Espace en lecture seule | 16 |
-| Lecture et écriture standard | 28 |
-| STDIO avec consentements supplémentaires | 33 max |
+| Lecture seule avec consentement | 70 |
+| Lecture-écriture avec consentement | 118 |
+
+Mesures sur Windows x64, Build 77, sans outils désactivés manuellement. HTTP local sans jeton et STDIO sans consentement fichier : 2 outils. Avec consentement explicite et espace autorisé : 70 en lecture seule, 118 en lecture-écriture. Le catalogue actif dépend des permissions, de la plateforme et des consentements.
 
 [↗ Commandes et outils MCP](https://mcp.mestoph.net/docs/mcp-tools.php?lang=fr) · [↗ Feuille de route](https://mcp.mestoph.net/docs/roadmap.php?lang=fr)
 
 ### Commandes et outils MCP
-
-Build 44 : jusqu’à 33 outils Windows et 32 Linux en STDIO, contre 28/27 en HTTP. Le catalogue dépend des permissions réellement accordées. Les fichiers exigent un espace autorisé et un consentement explicite ; l’écriture exige un profil adapté. Les diagnostics système et processus internes nécessitent des consentements STDIO distincts.
 
 Plafonds du moteur : texte 4 Mio, lecture binaire 16 Mio, JSON-RPC 64 Mio, archives 64 Mio (32 Mio par membre), recherche 128 Mio. Les clients peuvent appliquer des limites inférieures.
 

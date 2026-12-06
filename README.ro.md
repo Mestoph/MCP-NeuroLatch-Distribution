@@ -456,7 +456,7 @@ Administrare rapidă, meniu de notificare și administrare web.
 
 
 <table>
-<tr><td width="25%"><strong>Rust</strong><br>STDIO / HTTP</td><td width="25%"><strong>512 MiB</strong><br>Dimensiune maximă per fișier · SHA-256</td><td width="25%"><strong>33</strong><br>Maxim cu acord · STDIO</td><td width="25%"><strong>9</strong><br>Limbi ale interfeței</td></tr>
+<tr><td width="25%"><strong>Rust</strong><br>STDIO / HTTP</td><td width="25%"><strong>512 MiB</strong><br>Dimensiune maximă per fișier · SHA-256</td><td width="25%"><strong>143</strong><br>Identificatori de catalog</td><td width="25%"><strong>9</strong><br>Limbi ale interfeței</td></tr>
 </table>
 
 ### Profiluri de acces
@@ -464,15 +464,14 @@ Administrare rapidă, meniu de notificare și administrare web.
 | MCP | Instrumente |
 | --- | ---: |
 | Doar diagnosticare | 2 |
-| Spațiu doar pentru citire | 16 |
-| Citire și scriere standard | 28 |
-| STDIO cu acorduri suplimentare | 33 max |
+| Doar citire cu acord | 70 |
+| Citire/scriere cu acord | 118 |
+
+Măsurat pe Windows x64, Build 77, fără instrumente dezactivate manual. HTTP local fără token și STDIO fără acord pentru fișiere: 2 instrumente. Cu acord explicit și spațiu autorizat: 70 doar citire, 118 citire/scriere. Catalogul activ depinde de permisiuni, platformă și acord.
 
 [↗ Instrumente MCP / JSON-RPC](https://mcp.mestoph.net/docs/mcp-tools.php?lang=ro) · [↗ Foaie de parcurs](https://mcp.mestoph.net/docs/roadmap.php?lang=ro)
 
 ### Comenzi și instrumente MCP
-
-Build 44: până la 33 instrumente Windows și 32 Linux prin STDIO, față de 28/27 prin HTTP. Catalogul reflectă permisiunile efective. Fișierele necesită spațiu autorizat și consimțământ explicit; scrierea necesită profil adecvat. Diagnosticele de sistem și procese interne necesită consimțăminte STDIO separate.
 
 Limitele motorului: text 4 MiB, citire binară 16 MiB, JSON-RPC 64 MiB, arhive 64 MiB (32 MiB per membru), căutare 128 MiB. Clienții pot impune limite mai mici.
 
