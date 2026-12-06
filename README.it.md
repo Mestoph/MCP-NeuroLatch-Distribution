@@ -390,6 +390,8 @@ Consulta file di testo, prepara modifiche, esamina un’area autorizzata e diagn
 | ![Tema chiaro](assets/previews/connections-it-light.png) | ![Tema scuro](assets/previews/connections-it-dark.png) |
 | ![Tema chiaro](assets/previews/settings-it-light.png) | ![Tema scuro](assets/previews/settings-it-dark.png) |
 | ![Tema chiaro](assets/previews/logs-it-light.png) | ![Tema scuro](assets/previews/logs-it-dark.png) |
+| ![Tema chiaro](assets/previews/manual-updates-it-light.png) | ![Tema scuro](assets/previews/manual-updates-it-dark.png) |
+| ![Tema chiaro](assets/previews/preferences-it-light.png) | ![Tema scuro](assets/previews/preferences-it-dark.png) |
 
 </details>
 

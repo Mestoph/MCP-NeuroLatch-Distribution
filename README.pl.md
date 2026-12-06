@@ -390,6 +390,8 @@ Czytaj pliki tekstowe, przygotowuj zmiany, sprawdzaj dozwolony obszar roboczy i 
 | ![Jasny motyw](assets/previews/connections-pl-light.png) | ![Ciemny motyw](assets/previews/connections-pl-dark.png) |
 | ![Jasny motyw](assets/previews/settings-pl-light.png) | ![Ciemny motyw](assets/previews/settings-pl-dark.png) |
 | ![Jasny motyw](assets/previews/logs-pl-light.png) | ![Ciemny motyw](assets/previews/logs-pl-dark.png) |
+| ![Jasny motyw](assets/previews/manual-updates-pl-light.png) | ![Ciemny motyw](assets/previews/manual-updates-pl-dark.png) |
+| ![Jasny motyw](assets/previews/preferences-pl-light.png) | ![Ciemny motyw](assets/previews/preferences-pl-dark.png) |
 
 </details>
 

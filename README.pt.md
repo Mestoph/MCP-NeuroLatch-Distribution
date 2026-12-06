@@ -390,6 +390,8 @@ Consulta ficheiros de texto, prepara alterações, inspeciona um espaço autoriz
 | ![Tema claro](assets/previews/connections-pt-light.png) | ![Tema escuro](assets/previews/connections-pt-dark.png) |
 | ![Tema claro](assets/previews/settings-pt-light.png) | ![Tema escuro](assets/previews/settings-pt-dark.png) |
 | ![Tema claro](assets/previews/logs-pt-light.png) | ![Tema escuro](assets/previews/logs-pt-dark.png) |
+| ![Tema claro](assets/previews/manual-updates-pt-light.png) | ![Tema escuro](assets/previews/manual-updates-pt-dark.png) |
+| ![Tema claro](assets/previews/preferences-pt-light.png) | ![Tema escuro](assets/previews/preferences-pt-dark.png) |
 
 </details>
 

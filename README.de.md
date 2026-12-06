@@ -390,6 +390,8 @@ Textdateien lesen, Änderungen vorbereiten, freigegebene Arbeitsbereiche prüfen
 | ![Helles Design](assets/previews/connections-de-light.png) | ![Dunkles Design](assets/previews/connections-de-dark.png) |
 | ![Helles Design](assets/previews/settings-de-light.png) | ![Dunkles Design](assets/previews/settings-de-dark.png) |
 | ![Helles Design](assets/previews/logs-de-light.png) | ![Dunkles Design](assets/previews/logs-de-dark.png) |
+| ![Helles Design](assets/previews/manual-updates-de-light.png) | ![Dunkles Design](assets/previews/manual-updates-de-dark.png) |
+| ![Helles Design](assets/previews/preferences-de-light.png) | ![Dunkles Design](assets/previews/preferences-de-dark.png) |
 
 </details>
 

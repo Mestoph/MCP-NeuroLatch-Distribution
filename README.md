@@ -390,6 +390,8 @@ Work with project text files, prepare changes, inspect a workspace and diagnose 
 | ![Light theme](assets/previews/connections-en-light.png) | ![Dark theme](assets/previews/connections-en-dark.png) |
 | ![Light theme](assets/previews/settings-en-light.png) | ![Dark theme](assets/previews/settings-en-dark.png) |
 | ![Light theme](assets/previews/logs-en-light.png) | ![Dark theme](assets/previews/logs-en-dark.png) |
+| ![Light theme](assets/previews/manual-updates-en-light.png) | ![Dark theme](assets/previews/manual-updates-en-dark.png) |
+| ![Light theme](assets/previews/preferences-en-light.png) | ![Dark theme](assets/previews/preferences-en-dark.png) |
 
 </details>
 

@@ -390,6 +390,8 @@ Consultez les fichiers texte de vos projets, préparez des modifications, explor
 | ![Thème clair](assets/previews/connections-fr-light.png) | ![Thème sombre](assets/previews/connections-fr-dark.png) |
 | ![Thème clair](assets/previews/settings-fr-light.png) | ![Thème sombre](assets/previews/settings-fr-dark.png) |
 | ![Thème clair](assets/previews/logs-fr-light.png) | ![Thème sombre](assets/previews/logs-fr-dark.png) |
+| ![Thème clair](assets/previews/manual-updates-fr-light.png) | ![Thème sombre](assets/previews/manual-updates-fr-dark.png) |
+| ![Thème clair](assets/previews/preferences-fr-light.png) | ![Thème sombre](assets/previews/preferences-fr-dark.png) |
 
 </details>
 

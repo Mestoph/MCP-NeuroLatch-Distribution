@@ -390,6 +390,8 @@ Consulta archivos de texto, prepara cambios, inspecciona un espacio autorizado y
 | ![Tema claro](assets/previews/connections-es-light.png) | ![Tema oscuro](assets/previews/connections-es-dark.png) |
 | ![Tema claro](assets/previews/settings-es-light.png) | ![Tema oscuro](assets/previews/settings-es-dark.png) |
 | ![Tema claro](assets/previews/logs-es-light.png) | ![Tema oscuro](assets/previews/logs-es-dark.png) |
+| ![Tema claro](assets/previews/manual-updates-es-light.png) | ![Tema oscuro](assets/previews/manual-updates-es-dark.png) |
+| ![Tema claro](assets/previews/preferences-es-light.png) | ![Tema oscuro](assets/previews/preferences-es-dark.png) |
 
 </details>
 

@@ -390,6 +390,8 @@ Lees tekstbestanden, bereid wijzigingen voor, bekijk een toegestane werkruimte e
 | ![Licht thema](assets/previews/connections-nl-light.png) | ![Donker thema](assets/previews/connections-nl-dark.png) |
 | ![Licht thema](assets/previews/settings-nl-light.png) | ![Donker thema](assets/previews/settings-nl-dark.png) |
 | ![Licht thema](assets/previews/logs-nl-light.png) | ![Donker thema](assets/previews/logs-nl-dark.png) |
+| ![Licht thema](assets/previews/manual-updates-nl-light.png) | ![Donker thema](assets/previews/manual-updates-nl-dark.png) |
+| ![Licht thema](assets/previews/preferences-nl-light.png) | ![Donker thema](assets/previews/preferences-nl-dark.png) |
 
 </details>
 

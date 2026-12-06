@@ -390,6 +390,8 @@ Consultă fișiere text, pregătește modificări, inspectează un spațiu autor
 | ![Temă luminoasă](assets/previews/connections-ro-light.png) | ![Temă întunecată](assets/previews/connections-ro-dark.png) |
 | ![Temă luminoasă](assets/previews/settings-ro-light.png) | ![Temă întunecată](assets/previews/settings-ro-dark.png) |
 | ![Temă luminoasă](assets/previews/logs-ro-light.png) | ![Temă întunecată](assets/previews/logs-ro-dark.png) |
+| ![Temă luminoasă](assets/previews/manual-updates-ro-light.png) | ![Temă întunecată](assets/previews/manual-updates-ro-dark.png) |
+| ![Temă luminoasă](assets/previews/preferences-ro-light.png) | ![Temă întunecată](assets/previews/preferences-ro-dark.png) |
 
 </details>
 
