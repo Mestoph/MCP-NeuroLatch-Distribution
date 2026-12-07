@@ -40,7 +40,7 @@ MCP-NeuroLatch is an independent personal project developed with passion in my s
 
 Build 80 (1.0.1): hardened HTTP and JSON controls. Duplicate control headers and duplicate JSON keys are rejected. Saving settings now respects the same 16 KiB limit as reading, without overwriting a valid configuration when the limit is exceeded. Development tests passed on Windows x64 and Debian WSL: 315 Rust tests, 512 MiB transfer resumption, SHA-256 verification and crash recovery. RustSec audit: no known vulnerabilities detected, three unchanged maintenance warnings.
 
-Published release scope: Windows x64 (ZIP, MSI, EXE) and 14 Linux distributions. All 14 Linux packages ran under WSL or QEMU; all nine DEB/RPM variants passed installation, upgrade and removal under Debian 13 or Fedora 45. ARM tests were emulated and ARM desktop checks were headless. Windows ARM64 remain private. Packages are unsigned; RPM requires glibc 2.39 or later. SHA-256 checks integrity, not a digital signature. The x64 MSI and EXE installers passed quiet-mode lifecycle tests in Windows Sandbox: Build 79 installation, upgrade to 80, downgrade rejection and removal preserving user data. They are unsigned.
+Published release scope: Windows x64 and ARM64 (ZIP, MSI, EXE) and 14 Linux distributions. All 14 Linux packages ran under WSL or QEMU; all nine DEB/RPM variants passed installation, upgrade and removal under Debian 13 or Fedora 45. ARM tests were emulated and ARM desktop checks were headless. Windows ARM64 is available as ZIP, MSI and EXE for community feedback. Native runtime testing has not been performed. Packages are unsigned; RPM requires glibc 2.39 or later. SHA-256 checks integrity, not a digital signature. The x64 MSI and EXE installers passed quiet-mode lifecycle tests in Windows Sandbox: Build 79 installation, upgrade to 80, downgrade rejection and removal preserving user data. They are unsigned.
 
 History: availability statements for older builds describe their status at the time, not the current release.
 
@@ -137,7 +137,12 @@ Measured on Windows x64, Build 77, with no manually disabled tools. Local token-
 | Linux ARM64 | Engine and desktop: DEB, RPM, TAR.GZ — Available |
 | Raspberry Pi ARMv7 | Engine: DEB, TAR.GZ — Available |
 | Windows x64 (MSI / EXE) | MSI / EXE — Available |
-| Windows ARM64 (ZIP / MSI / EXE) | Planned — not available for download |
+| Windows ARM64 (ZIP / MSI / EXE) | ZIP / MSI / EXE — Available |
+
+
+Windows ARM64 is available as ZIP, MSI and EXE for community feedback. Native runtime testing has not been performed.
+
+Windows ARM64: [ZIP](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.1-build.80/MCP-NeuroLatch-1.0.1%2Bbuild.80-windows-arm64-portable.zip) · [EXE](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.1-build.80/MCP-NeuroLatch-1.0.1%2Bbuild.80-windows-arm64-setup.exe) · [Notices](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.1-build.80/MCP-NeuroLatch-1.0.1%2Bbuild.80-windows-arm64-third-party-notices.zip) · [WiX (MS-RL)](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.1-build.80/MCP-NeuroLatch-1.0.1%2Bbuild.80-windows-arm64-wix-source-companion.zip) · [MSI](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.1-build.80/MCP-NeuroLatch-1.0.1%2Bbuild.80-windows-arm64.msi) · [SHA-256](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.1-build.80/SHA256SUMS-WINDOWS-ARM64.txt)
 
 
 MCP-NeuroLatch is an independent project. Compatibility may vary by hardware and operating system. Report issues on GitHub with the version, system and reproduction steps, without personal data or secrets. [Report an issue](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/issues).

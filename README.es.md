@@ -40,7 +40,7 @@ MCP-NeuroLatch es un proyecto personal independiente que desarrollo con pasión 
 
 Build 80 (1.0.1): refuerzo de los controles HTTP y JSON. Se rechazan las cabeceras de control repetidas y las claves JSON duplicadas. El guardado de ajustes respeta el mismo límite de 16 KiB que la lectura, sin sobrescribir una configuración válida si se supera el límite. Pruebas de desarrollo superadas en Windows x64 y Debian WSL: 315 pruebas Rust, reanudación de transferencias de 512 MiB, verificación SHA-256 y recuperación tras fallos. Auditoría RustSec: ninguna vulnerabilidad conocida detectada, tres avisos de mantenimiento sin cambios.
 
-Publicación: Windows x64 (ZIP, MSI, EXE) y 14 distribuciones Linux. Los 14 paquetes Linux se ejecutaron bajo WSL o QEMU; las nueve variantes DEB/RPM superaron la instalación, actualización y desinstalación en Debian 13 o Fedora 45. Las pruebas ARM fueron emuladas y las pruebas de escritorio ARM se realizaron sin interfaz gráfica. Windows ARM64 permanecen privados. Los paquetes no están firmados; RPM requiere glibc 2.39 o posterior. SHA-256 comprueba la integridad, no una firma digital. Los instaladores MSI y EXE x64 superaron las pruebas silenciosas en Windows Sandbox: instalación de Build 79, actualización a 80, rechazo de la regresión y desinstalación conservando los datos del usuario. No están firmados.
+Publicación: Windows x64 y ARM64 (ZIP, MSI, EXE) y 14 distribuciones Linux. Los 14 paquetes Linux se ejecutaron bajo WSL o QEMU; las nueve variantes DEB/RPM superaron la instalación, actualización y desinstalación en Debian 13 o Fedora 45. Las pruebas ARM fueron emuladas y las pruebas de escritorio ARM se realizaron sin interfaz gráfica. Windows ARM64 está disponible en ZIP, MSI y EXE para recibir comentarios de usuarios. No se han realizado pruebas de ejecución nativa. Los paquetes no están firmados; RPM requiere glibc 2.39 o posterior. SHA-256 comprueba la integridad, no una firma digital. Los instaladores MSI y EXE x64 superaron las pruebas silenciosas en Windows Sandbox: instalación de Build 79, actualización a 80, rechazo de la regresión y desinstalación conservando los datos del usuario. No están firmados.
 
 Historial: la disponibilidad indicada para builds anteriores corresponde a su momento, no a la versión actual.
 
@@ -137,7 +137,12 @@ Medido en Windows x64, Build 77, sin herramientas desactivadas manualmente. HTTP
 | Linux ARM64 | Motor y escritorio: DEB, RPM, TAR.GZ — Disponible |
 | Raspberry Pi ARMv7 | Motor: DEB, TAR.GZ — Disponible |
 | Windows x64 (MSI / EXE) | MSI / EXE — Disponible |
-| Windows ARM64 (ZIP / MSI / EXE) | Previsto — no disponible para descarga |
+| Windows ARM64 (ZIP / MSI / EXE) | ZIP / MSI / EXE — Disponible |
+
+
+Windows ARM64 está disponible en ZIP, MSI y EXE para recibir comentarios de usuarios. No se han realizado pruebas de ejecución nativa.
+
+Windows ARM64: [ZIP](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.1-build.80/MCP-NeuroLatch-1.0.1%2Bbuild.80-windows-arm64-portable.zip) · [EXE](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.1-build.80/MCP-NeuroLatch-1.0.1%2Bbuild.80-windows-arm64-setup.exe) · [Notices](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.1-build.80/MCP-NeuroLatch-1.0.1%2Bbuild.80-windows-arm64-third-party-notices.zip) · [WiX (MS-RL)](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.1-build.80/MCP-NeuroLatch-1.0.1%2Bbuild.80-windows-arm64-wix-source-companion.zip) · [MSI](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.1-build.80/MCP-NeuroLatch-1.0.1%2Bbuild.80-windows-arm64.msi) · [SHA-256](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.1-build.80/SHA256SUMS-WINDOWS-ARM64.txt)
 
 
 MCP-NeuroLatch es un proyecto independiente. La compatibilidad puede variar según el hardware y el sistema operativo. Informe de los problemas en GitHub con la versión, el sistema y los pasos para reproducirlos, sin datos personales ni secretos. [Informar de un problema](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/issues).

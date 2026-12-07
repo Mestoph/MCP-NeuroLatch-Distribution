@@ -40,7 +40,7 @@ MCP-NeuroLatch to niezależny projekt osobisty rozwijany z pasją w wolnym czasi
 
 Build 80 (1.0.1): wzmocnienie kontroli HTTP i JSON. Powtarzające się nagłówki sterujące oraz zduplikowane klucze JSON są odrzucane. Zapis ustawień podlega temu samemu limitowi 16 KiB co odczyt, bez nadpisywania poprawnej konfiguracji po przekroczeniu limitu. Testy rozwojowe w Windows x64 i Debian WSL zakończone pomyślnie: 315 testów Rust, wznawianie transferów 512 MiB, weryfikacja SHA-256 i odzyskiwanie po awarii. Audyt RustSec: nie wykryto znanych podatności, trzy niezmienione ostrzeżenia dotyczące utrzymania.
 
-Zakres publikacji: Windows x64 (ZIP, MSI, EXE) i 14 dystrybucji Linux. Wszystkie 14 pakietów Linux uruchomiono w WSL lub QEMU; dziewięć wariantów DEB/RPM przeszło instalację, aktualizację i odinstalowanie w Debian 13 lub Fedora 45. Testy ARM były emulowane, a testy Desktop ARM wykonano bez interfejsu graficznego. Windows ARM64 pozostają prywatne. Pakiety nie są podpisane; RPM wymaga glibc 2.39 lub nowszej. SHA-256 sprawdza integralność, nie podpis cyfrowy. Instalatory MSI i EXE x64 przeszły testy w trybie cichym w Windows Sandbox: instalację Build 79, aktualizację do 80, odrzucenie obniżenia wersji i odinstalowanie z zachowaniem danych użytkownika. Nie są podpisane.
+Zakres publikacji: Windows x64 i ARM64 (ZIP, MSI, EXE) i 14 dystrybucji Linux. Wszystkie 14 pakietów Linux uruchomiono w WSL lub QEMU; dziewięć wariantów DEB/RPM przeszło instalację, aktualizację i odinstalowanie w Debian 13 lub Fedora 45. Testy ARM były emulowane, a testy Desktop ARM wykonano bez interfejsu graficznego. Windows ARM64 jest dostępny w formatach ZIP, MSI i EXE w celu zebrania opinii użytkowników. Nie wykonano testów natywnego uruchomienia. Pakiety nie są podpisane; RPM wymaga glibc 2.39 lub nowszej. SHA-256 sprawdza integralność, nie podpis cyfrowy. Instalatory MSI i EXE x64 przeszły testy w trybie cichym w Windows Sandbox: instalację Build 79, aktualizację do 80, odrzucenie obniżenia wersji i odinstalowanie z zachowaniem danych użytkownika. Nie są podpisane.
 
 Historia: informacje o dostępności starszych buildów dotyczą ich ówczesnego stanu, nie aktualnej wersji.
 
@@ -137,7 +137,12 @@ Pomiar na Windows x64, Build 77, bez ręcznie wyłączonych narzędzi. Lokalne H
 | Linux ARM64 | Silnik i pulpit: DEB, RPM, TAR.GZ — Dostępne |
 | Raspberry Pi ARMv7 | Silnik: DEB, TAR.GZ — Dostępne |
 | Windows x64 (MSI / EXE) | MSI / EXE — Dostępne |
-| Windows ARM64 (ZIP / MSI / EXE) | Planowane — niedostępne do pobrania |
+| Windows ARM64 (ZIP / MSI / EXE) | ZIP / MSI / EXE — Dostępne |
+
+
+Windows ARM64 jest dostępny w formatach ZIP, MSI i EXE w celu zebrania opinii użytkowników. Nie wykonano testów natywnego uruchomienia.
+
+Windows ARM64: [ZIP](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.1-build.80/MCP-NeuroLatch-1.0.1%2Bbuild.80-windows-arm64-portable.zip) · [EXE](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.1-build.80/MCP-NeuroLatch-1.0.1%2Bbuild.80-windows-arm64-setup.exe) · [Notices](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.1-build.80/MCP-NeuroLatch-1.0.1%2Bbuild.80-windows-arm64-third-party-notices.zip) · [WiX (MS-RL)](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.1-build.80/MCP-NeuroLatch-1.0.1%2Bbuild.80-windows-arm64-wix-source-companion.zip) · [MSI](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.1-build.80/MCP-NeuroLatch-1.0.1%2Bbuild.80-windows-arm64.msi) · [SHA-256](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.1-build.80/SHA256SUMS-WINDOWS-ARM64.txt)
 
 
 MCP-NeuroLatch to niezależny projekt. Zgodność może zależeć od sprzętu i systemu operacyjnego. Zgłaszaj problemy na GitHub, podając wersję, system i kroki odtworzenia, bez danych osobowych i sekretów. [Zgłoś problem](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/issues).

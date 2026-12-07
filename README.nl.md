@@ -40,7 +40,7 @@ MCP-NeuroLatch is een onafhankelijk persoonlijk project dat ik met passie in mij
 
 Build 80 (1.0.1): strengere HTTP- en JSON-controles. Dubbele controleheaders en dubbele JSON-sleutels worden geweigerd. Bij het opslaan van instellingen geldt dezelfde grens van 16 KiB als bij het lezen; een geldige configuratie wordt bij overschrijding niet overschreven. Ontwikkelingstests onder Windows x64 en Debian WSL zijn geslaagd: 315 Rust-tests, hervatting van overdrachten van 512 MiB, SHA-256-controle en crashherstel. RustSec-audit: geen bekende kwetsbaarheden gevonden, drie ongewijzigde onderhoudswaarschuwingen.
 
-Gepubliceerde release: Windows x64 (ZIP, MSI, EXE) en 14 Linux-distributies. Alle 14 Linux-pakketten draaiden onder WSL of QEMU; alle negen DEB/RPM-varianten doorstonden installatie, upgrade en verwijdering onder Debian 13 of Fedora 45. ARM-tests zijn geëmuleerd en ARM-desktoptests vonden zonder grafische omgeving plaats. Windows ARM64 blijven privé. Pakketten zijn niet ondertekend; RPM vereist glibc 2.39 of hoger. SHA-256 controleert integriteit, geen digitale handtekening. De x64-installatieprogramma’s MSI en EXE doorstonden stille tests in Windows Sandbox: installatie van Build 79, upgrade naar 80, weigering van downgrade en verwijdering met behoud van gebruikersgegevens. Ze zijn niet ondertekend.
+Gepubliceerde release: Windows x64 en ARM64 (ZIP, MSI, EXE) en 14 Linux-distributies. Alle 14 Linux-pakketten draaiden onder WSL of QEMU; alle negen DEB/RPM-varianten doorstonden installatie, upgrade en verwijdering onder Debian 13 of Fedora 45. ARM-tests zijn geëmuleerd en ARM-desktoptests vonden zonder grafische omgeving plaats. Windows ARM64 is beschikbaar als ZIP, MSI en EXE voor gebruikersfeedback. Native uitvoeringstests zijn niet uitgevoerd. Pakketten zijn niet ondertekend; RPM vereist glibc 2.39 of hoger. SHA-256 controleert integriteit, geen digitale handtekening. De x64-installatieprogramma’s MSI en EXE doorstonden stille tests in Windows Sandbox: installatie van Build 79, upgrade naar 80, weigering van downgrade en verwijdering met behoud van gebruikersgegevens. Ze zijn niet ondertekend.
 
 Geschiedenis: beschikbaarheidsmeldingen van oudere builds gelden voor dat moment, niet voor de huidige release.
 
@@ -137,7 +137,12 @@ Gemeten op Windows x64, Build 77, zonder handmatig uitgeschakelde tools. Lokale 
 | Linux ARM64 | Engine en desktop: DEB, RPM, TAR.GZ — Beschikbaar |
 | Raspberry Pi ARMv7 | Engine: DEB, TAR.GZ — Beschikbaar |
 | Windows x64 (MSI / EXE) | MSI / EXE — Beschikbaar |
-| Windows ARM64 (ZIP / MSI / EXE) | Gepland — niet beschikbaar om te downloaden |
+| Windows ARM64 (ZIP / MSI / EXE) | ZIP / MSI / EXE — Beschikbaar |
+
+
+Windows ARM64 is beschikbaar als ZIP, MSI en EXE voor gebruikersfeedback. Native uitvoeringstests zijn niet uitgevoerd.
+
+Windows ARM64: [ZIP](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.1-build.80/MCP-NeuroLatch-1.0.1%2Bbuild.80-windows-arm64-portable.zip) · [EXE](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.1-build.80/MCP-NeuroLatch-1.0.1%2Bbuild.80-windows-arm64-setup.exe) · [Notices](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.1-build.80/MCP-NeuroLatch-1.0.1%2Bbuild.80-windows-arm64-third-party-notices.zip) · [WiX (MS-RL)](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.1-build.80/MCP-NeuroLatch-1.0.1%2Bbuild.80-windows-arm64-wix-source-companion.zip) · [MSI](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.1-build.80/MCP-NeuroLatch-1.0.1%2Bbuild.80-windows-arm64.msi) · [SHA-256](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.1-build.80/SHA256SUMS-WINDOWS-ARM64.txt)
 
 
 MCP-NeuroLatch is een onafhankelijk project. Compatibiliteit kan per hardware en besturingssysteem verschillen. Meld problemen op GitHub met de versie, het systeem en stappen om het probleem te reproduceren, zonder persoonsgegevens of geheimen. [Probleem melden](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/issues).

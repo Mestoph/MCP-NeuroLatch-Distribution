@@ -40,7 +40,7 @@ MCP-NeuroLatch este un proiect personal independent, dezvoltat cu pasiune în ti
 
 Build 80 (1.0.1): consolidarea controalelor HTTP și JSON. Anteturile de control repetate și cheile JSON duplicate sunt respinse. Salvarea setărilor respectă aceeași limită de 16 KiB ca citirea, fără a suprascrie o configurație validă dacă limita este depășită. Testele de dezvoltare au trecut pe Windows x64 și Debian WSL: 315 teste Rust, reluarea transferurilor de 512 MiB, verificare SHA-256 și recuperare după blocare. Audit RustSec: nicio vulnerabilitate cunoscută detectată, trei avertismente de mentenanță neschimbate.
 
-Publicare: Windows x64 (ZIP, MSI, EXE) și 14 distribuții Linux. Toate cele 14 pachete Linux au rulat în WSL sau QEMU; cele nouă variante DEB/RPM au trecut instalarea, actualizarea și dezinstalarea în Debian 13 sau Fedora 45. Testele ARM au fost emulate, iar verificările Desktop ARM au fost fără interfață grafică. Windows ARM64 rămân private. Pachetele nu sunt semnate; RPM necesită glibc 2.39 sau o versiune ulterioară. SHA-256 verifică integritatea, nu o semnătură digitală. Instalatoarele MSI și EXE x64 au trecut testele silențioase în Windows Sandbox: instalarea Build 79, actualizarea la 80, refuzul revenirii la versiunea veche și dezinstalarea cu păstrarea datelor utilizatorului. Nu sunt semnate.
+Publicare: Windows x64 și ARM64 (ZIP, MSI, EXE) și 14 distribuții Linux. Toate cele 14 pachete Linux au rulat în WSL sau QEMU; cele nouă variante DEB/RPM au trecut instalarea, actualizarea și dezinstalarea în Debian 13 sau Fedora 45. Testele ARM au fost emulate, iar verificările Desktop ARM au fost fără interfață grafică. Windows ARM64 este disponibil în formatele ZIP, MSI și EXE pentru feedbackul utilizatorilor. Nu au fost efectuate teste de execuție nativă. Pachetele nu sunt semnate; RPM necesită glibc 2.39 sau o versiune ulterioară. SHA-256 verifică integritatea, nu o semnătură digitală. Instalatoarele MSI și EXE x64 au trecut testele silențioase în Windows Sandbox: instalarea Build 79, actualizarea la 80, refuzul revenirii la versiunea veche și dezinstalarea cu păstrarea datelor utilizatorului. Nu sunt semnate.
 
 Istoric: disponibilitatea build-urilor anterioare descrie starea lor de atunci, nu versiunea curentă.
 
@@ -137,7 +137,12 @@ Măsurat pe Windows x64, Build 77, fără instrumente dezactivate manual. HTTP l
 | Linux ARM64 | Motor și desktop: DEB, RPM, TAR.GZ — Disponibil |
 | Raspberry Pi ARMv7 | Motor: DEB, TAR.GZ — Disponibil |
 | Windows x64 (MSI / EXE) | MSI / EXE — Disponibil |
-| Windows ARM64 (ZIP / MSI / EXE) | Planificat — indisponibil pentru descărcare |
+| Windows ARM64 (ZIP / MSI / EXE) | ZIP / MSI / EXE — Disponibil |
+
+
+Windows ARM64 este disponibil în formatele ZIP, MSI și EXE pentru feedbackul utilizatorilor. Nu au fost efectuate teste de execuție nativă.
+
+Windows ARM64: [ZIP](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.1-build.80/MCP-NeuroLatch-1.0.1%2Bbuild.80-windows-arm64-portable.zip) · [EXE](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.1-build.80/MCP-NeuroLatch-1.0.1%2Bbuild.80-windows-arm64-setup.exe) · [Notices](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.1-build.80/MCP-NeuroLatch-1.0.1%2Bbuild.80-windows-arm64-third-party-notices.zip) · [WiX (MS-RL)](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.1-build.80/MCP-NeuroLatch-1.0.1%2Bbuild.80-windows-arm64-wix-source-companion.zip) · [MSI](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.1-build.80/MCP-NeuroLatch-1.0.1%2Bbuild.80-windows-arm64.msi) · [SHA-256](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.1-build.80/SHA256SUMS-WINDOWS-ARM64.txt)
 
 
 MCP-NeuroLatch este un proiect independent. Compatibilitatea poate varia în funcție de hardware și sistemul de operare. Raportați problemele pe GitHub cu versiunea, sistemul și pașii de reproducere, fără date personale sau secrete. [Raportează o problemă](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/issues).

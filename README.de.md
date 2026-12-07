@@ -40,7 +40,7 @@ MCP-NeuroLatch ist ein unabhängiges persönliches Projekt, das ich mit Leidensc
 
 Build 80 (1.0.1): verschärfte HTTP- und JSON-Kontrollen. Doppelte Steuerungsheader und JSON-Schlüssel werden abgelehnt. Beim Speichern von Einstellungen gilt dieselbe Grenze von 16 KiB wie beim Lesen; bei Überschreitung bleibt die gültige Konfiguration erhalten. Entwicklungstests unter Windows x64 und Debian WSL bestanden: 315 Rust-Tests, Wiederaufnahme von 512-MiB-Transfers, SHA-256-Prüfung und Wiederherstellung nach Absturz. RustSec-Audit: keine bekannten Schwachstellen gefunden, drei unveränderte Wartungswarnungen.
 
-Veröffentlichungsumfang: Windows x64 (ZIP, MSI, EXE) und 14 Linux-Distributionen. Alle 14 Linux-Pakete wurden unter WSL oder QEMU ausgeführt; alle neun DEB/RPM-Varianten bestanden Installation, Upgrade und Deinstallation unter Debian 13 oder Fedora 45. ARM-Tests wurden emuliert, ARM-Desktop-Tests ohne grafische Oberfläche durchgeführt. Windows ARM64 bleiben privat. Die Pakete sind unsigniert; RPM benötigt glibc 2.39 oder neuer. SHA-256 prüft Integrität, keine digitale Signatur. Die x64-MSI- und EXE-Installer bestanden unbeaufsichtigte Tests in Windows Sandbox: Installation von Build 79, Upgrade auf 80, Ablehnung eines Downgrades und Deinstallation unter Erhalt der Benutzerdaten. Sie sind unsigniert.
+Veröffentlichungsumfang: Windows x64 und ARM64 (ZIP, MSI, EXE) und 14 Linux-Distributionen. Alle 14 Linux-Pakete wurden unter WSL oder QEMU ausgeführt; alle neun DEB/RPM-Varianten bestanden Installation, Upgrade und Deinstallation unter Debian 13 oder Fedora 45. ARM-Tests wurden emuliert, ARM-Desktop-Tests ohne grafische Oberfläche durchgeführt. Windows ARM64 ist als ZIP, MSI und EXE für Nutzerrückmeldungen verfügbar. Native Laufzeittests wurden nicht durchgeführt. Die Pakete sind unsigniert; RPM benötigt glibc 2.39 oder neuer. SHA-256 prüft Integrität, keine digitale Signatur. Die x64-MSI- und EXE-Installer bestanden unbeaufsichtigte Tests in Windows Sandbox: Installation von Build 79, Upgrade auf 80, Ablehnung eines Downgrades und Deinstallation unter Erhalt der Benutzerdaten. Sie sind unsigniert.
 
 Historie: Verfügbarkeitsangaben älterer Builds gelten für den damaligen Stand, nicht für die aktuelle Version.
 
@@ -137,7 +137,12 @@ Gemessen unter Windows x64, Build 77, ohne manuell deaktivierte Werkzeuge. Lokal
 | Linux ARM64 | Engine und Desktop: DEB, RPM, TAR.GZ — Verfügbar |
 | Raspberry Pi ARMv7 | Engine: DEB, TAR.GZ — Verfügbar |
 | Windows x64 (MSI / EXE) | MSI / EXE — Verfügbar |
-| Windows ARM64 (ZIP / MSI / EXE) | Geplant — nicht zum Download verfügbar |
+| Windows ARM64 (ZIP / MSI / EXE) | ZIP / MSI / EXE — Verfügbar |
+
+
+Windows ARM64 ist als ZIP, MSI und EXE für Nutzerrückmeldungen verfügbar. Native Laufzeittests wurden nicht durchgeführt.
+
+Windows ARM64: [ZIP](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.1-build.80/MCP-NeuroLatch-1.0.1%2Bbuild.80-windows-arm64-portable.zip) · [EXE](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.1-build.80/MCP-NeuroLatch-1.0.1%2Bbuild.80-windows-arm64-setup.exe) · [Notices](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.1-build.80/MCP-NeuroLatch-1.0.1%2Bbuild.80-windows-arm64-third-party-notices.zip) · [WiX (MS-RL)](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.1-build.80/MCP-NeuroLatch-1.0.1%2Bbuild.80-windows-arm64-wix-source-companion.zip) · [MSI](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.1-build.80/MCP-NeuroLatch-1.0.1%2Bbuild.80-windows-arm64.msi) · [SHA-256](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.1-build.80/SHA256SUMS-WINDOWS-ARM64.txt)
 
 
 MCP-NeuroLatch ist ein unabhängiges Projekt. Die Kompatibilität kann je nach Hardware und Betriebssystem variieren. Melden Sie Probleme auf GitHub mit Version, System und Schritten zur Reproduktion, ohne personenbezogene Daten oder Geheimnisse. [Problem melden](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/issues).

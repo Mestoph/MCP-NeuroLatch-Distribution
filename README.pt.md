@@ -40,7 +40,7 @@ MCP-NeuroLatch é um projeto pessoal independente que desenvolvo com paixão nos
 
 Build 80 (1.0.1): reforço dos controlos HTTP e JSON. Cabeçalhos de controlo repetidos e chaves JSON duplicadas são rejeitados. A gravação das definições respeita o mesmo limite de 16 KiB da leitura, sem substituir uma configuração válida quando o limite é excedido. Testes de desenvolvimento concluídos com sucesso em Windows x64 e Debian WSL: 315 testes Rust, retoma de transferências de 512 MiB, verificação SHA-256 e recuperação após falha. Auditoria RustSec: nenhuma vulnerabilidade conhecida detetada, três avisos de manutenção inalterados.
 
-Publicação: Windows x64 (ZIP, MSI, EXE) e 14 distribuições Linux. Os 14 pacotes Linux foram executados em WSL ou QEMU; as nove variantes DEB/RPM passaram pela instalação, atualização e remoção em Debian 13 ou Fedora 45. Os testes ARM foram emulados e os testes Desktop ARM realizados sem interface gráfica. Windows ARM64 permanecem privados. Os pacotes não estão assinados; RPM requer glibc 2.39 ou posterior. SHA-256 verifica a integridade, não uma assinatura digital. Os instaladores MSI e EXE x64 passaram nos testes silenciosos no Windows Sandbox: instalação do Build 79, atualização para 80, recusa de regressão e remoção preservando os dados do utilizador. Não estão assinados.
+Publicação: Windows x64 e ARM64 (ZIP, MSI, EXE) e 14 distribuições Linux. Os 14 pacotes Linux foram executados em WSL ou QEMU; as nove variantes DEB/RPM passaram pela instalação, atualização e remoção em Debian 13 ou Fedora 45. Os testes ARM foram emulados e os testes Desktop ARM realizados sem interface gráfica. Windows ARM64 está disponível em ZIP, MSI e EXE para receber comentários dos utilizadores. Não foram efetuados testes de execução nativa. Os pacotes não estão assinados; RPM requer glibc 2.39 ou posterior. SHA-256 verifica a integridade, não uma assinatura digital. Os instaladores MSI e EXE x64 passaram nos testes silenciosos no Windows Sandbox: instalação do Build 79, atualização para 80, recusa de regressão e remoção preservando os dados do utilizador. Não estão assinados.
 
 Histórico: a disponibilidade dos builds anteriores corresponde ao seu estado na altura, não à versão atual.
 
@@ -137,7 +137,12 @@ Medido em Windows x64, Build 77, sem ferramentas desativadas manualmente. HTTP l
 | Linux ARM64 | Motor e ambiente de trabalho: DEB, RPM, TAR.GZ — Disponível |
 | Raspberry Pi ARMv7 | Motor: DEB, TAR.GZ — Disponível |
 | Windows x64 (MSI / EXE) | MSI / EXE — Disponível |
-| Windows ARM64 (ZIP / MSI / EXE) | Previsto — indisponível para transferência |
+| Windows ARM64 (ZIP / MSI / EXE) | ZIP / MSI / EXE — Disponível |
+
+
+Windows ARM64 está disponível em ZIP, MSI e EXE para receber comentários dos utilizadores. Não foram efetuados testes de execução nativa.
+
+Windows ARM64: [ZIP](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.1-build.80/MCP-NeuroLatch-1.0.1%2Bbuild.80-windows-arm64-portable.zip) · [EXE](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.1-build.80/MCP-NeuroLatch-1.0.1%2Bbuild.80-windows-arm64-setup.exe) · [Notices](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.1-build.80/MCP-NeuroLatch-1.0.1%2Bbuild.80-windows-arm64-third-party-notices.zip) · [WiX (MS-RL)](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.1-build.80/MCP-NeuroLatch-1.0.1%2Bbuild.80-windows-arm64-wix-source-companion.zip) · [MSI](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.1-build.80/MCP-NeuroLatch-1.0.1%2Bbuild.80-windows-arm64.msi) · [SHA-256](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.1-build.80/SHA256SUMS-WINDOWS-ARM64.txt)
 
 
 MCP-NeuroLatch é um projeto independente. A compatibilidade pode variar consoante o hardware e o sistema operativo. Comunique problemas no GitHub com a versão, o sistema e os passos para os reproduzir, sem dados pessoais nem segredos. [Comunicar um problema](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/issues).
