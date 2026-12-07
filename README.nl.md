@@ -130,15 +130,17 @@ Gemeten op Windows x64, Build 77, zonder handmatig uitgeschakelde tools. Lokale 
 
 ## Platformondersteuning
 
-| Platform | Beschikbaarheid en kwalificatie |
+| Platform | Beschikbaarheid |
 | --- | --- |
-| Windows x64 (ZIP) | Draagbare ZIP — gepubliceerd; getest op Windows x64 |
-| Linux x64 | Engine en desktop: DEB, RPM, TAR.GZ — gepubliceerd; WSL-tests |
-| Linux ARM64 | Engine en desktop: DEB, RPM, TAR.GZ — gepubliceerd; QEMU-tests, desktop zonder grafische omgeving |
-| Raspberry Pi ARMv7 | Engine: DEB en TAR.GZ — gepubliceerd; QEMU-tests |
-| Windows x64 (MSI / EXE) | Gepubliceerd; MSI/EXE-cyclus getest in Windows Sandbox x64 |
-| Windows ARM64 (ZIP / MSI / EXE) | Gebouwd; native uitvoering nog te testen — niet gepubliceerd |
+| Windows x64 (ZIP) | ZIP — Beschikbaar |
+| Linux x64 | Engine en desktop: DEB, RPM, TAR.GZ — Beschikbaar |
+| Linux ARM64 | Engine en desktop: DEB, RPM, TAR.GZ — Beschikbaar |
+| Raspberry Pi ARMv7 | Engine: DEB, TAR.GZ — Beschikbaar |
+| Windows x64 (MSI / EXE) | MSI / EXE — Beschikbaar |
+| Windows ARM64 (ZIP / MSI / EXE) | Gepland — niet beschikbaar om te downloaden |
 
+
+MCP-NeuroLatch is een onafhankelijk project. Compatibiliteit kan per hardware en besturingssysteem verschillen. Meld problemen op GitHub met de versie, het systeem en stappen om het probleem te reproduceren, zonder persoonsgegevens of geheimen. [Probleem melden](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/issues).
 
 ## Snel starten
 

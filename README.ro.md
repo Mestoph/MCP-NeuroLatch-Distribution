@@ -130,15 +130,17 @@ Măsurat pe Windows x64, Build 77, fără instrumente dezactivate manual. HTTP l
 
 ## Compatibilitate
 
-| Platformă | Disponibilitate și calificare |
+| Platformă | Disponibilitate |
 | --- | --- |
-| Windows x64 (ZIP) | ZIP portabil — publicat; testat pe Windows x64 |
-| Linux x64 | Motor și desktop: DEB, RPM, TAR.GZ — publicate; teste WSL |
-| Linux ARM64 | Motor și desktop: DEB, RPM, TAR.GZ — publicate; teste QEMU, desktop fără interfață grafică |
-| Raspberry Pi ARMv7 | Motor: DEB și TAR.GZ — publicate; teste QEMU |
-| Windows x64 (MSI / EXE) | Publicate; ciclul MSI/EXE verificat în Windows Sandbox x64 |
-| Windows ARM64 (ZIP / MSI / EXE) | Compilate; execuția nativă de verificat — nepublicate |
+| Windows x64 (ZIP) | ZIP — Disponibil |
+| Linux x64 | Motor și desktop: DEB, RPM, TAR.GZ — Disponibil |
+| Linux ARM64 | Motor și desktop: DEB, RPM, TAR.GZ — Disponibil |
+| Raspberry Pi ARMv7 | Motor: DEB, TAR.GZ — Disponibil |
+| Windows x64 (MSI / EXE) | MSI / EXE — Disponibil |
+| Windows ARM64 (ZIP / MSI / EXE) | Planificat — indisponibil pentru descărcare |
 
+
+MCP-NeuroLatch este un proiect independent. Compatibilitatea poate varia în funcție de hardware și sistemul de operare. Raportați problemele pe GitHub cu versiunea, sistemul și pașii de reproducere, fără date personale sau secrete. [Raportează o problemă](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/issues).
 
 ## Pornire rapidă
 
