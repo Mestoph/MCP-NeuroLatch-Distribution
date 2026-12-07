@@ -479,7 +479,7 @@ Visione NeuroLatch: gateway MCP universale, modulare, sicuro e multipiattaforma.
 
 ### Architettura universale prevista
 
-Un motore Rust indipendente dal fornitore. Catalogo dinamico, STDIO, Streamable HTTP e SSE secondo il client, autenticazione, consenso, isolamento e audit; moduli e adattatori Windows, Linux (x64 e ARM64). Accesso remoto sicuro e nuovi trasporti da qualificare.
+Un motore Rust indipendente dal fornitore. Catalogo dinamico, STDIO, Streamable HTTP e SSE secondo il client, autenticazione, consenso, isolamento e audit; moduli e adattatori Windows e Linux (x64 e ARM64). Accesso remoto sicuro e nuovi trasporti da qualificare.
 
 ### Client IA previsti
 

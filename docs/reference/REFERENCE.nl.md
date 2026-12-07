@@ -526,7 +526,7 @@ NeuroLatch-visie: een universele, modulaire, veilige MCP-gateway voor meerdere p
 
 ### Universele doelarchitectuur
 
-Eén aanbiederonafhankelijke Rust-engine. Dynamische catalogus, STDIO, Streamable HTTP en SSE waar nodig, authenticatie, toestemming, isolatie en audit; onafhankelijke modules en Windows-, Linux--adapters (x64 en ARM64). Veilige externe toegang en nieuwe transporten moeten nog worden getest.
+Eén aanbiederonafhankelijke Rust-engine. Dynamische catalogus, STDIO, Streamable HTTP en SSE waar nodig, authenticatie, toestemming, isolatie en audit; onafhankelijke modules en Windows- en Linux-adapters (x64 en ARM64). Veilige externe toegang en nieuwe transporten moeten nog worden getest.
 
 ### Beoogde AI-clients
 

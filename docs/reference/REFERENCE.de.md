@@ -526,7 +526,7 @@ NeuroLatch-Vision: ein universelles, modulares, sicheres MCP-Gateway für mehrer
 
 ### Universelle Zielarchitektur
 
-Eine anbieterunabhängige Rust-Engine. Dynamischer Katalog, STDIO, Streamable HTTP und SSE nach Clientbedarf, Authentifizierung, Zustimmung, Isolation und Audit; unabhängige Module und Adapter für Windows, Linux (x64 und ARM64). Sicherer Fernzugriff und neue Transporte sind noch zu qualifizieren.
+Eine anbieterunabhängige Rust-Engine. Dynamischer Katalog, STDIO, Streamable HTTP und SSE nach Clientbedarf, Authentifizierung, Zustimmung, Isolation und Audit; unabhängige Module und Adapter für Windows und Linux (x64 und ARM64). Sicherer Fernzugriff und neue Transporte sind noch zu qualifizieren.
 
 ### Ziel-KI-Clients
 

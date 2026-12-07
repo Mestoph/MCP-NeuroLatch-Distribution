@@ -526,7 +526,7 @@ Viziunea NeuroLatch: gateway MCP universal, modular, sigur și multiplatformă. 
 
 ### Arhitectură universală țintă
 
-Un motor Rust independent de furnizor. Catalog dinamic, STDIO, Streamable HTTP și SSE conform clientului, autentificare, consimțământ, izolare și audit; module și adaptoare Windows, Linux (x64 și ARM64). Accesul la distanță sigur și transporturile noi rămân de calificat.
+Un motor Rust independent de furnizor. Catalog dinamic, STDIO, Streamable HTTP și SSE conform clientului, autentificare, consimțământ, izolare și audit; module și adaptoare Windows și Linux (x64 și ARM64). Accesul la distanță sigur și transporturile noi rămân de calificat.
 
 ### Clienți AI vizați
 

@@ -526,7 +526,7 @@ Wizja NeuroLatch: uniwersalna, modułowa, bezpieczna brama MCP dla wielu platfor
 
 ### Docelowa architektura uniwersalna
 
-Jeden niezależny silnik Rust. Dynamiczny katalog, STDIO, Streamable HTTP i SSE według klienta, uwierzytelnianie, zgoda, izolacja i audyt; moduły i adaptery Windows, Linux (x64 i ARM64). Bezpieczny dostęp zdalny i nowe transporty do kwalifikacji.
+Jeden niezależny silnik Rust. Dynamiczny katalog, STDIO, Streamable HTTP i SSE według klienta, uwierzytelnianie, zgoda, izolacja i audyt; moduły i adaptery Windows i Linux (x64 i ARM64). Bezpieczny dostęp zdalny i nowe transporty do kwalifikacji.
 
 ### Docelowi klienci AI
 

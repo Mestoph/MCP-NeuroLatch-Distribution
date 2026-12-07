@@ -526,7 +526,7 @@ Visión de NeuroLatch: una pasarela MCP universal, modular, segura y multiplataf
 
 ### Arquitectura universal objetivo
 
-Un motor Rust independiente del proveedor. Catálogo dinámico, STDIO, Streamable HTTP y SSE según el cliente, autenticación, consentimiento, aislamiento y auditoría; módulos y adaptadores para Windows, Linux (x64 y ARM64). Acceso remoto seguro y nuevos transportes pendientes de cualificación.
+Un motor Rust independiente del proveedor. Catálogo dinámico, STDIO, Streamable HTTP y SSE según el cliente, autenticación, consentimiento, aislamiento y auditoría; módulos y adaptadores para Windows y Linux (x64 y ARM64). Acceso remoto seguro y nuevos transportes pendientes de cualificación.
 
 ### Clientes IA objetivo
 

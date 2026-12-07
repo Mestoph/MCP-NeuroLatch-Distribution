@@ -526,7 +526,7 @@ NeuroLatch vision: a universal, modular, secure cross-platform MCP gateway. Expl
 
 ### Target universal architecture
 
-One provider-independent Rust engine. Dynamic catalogue, STDIO, Streamable HTTP and SSE adapters as required by clients, authentication, consent, isolation and audit; independent modules and Windows, Linux adapters (x64 and ARM64). Secure remote access and new transports remain to be qualified.
+One provider-independent Rust engine. Dynamic catalogue, STDIO, Streamable HTTP and SSE adapters as required by clients, authentication, consent, isolation and audit; independent modules and Windows and Linux adapters (x64 and ARM64). Secure remote access and new transports remain to be qualified.
 
 ### Target AI clients
 
