@@ -683,3 +683,9 @@ Sla bij AI-verbindingen de tunnel-ID en Runtime API-sleutel op in de systeemklui
 De Linux-kluis is getest op Debian x64 WSL met een echte Secret Service en geïsoleerde sleutelbos. De externe OpenAI-verbinding moet nog worden gekwalificeerd.
 
 Kwalificatie: Windows x64 portable en native toestemming getest; Windows ARM64 gecompileerd, niet native uitgevoerd. Linux x64 getest op Debian WSL; ARM64- en ARMv7-engine getest in gebruikersmodus-emulatie. Volledige installatiecycli en externe OpenAI-authenticatie zijn niet gekwalificeerd.
+
+## Build 86
+
+Build 86 vereenvoudigt de OpenAI-tunnel: Opslaan en starten bewaart de Runtime API-sleutel in de systeemkluis en schakelt automatisch starten in de diagnosemodus zonder bestandstoegang in. Handmatig stoppen schakelt deze voorkeur uit. De native bevestiging voor volledige ontgrendeling verloopt niet langer na 120 seconden; de verleende toestemming blijft tijdelijk en eenmalig. Bij een nieuwe poging worden oude foutmeldingen gewist. Bestandstoegang vereist uitdrukkelijke toestemming en wordt nooit automatisch hersteld.
+
+Kwalificatie: Windows x64 portable en native tests geslaagd; Windows ARM64 gecompileerd en gecontroleerd, zonder native uitvoering. Linux x64 getest op Debian WSL; ARM64 en ARMv7 uitgevoerd in gebruikersmodus-emulatie. Alle 30 bestanden zijn offline gecontroleerd. Volledige installatiecycli en een echte OpenAI-verbinding moeten nog worden gevalideerd.

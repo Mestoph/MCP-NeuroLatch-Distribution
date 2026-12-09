@@ -683,3 +683,9 @@ Dans Connexions IA, enregistrez l’identifiant du tunnel et la clé Runtime API
 Le coffre Linux a été validé sur Debian x64 WSL avec un véritable Secret Service et un trousseau isolé. La connexion distante à OpenAI reste à qualifier.
 
 Qualification : Windows x64 portable et consentement natif testés ; Windows ARM64 compilé, non exécuté nativement. Linux x64 testé sous Debian WSL ; moteurs ARM64 et ARMv7 testés en émulation utilisateur. Les cycles complets d’installation et l’authentification OpenAI distante ne sont pas qualifiés.
+
+## Build 86
+
+Le Build 86 simplifie le tunnel OpenAI : Enregistrer et démarrer conserve la clé Runtime API dans le coffre système et active le démarrage automatique en diagnostic, sans accès aux fichiers. Un arrêt manuel désactive cette préférence. La confirmation native du déverrouillage total ne disparaît plus après 120 secondes ; l’accord délivré reste temporaire et à usage unique. L’administration efface les anciens messages d’erreur lors d’une nouvelle tentative. L’accès aux fichiers exige toujours un consentement explicite et ne se rétablit pas automatiquement.
+
+Qualification : Windows x64 portable et tests natifs réussis ; Windows ARM64 compilé et audité, sans exécution native. Linux x64 testé sous Debian WSL ; ARM64 et ARMv7 exécutés en émulation utilisateur. Les 30 fichiers ont été contrôlés hors ligne. Les cycles complets d’installation et la connexion OpenAI réelle restent à valider.

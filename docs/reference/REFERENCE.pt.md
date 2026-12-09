@@ -683,3 +683,9 @@ Em Ligações IA, guarde o ID do túnel e a chave Runtime API no cofre do sistem
 O cofre Linux foi validado em Debian x64 WSL com Secret Service real e um porta-chaves isolado. A ligação remota à OpenAI ainda requer qualificação.
 
 Qualificação: Windows x64 portátil e consentimento nativo testados; Windows ARM64 compilado, não executado nativamente. Linux x64 testado em Debian WSL; motores ARM64 e ARMv7 testados em emulação de modo de utilizador. Os ciclos completos de instalação e a autenticação remota OpenAI não estão qualificados.
+
+## Build 86
+
+Build 86 simplifica o túnel OpenAI: Guardar e iniciar conserva a chave Runtime API no cofre do sistema e ativa o arranque automático em modo de diagnóstico sem acesso a ficheiros. A paragem manual desativa esta preferência. A confirmação nativa do desbloqueio total já não expira após 120 segundos; a autorização concedida continua temporária e de utilização única. As mensagens de erro anteriores são limpas numa nova tentativa. O acesso a ficheiros continua a exigir consentimento explícito e nunca é restabelecido automaticamente.
+
+Qualificação: Windows x64 portátil e testes nativos concluídos com sucesso; Windows ARM64 compilado e auditado, sem execução nativa. Linux x64 testado em Debian WSL; ARM64 e ARMv7 executados por emulação em modo de utilizador. Os 30 ficheiros foram verificados offline. Os ciclos completos de instalação e a ligação real à OpenAI continuam por validar.

@@ -683,3 +683,9 @@ En Conexiones IA, guarde el ID del túnel y la clave Runtime API en el almacén 
 El almacén Linux se validó en Debian x64 WSL con Secret Service real y un llavero aislado. Falta cualificar la conexión remota a OpenAI.
 
 Cualificación: Windows x64 portátil y consentimiento nativo probados; Windows ARM64 compilado, no ejecutado de forma nativa. Linux x64 probado en Debian WSL; motores ARM64 y ARMv7 probados con emulación en modo usuario. Los ciclos completos de instalación y la autenticación remota de OpenAI no están cualificados.
+
+## Build 86
+
+Build 86 simplifica el túnel OpenAI: Guardar e iniciar conserva la clave Runtime API en el almacén del sistema y activa el inicio automático en modo diagnóstico sin acceso a archivos. La detención manual desactiva esta preferencia. La confirmación nativa del desbloqueo total ya no caduca después de 120 segundos; la autorización resultante sigue siendo temporal y de un solo uso. Los errores anteriores se borran al iniciar un nuevo intento. El acceso a archivos sigue requiriendo consentimiento explícito y nunca se restaura automáticamente.
+
+Cualificación: Windows x64 portátil y pruebas nativas superadas; Windows ARM64 compilado y auditado, sin ejecución nativa. Linux x64 probado en Debian WSL; ARM64 y ARMv7 ejecutados mediante emulación en modo usuario. Los 30 archivos se verificaron sin conexión. Los ciclos completos de instalación y la conexión real a OpenAI siguen pendientes de validación.

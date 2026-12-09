@@ -683,3 +683,9 @@ In AI Connections, save the tunnel ID and Runtime API key in the system vault (W
 The Linux vault passed on Debian x64 WSL with a real Secret Service and isolated keyring. Remote OpenAI connectivity still requires qualification.
 
 Qualification: Windows x64 portable and native consent tested; Windows ARM64 cross-compiled, not executed natively. Linux x64 tested on Debian WSL; ARM64 and ARMv7 engine tested in user-mode emulation. Full installer/package lifecycle and remote OpenAI authentication are not qualified.
+
+## Build 86
+
+Build 86 simplifies the OpenAI tunnel: Save and start stores the Runtime API key in the system vault and enables automatic diagnostic startup without file access. Manual stop disables this preference. The native full-unlock confirmation no longer expires after 120 seconds; the resulting approval remains temporary and single-use. Administration clears stale errors on a new attempt. File access still requires explicit consent and is never restored automatically.
+
+Qualification: Windows x64 portable and native tests passed; Windows ARM64 compiled and audited, without native execution. Linux x64 tested on Debian WSL; ARM64 and ARMv7 executed under user-mode emulation. All 30 files were checked offline. Full installation lifecycles and a live OpenAI connection remain unverified.

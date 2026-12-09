@@ -683,3 +683,9 @@ Doar citire, Build 84. Returnează o previzualizare PNG nativă MCP și SHA-256 
 Seiful Linux a fost validat pe Debian x64 WSL cu Secret Service real și un portchei izolat. Conexiunea la distanță cu OpenAI trebuie încă testată.
 
 Calificare: Windows x64 portabil și consimțământ nativ testate; Windows ARM64 compilat, neexecutat nativ. Linux x64 testat pe Debian WSL; motoarele ARM64 și ARMv7 testate în emulare în modul utilizator. Ciclurile complete de instalare și autentificarea OpenAI la distanță nu sunt calificate.
+
+## Build 86
+
+Build 86 simplifică tunelul OpenAI: Salvează și pornește păstrează cheia Runtime API în seiful sistemului și activează pornirea automată în modul de diagnosticare, fără acces la fișiere. Oprirea manuală dezactivează această preferință. Confirmarea nativă a deblocării totale nu mai expiră după 120 de secunde; aprobarea acordată rămâne temporară și de unică folosință. Mesajele de eroare vechi sunt șterse la o nouă încercare. Accesul la fișiere necesită în continuare consimțământ explicit și nu este restabilit automat.
+
+Calificare: versiunea portabilă Windows x64 și testele native au trecut; Windows ARM64 compilat și auditat, fără execuție nativă. Linux x64 testat pe Debian WSL; ARM64 și ARMv7 executate prin emulare în modul utilizator. Toate cele 30 de fișiere au fost verificate offline. Ciclurile complete de instalare și conexiunea reală la OpenAI rămân nevalidate.

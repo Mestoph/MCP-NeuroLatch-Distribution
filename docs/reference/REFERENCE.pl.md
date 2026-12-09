@@ -683,3 +683,9 @@ W połączeniach AI zapisz ID tunelu i klucz Runtime API w systemowym magazynie 
 Magazyn Linux zweryfikowano w Debian x64 WSL z rzeczywistym Secret Service i izolowanym pękiem kluczy. Zdalne połączenie z OpenAI wymaga jeszcze kwalifikacji.
 
 Kwalifikacja: Windows x64 portable i natywna zgoda przetestowane; Windows ARM64 skompilowany, bez uruchomienia natywnego. Linux x64 przetestowany w Debian WSL; silniki ARM64 i ARMv7 przetestowane w emulacji trybu użytkownika. Pełne cykle instalacji i zdalne uwierzytelnianie OpenAI nie są zakwalifikowane.
+
+## Build 86
+
+Build 86 upraszcza tunel OpenAI: Zapisz i uruchom zapisuje klucz Runtime API w systemowym magazynie poświadczeń i włącza automatyczny start diagnostyczny bez dostępu do plików. Ręczne zatrzymanie wyłącza tę preferencję. Natywne potwierdzenie pełnego odblokowania nie wygasa już po 120 sekundach; przyznana zgoda pozostaje tymczasowa i jednorazowa. Przy nowej próbie usuwane są stare komunikaty o błędach. Dostęp do plików nadal wymaga wyraźnej zgody i nigdy nie jest automatycznie przywracany.
+
+Kwalifikacja: testy przenośnej wersji Windows x64 i testy natywne zakończone powodzeniem; Windows ARM64 skompilowany i sprawdzony, bez natywnego uruchomienia. Linux x64 przetestowany na Debian WSL; ARM64 i ARMv7 uruchomione w emulacji trybu użytkownika. Wszystkie 30 plików sprawdzono offline. Pełne cykle instalacji i rzeczywiste połączenie z OpenAI pozostają niezweryfikowane.

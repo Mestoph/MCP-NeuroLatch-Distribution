@@ -683,3 +683,9 @@ Speichern Sie unter KI-Verbindungen Tunnel-ID und Runtime-API-Schlüssel im Syst
 Der Linux-Tresor wurde unter Debian x64 WSL mit echtem Secret Service und isoliertem Schlüsselbund erfolgreich getestet. Die OpenAI-Remote-Verbindung muss noch qualifiziert werden.
 
 Qualifikation: Windows x64 portable und native Zustimmung getestet; Windows ARM64 crosskompiliert, nicht nativ ausgeführt. Linux x64 unter Debian WSL getestet; ARM64- und ARMv7-Engine in User-Mode-Emulation getestet. Vollständige Installationszyklen und entfernte OpenAI-Authentifizierung sind nicht qualifiziert.
+
+## Build 86
+
+Build 86 vereinfacht den OpenAI-Tunnel: Speichern und starten speichert den Runtime-API-Schlüssel im Systemtresor und aktiviert den automatischen Diagnosestart ohne Dateizugriff. Manuelles Stoppen deaktiviert diese Einstellung. Die native Bestätigung für die vollständige Entsperrung läuft nicht mehr nach 120 Sekunden ab; die erteilte Freigabe bleibt temporär und einmalig. Bei einem neuen Versuch werden alte Fehlermeldungen gelöscht. Dateizugriff erfordert weiterhin ausdrückliche Zustimmung und wird nie automatisch wiederhergestellt.
+
+Qualifikation: Windows x64 portable und native Tests bestanden; Windows ARM64 kompiliert und geprüft, ohne native Ausführung. Linux x64 unter Debian WSL getestet; ARM64 und ARMv7 in User-Mode-Emulation ausgeführt. Alle 30 Dateien wurden offline geprüft. Vollständige Installationszyklen und eine echte OpenAI-Verbindung sind noch nicht validiert.
