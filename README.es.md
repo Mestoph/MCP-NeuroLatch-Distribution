@@ -8,11 +8,11 @@
 
 Una pasarela MCP local en Rust para conectar asistentes de IA con un espacio de trabajo controlado.
 
-**v1.0.3 · Build 83** &nbsp; | &nbsp; Rust · MCP · Local-first
+**v1.0.3 · Build 84** &nbsp; | &nbsp; Rust · MCP · Local-first
 
-[![Release](https://img.shields.io/badge/Build-83-9d2434?style=for-the-badge)](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/tag/v1.0.3-build.83)
-[![Windows x64](https://img.shields.io/badge/Windows-x64-454b55?style=for-the-badge)](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/tag/v1.0.3-build.83)
-[![SHA--256](https://img.shields.io/badge/SHA--256-verified-2b7351?style=for-the-badge)](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/tag/v1.0.3-build.83)
+[![Release](https://img.shields.io/badge/Build-84-9d2434?style=for-the-badge)](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/tag/v1.0.3-build.84)
+[![Windows x64](https://img.shields.io/badge/Windows-x64-454b55?style=for-the-badge)](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/tag/v1.0.3-build.84)
+[![SHA--256](https://img.shields.io/badge/SHA--256-verified-2b7351?style=for-the-badge)](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/tag/v1.0.3-build.84)
 
 [**Sitio web**](https://mcp.mestoph.net/?lang=es) &nbsp; · &nbsp; [Documentación](https://mcp.mestoph.net/docs/?lang=es) &nbsp; · &nbsp; [Comandos y herramientas MCP](https://mcp.mestoph.net/docs/mcp-tools.php?lang=es) &nbsp; · &nbsp; [Hoja de ruta](https://mcp.mestoph.net/docs/roadmap.php?lang=es) &nbsp; · &nbsp; [Gestor de herramientas](https://mcp.mestoph.net/docs/tools-manager.php?lang=es) &nbsp; · &nbsp; [Historial](https://mcp.mestoph.net/docs/changelog.php?lang=es) &nbsp; · &nbsp; [Mapa del sitio](https://mcp.mestoph.net/sitemap.php?lang=es)
 
@@ -20,7 +20,7 @@ Una pasarela MCP local en Rust para conectar asistentes de IA con un espacio de 
 
 **Distribución oficial de binarios**
 
-[**⬇ Descargar para Windows x64**](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.3-build.83/MCP-NeuroLatch-1.0.3%2Bbuild.83-windows-x64-portable.zip) &nbsp; · &nbsp; [Notas de versión y sumas de verificación](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/tag/v1.0.3-build.83)
+[**⬇ Descargar para Windows x64**](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.3-build.84/MCP-NeuroLatch-1.0.3%2Bbuild.84-windows-x64-portable.zip) &nbsp; · &nbsp; [Notas de versión y sumas de verificación](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/tag/v1.0.3-build.84)
 
 <a href="https://ko-fi.com/mestoph"><img src="assets/kofi-es.png" width="220" alt="Ko-fi - Apoyar MCP-NeuroLatch"></a>
 
@@ -38,15 +38,15 @@ MCP-NeuroLatch es un proyecto personal independiente que desarrollo con pasión 
 
 ## Estado del proyecto y próxima versión
 
-Build 83 (1.0.3) simplifica el restablecimiento local de la clave administrativa en Windows: confirme desde el menú de escritorio sin contraseña ni PIN de Windows. La clave anterior se revoca y se genera otra. La protección de la administración web sigue activa.
+Build 84 añade un perfil de desbloqueo local con autorización explícita de hasta ocho directorios adicionales, mediante STDIO y el túnel OpenAI gestionado por Desktop en Windows/Linux. La protección de la administración web sigue siendo independiente. La importación web aumenta a 128 MiB según el límite configurado; las transferencias MCP mantienen 512 MiB. neurolatch_image_preview ofrece una vista previa PNG nativa MCP de PNG estático no entrelazado, JPEG, WebP estático y el primer fotograma GIF.
 
-El restablecimiento interactivo y la protección web se validaron en Windows x64. Windows ARM64 se compiló de forma cruzada; no se afirma haber realizado pruebas nativas en Windows ARM64 ni una conexión real a OpenAI.
+Los permisos se limitan a los directorios aprobados, sin elevación de privilegios del sistema. Las pruebas del cliente oficial utilizan una conexión local, no los servicios OpenAI. Los clientes pueden imponer límites inferiores.
 
 Historial: la disponibilidad indicada para builds anteriores corresponde a su momento, no a la versión actual.
 
 <!-- project-status:end -->
 
-Windows x64: [EXE](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.3-build.83/MCP-NeuroLatch-1.0.3%2Bbuild.83-windows-x64-setup.exe) · [MSI](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.3-build.83/MCP-NeuroLatch-1.0.3%2Bbuild.83-windows-x64.msi) · [SHA-256](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.3-build.83/SHA256SUMS-WINDOWS-INSTALLERS.txt) · [Código fuente y licencia de WiX (MS-RL)](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.3-build.83/MCP-NeuroLatch-1.0.3%2Bbuild.83-windows-x64-wix-source-companion.zip)
+Windows x64: [EXE](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.3-build.84/MCP-NeuroLatch-1.0.3%2Bbuild.84-windows-x64-setup.exe) · [MSI](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.3-build.84/MCP-NeuroLatch-1.0.3%2Bbuild.84-windows-x64.msi) · [SHA-256](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.3-build.84/SHA256SUMS-WINDOWS-INSTALLERS.txt) · [Código fuente y licencia de WiX (MS-RL)](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.3-build.84/MCP-NeuroLatch-1.0.3%2Bbuild.84-windows-x64-wix-source-companion.zip)
 
 <!-- linux-build75:start -->
 
@@ -56,11 +56,11 @@ Verifique SHA-256. RPM: glibc 2.39 como mínimo. Debian 13 y Fedora 45 probados;
 
 | Architecture | Motor | Escritorio |
 | --- | --- | --- |
-| x64 (amd64) | [DEB](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.3-build.83/MCP-NeuroLatch-1.0.3%2Bbuild.83-linux-amd64-engine.deb) · [RPM](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.3-build.83/MCP-NeuroLatch-1.0.3%2Bbuild.83-linux-x86_64-engine.rpm) · [TAR.GZ](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.3-build.83/MCP-NeuroLatch-1.0.3%2Bbuild.83-linux-amd64-engine-portable.tar.gz) | [DEB](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.3-build.83/MCP-NeuroLatch-1.0.3%2Bbuild.83-linux-amd64-desktop.deb) · [RPM](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.3-build.83/MCP-NeuroLatch-1.0.3%2Bbuild.83-linux-x86_64-desktop.rpm) · [TAR.GZ](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.3-build.83/MCP-NeuroLatch-1.0.3%2Bbuild.83-linux-amd64-desktop-portable.tar.gz) |
-| ARM64 (aarch64) | [DEB](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.3-build.83/MCP-NeuroLatch-1.0.3%2Bbuild.83-linux-arm64-engine.deb) · [RPM](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.3-build.83/MCP-NeuroLatch-1.0.3%2Bbuild.83-linux-aarch64-engine.rpm) · [TAR.GZ](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.3-build.83/MCP-NeuroLatch-1.0.3%2Bbuild.83-linux-arm64-engine-portable.tar.gz) | [DEB](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.3-build.83/MCP-NeuroLatch-1.0.3%2Bbuild.83-linux-arm64-desktop.deb) · [RPM](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.3-build.83/MCP-NeuroLatch-1.0.3%2Bbuild.83-linux-aarch64-desktop.rpm) · [TAR.GZ](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.3-build.83/MCP-NeuroLatch-1.0.3%2Bbuild.83-linux-arm64-desktop-portable.tar.gz) |
-| Raspberry Pi ARMv7 (armhf) | [DEB](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.3-build.83/MCP-NeuroLatch-1.0.3%2Bbuild.83-linux-armhf-engine.deb) · [TAR.GZ](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.3-build.83/MCP-NeuroLatch-1.0.3%2Bbuild.83-linux-armhf-engine-portable.tar.gz) | — |
+| x64 (amd64) | [DEB](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.3-build.84/MCP-NeuroLatch-1.0.3%2Bbuild.84-linux-amd64-engine.deb) · [RPM](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.3-build.84/MCP-NeuroLatch-1.0.3%2Bbuild.84-linux-x86_64-engine.rpm) · [TAR.GZ](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.3-build.84/MCP-NeuroLatch-1.0.3%2Bbuild.84-linux-amd64-engine-portable.tar.gz) | [DEB](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.3-build.84/MCP-NeuroLatch-1.0.3%2Bbuild.84-linux-amd64-desktop.deb) · [RPM](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.3-build.84/MCP-NeuroLatch-1.0.3%2Bbuild.84-linux-x86_64-desktop.rpm) · [TAR.GZ](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.3-build.84/MCP-NeuroLatch-1.0.3%2Bbuild.84-linux-amd64-desktop-portable.tar.gz) |
+| ARM64 (aarch64) | [DEB](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.3-build.84/MCP-NeuroLatch-1.0.3%2Bbuild.84-linux-arm64-engine.deb) · [RPM](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.3-build.84/MCP-NeuroLatch-1.0.3%2Bbuild.84-linux-aarch64-engine.rpm) · [TAR.GZ](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.3-build.84/MCP-NeuroLatch-1.0.3%2Bbuild.84-linux-arm64-engine-portable.tar.gz) | [DEB](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.3-build.84/MCP-NeuroLatch-1.0.3%2Bbuild.84-linux-arm64-desktop.deb) · [RPM](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.3-build.84/MCP-NeuroLatch-1.0.3%2Bbuild.84-linux-aarch64-desktop.rpm) · [TAR.GZ](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.3-build.84/MCP-NeuroLatch-1.0.3%2Bbuild.84-linux-arm64-desktop-portable.tar.gz) |
+| Raspberry Pi ARMv7 (armhf) | [DEB](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.3-build.84/MCP-NeuroLatch-1.0.3%2Bbuild.84-linux-armhf-engine.deb) · [TAR.GZ](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.3-build.84/MCP-NeuroLatch-1.0.3%2Bbuild.84-linux-armhf-engine-portable.tar.gz) | — |
 
-[SHA-256 (Linux)](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.3-build.83/SHA256SUMS-LINUX.txt) · [JSON](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.3-build.83/linux-distributions.json)
+[SHA-256 (Linux)](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.3-build.84/SHA256SUMS-LINUX.txt) · [JSON](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.3-build.84/linux-distributions.json)
 
 <!-- linux-build75:end -->
 
@@ -141,15 +141,15 @@ Medido en Windows x64, Build 77, sin herramientas desactivadas manualmente. HTTP
 
 Windows ARM64 está disponible en ZIP, MSI y EXE para recibir comentarios de usuarios. No se han realizado pruebas de ejecución nativa.
 
-Windows ARM64: [ZIP](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.3-build.83/MCP-NeuroLatch-1.0.3%2Bbuild.83-windows-arm64-portable.zip) · [EXE](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.3-build.83/MCP-NeuroLatch-1.0.3%2Bbuild.83-windows-arm64-setup.exe) · [Notices](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.3-build.83/MCP-NeuroLatch-1.0.3%2Bbuild.83-windows-arm64-third-party-notices.zip) · [WiX (MS-RL)](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.3-build.83/MCP-NeuroLatch-1.0.3%2Bbuild.83-windows-arm64-wix-source-companion.zip) · [MSI](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.3-build.83/MCP-NeuroLatch-1.0.3%2Bbuild.83-windows-arm64.msi) · [SHA-256](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.3-build.83/SHA256SUMS-WINDOWS-ARM64.txt)
+Windows ARM64: [ZIP](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.3-build.84/MCP-NeuroLatch-1.0.3%2Bbuild.84-windows-arm64-portable.zip) · [EXE](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.3-build.84/MCP-NeuroLatch-1.0.3%2Bbuild.84-windows-arm64-setup.exe) · [Notices](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.3-build.84/MCP-NeuroLatch-1.0.3%2Bbuild.84-windows-arm64-third-party-notices.zip) · [WiX (MS-RL)](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.3-build.84/MCP-NeuroLatch-1.0.3%2Bbuild.84-windows-arm64-wix-source-companion.zip) · [MSI](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.3-build.84/MCP-NeuroLatch-1.0.3%2Bbuild.84-windows-arm64.msi) · [SHA-256](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.3-build.84/SHA256SUMS-WINDOWS-ARM64.txt)
 
 
 MCP-NeuroLatch es un proyecto independiente. La compatibilidad puede variar según el hardware y el sistema operativo. Informe de los problemas en GitHub con la versión, el sistema y los pasos para reproducirlos, sin datos personales ni secretos. [Informar de un problema](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/issues).
 
 ## Inicio rápido
 
-1. [**Descargar para Windows x64**](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.3-build.83/MCP-NeuroLatch-1.0.3%2Bbuild.83-windows-x64-portable.zip)
-2. [Notas de versión y sumas de verificación](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/tag/v1.0.3-build.83)
+1. [**Descargar para Windows x64**](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.3-build.84/MCP-NeuroLatch-1.0.3%2Bbuild.84-windows-x64-portable.zip)
+2. [Notas de versión y sumas de verificación](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/tag/v1.0.3-build.84)
 3. Descarga el ZIP portátil, verifica SHA-256, extrae, ejecuta Start NeuroLatch.cmd y selecciona un espacio autorizado. Activa el acceso a archivos solo cuando sea necesario.
 
 ```text

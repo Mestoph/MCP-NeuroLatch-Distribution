@@ -362,7 +362,7 @@ Build-77-Oberfläche.
 Engine-Grenzen: Text 4 MiB, binäre Leseblöcke 16 MiB, JSON-RPC 64 MiB, Archive 64 MiB (32 MiB pro Eintrag), Suche 128 MiB. Clients können niedrigere Grenzen setzen.
 
 
-Build-77-Katalog: 143 Befehlskennungen, abhängig von Berechtigungen, Transport und Zustimmung. Technische Beschreibungen stammen aus dem englischen MCP-Register. tools/list liefert den aktiven Katalog.
+Build-84-Katalog: 145 Befehlskennungen, abhängig von Berechtigungen, Transport und Zustimmung. Technische Beschreibungen stammen aus dem englischen MCP-Register. tools/list liefert den aktiven Katalog.
 
 | Werkzeug | Funktion und Berechtigungen |
 | --- | --- |
@@ -450,6 +450,8 @@ Build-77-Katalog: 143 Befehlskennungen, abhängig von Berechtigungen, Transport 
 | `neurolatch_read_csv_rows` | Read up to 64 rows starting at zero-based offset, original SHA-256 required. Bounded response; no header assumed. |
 | `neurolatch_read_file` | Read relative text (4 MiB on disk) with encoding and SHA-256 of original bytes. Unicode BOMs are detected; specify windows-1252 explicitly for legacy text. |
 | `neurolatch_read_file_lines` | Read up to 200 physical lines, with original line terminators, 64 KiB text budget, nextLine and full original SHA-256. Start line is one-based. |
+| `neurolatch_create_sha256_manifest` | Read up to 16 ordinary files within the bounded scan budget and return a sorted manifest compatible with verify_files. No file writes. |
+| `neurolatch_image_preview` | Return native MCP PNG preview and original SHA-256. Input PNG static non-interlaced up to 40 MP; JPEG, static WebP, GIF first frame up to 16 MP; all up to 64 MiB, edge 16384. Optional max_dimension 128-1536, default 768. Original unchanged. Clients may impose lower response limits. |
 | `neurolatch_read_file_range` | Read up to 16777216 raw bytes (use smaller chunks, e.g. 16384, with context-limited clients) from a relative ordinary file at a byte offset, with Base64 and chunk SHA-256. Not a full-file hash or immutable snapshot; chunks may split text encoding units. |
 | `neurolatch_read_ini_value` | Read literal trimmed value, with case-sensitive section and key selection, original SHA-256 required. Empty section means root. |
 | `neurolatch_read_json_pointer` | Read exact original JSON value text via RFC 6901 pointer, including numeric lexemes. Require original SHA-256. Maximum 64 KiB response value. |
@@ -661,3 +663,15 @@ Zwischenstand vor der Veröffentlichung von Build 50. Windows-Rust-Tests: 115 be
 Optionale getrennte OAuth-Wiederherstellung: Bestätigung und genaue Revision, laufende Aufgaben als unterbrochen markieren, ohne Prozesse zu starten oder zu stoppen. Drei Rechte widerrufbar; Widerruf einer Voraussetzung entzieht abhängige Rechte.
 
 Windows x64: 117 Rust-Tests bestanden, 6 ignoriert, keine Fehler. Engine unter Linux x64 WSL und Linux ARM64 QEMU getestet; keine native ARM64- oder Unix-Desktopqualifikation. Externer OAuth-Anbieter und gehosteter Tunnel nicht qualifiziert. Nur Windows x64 wird verteilt.
+
+## Build 84
+
+Build 84 ergänzt ein lokal entsperrtes Profil mit ausdrücklicher Freigabe von bis zu acht zusätzlichen Verzeichnissen für STDIO und den verwalteten OpenAI-Tunnel im Windows/Linux-Desktop. Der Schutz der Webverwaltung bleibt unabhängig. Der Webimport steigt je nach konfigurierter Grenze auf 128 MiB; MCP-Transfers bleiben bei 512 MiB. neurolatch_image_preview liefert native MCP-PNG-Vorschauen für statische PNG ohne Interlacing, JPEG, statische WebP und das erste GIF-Bild. Die Rechte bleiben auf freigegebene Verzeichnisse begrenzt und erhöhen keine Systemprivilegien. Tests des offiziellen Clients verwenden lokalen Loopback, nicht OpenAI-Dienste. Clientgrenzen können niedriger sein.
+
+### `neurolatch_image_preview`
+
+Nur Lesen, Build 84. Liefert eine native MCP-PNG-Vorschau und den SHA-256-Wert der Originaldatei, ohne sie zu verändern. Statische PNG ohne Interlacing: 40 Megapixel; JPEG, statische WebP und erstes GIF-Bild: 16 Megapixel. Quelle: maximal 64 MiB und 16.384 Pixel Kantenlänge. max_dimension: 128 bis 1.536 Pixel (Standard 768), PNG-Ausgabe maximal 10 MiB. Leserechte und Client-Grenzen gelten weiterhin.
+
+```json
+{"jsonrpc":"2.0","id":1,"method":"tools/call","params":{"name":"neurolatch_image_preview","arguments":{"path":"example.png","max_dimension":768}}}
+```

@@ -362,7 +362,7 @@ Szybkie zarządzanie, menu powiadomień i administracja webowa.
 Limity silnika: tekst 4 MiB, odczyt binarny 16 MiB, JSON-RPC 64 MiB, archiwa 64 MiB (32 MiB na element), wyszukiwanie 128 MiB. Klienci mogą stosować niższe limity.
 
 
-Katalog Build 77: 143 identyfikatory poleceń, zależne od uprawnień, transportu i zgody. Opisy techniczne pochodzą z angielskiego rejestru MCP. tools/list zwraca aktywny katalog.
+Katalog Build 84: 145 identyfikatory poleceń, zależne od uprawnień, transportu i zgody. Opisy techniczne pochodzą z angielskiego rejestru MCP. tools/list zwraca aktywny katalog.
 
 | Narzędzie | Funkcja i uprawnienia |
 | --- | --- |
@@ -450,6 +450,8 @@ Katalog Build 77: 143 identyfikatory poleceń, zależne od uprawnień, transport
 | `neurolatch_read_csv_rows` | Read up to 64 rows starting at zero-based offset, original SHA-256 required. Bounded response; no header assumed. |
 | `neurolatch_read_file` | Read relative text (4 MiB on disk) with encoding and SHA-256 of original bytes. Unicode BOMs are detected; specify windows-1252 explicitly for legacy text. |
 | `neurolatch_read_file_lines` | Read up to 200 physical lines, with original line terminators, 64 KiB text budget, nextLine and full original SHA-256. Start line is one-based. |
+| `neurolatch_create_sha256_manifest` | Read up to 16 ordinary files within the bounded scan budget and return a sorted manifest compatible with verify_files. No file writes. |
+| `neurolatch_image_preview` | Return native MCP PNG preview and original SHA-256. Input PNG static non-interlaced up to 40 MP; JPEG, static WebP, GIF first frame up to 16 MP; all up to 64 MiB, edge 16384. Optional max_dimension 128-1536, default 768. Original unchanged. Clients may impose lower response limits. |
 | `neurolatch_read_file_range` | Read up to 16777216 raw bytes (use smaller chunks, e.g. 16384, with context-limited clients) from a relative ordinary file at a byte offset, with Base64 and chunk SHA-256. Not a full-file hash or immutable snapshot; chunks may split text encoding units. |
 | `neurolatch_read_ini_value` | Read literal trimmed value, with case-sensitive section and key selection, original SHA-256 required. Empty section means root. |
 | `neurolatch_read_json_pointer` | Read exact original JSON value text via RFC 6901 pointer, including numeric lexemes. Require original SHA-256. Maximum 64 KiB response value. |
@@ -661,3 +663,15 @@ Etap pośredni przed publikacją Build 50. Testy Rust Windows: 115 zaliczonych, 
 Opcjonalne osobne odzyskiwanie OAuth: potwierdzenie i dokładna rewizja, oznaczanie trwających zadań jako przerwane bez uruchamiania lub zatrzymywania procesów. Trzy prawa odwoływalne; odwołanie warunku usuwa zależne prawa.
 
 Windows x64: 117 testów Rust zaliczonych, 6 pominiętych, bez błędów. Silnik testowany w Linux x64 WSL i Linux ARM64 QEMU; bez natywnej kwalifikacji ARM64 ani pulpitu Unix. Zewnętrzny dostawca OAuth i tunel niezakwalifikowane. Dystrybuowany jest tylko Windows x64.
+
+## Build 84
+
+Build 84 dodaje lokalny profil odblokowany z jawną zgodą na maksymalnie osiem dodatkowych katalogów przez STDIO i zarządzany tunel OpenAI w Desktop Windows/Linux. Ochrona administracji WWW pozostaje niezależna. Import WWW wzrasta do 128 MiB zależnie od konfiguracji; transfery MCP zachowują 512 MiB. neurolatch_image_preview zwraca natywny podgląd MCP w formacie PNG ze statycznego PNG bez przeplotu, JPEG, statycznego WebP i pierwszej klatki GIF. Uprawnienia ograniczają się do zatwierdzonych katalogów i nie podnoszą uprawnień systemowych. Testy oficjalnego klienta używają lokalnej pętli zwrotnej, nie usług OpenAI. Limity klientów mogą być niższe.
+
+### `neurolatch_image_preview`
+
+Tylko odczyt, Build 84. Zwraca natywny podgląd MCP w formacie PNG i SHA-256 pliku oryginalnego, bez jego zmiany. Statyczny PNG bez przeplotu: 40 megapikseli; JPEG, statyczny WebP i pierwsza klatka GIF: 16 megapikseli. Źródło: do 64 MiB i 16 384 pikseli na bok. max_dimension: od 128 do 1536 pikseli (domyślnie 768), wynik PNG do 10 MiB. Nadal obowiązują uprawnienia odczytu i limity klienta.
+
+```json
+{"jsonrpc":"2.0","id":1,"method":"tools/call","params":{"name":"neurolatch_image_preview","arguments":{"path":"example.png","max_dimension":768}}}
+```

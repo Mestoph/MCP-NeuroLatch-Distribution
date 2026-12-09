@@ -362,7 +362,7 @@ Administrare rapidă, meniu de notificare și administrare web.
 Limitele motorului: text 4 MiB, citire binară 16 MiB, JSON-RPC 64 MiB, arhive 64 MiB (32 MiB per membru), căutare 128 MiB. Clienții pot impune limite mai mici.
 
 
-Catalog Build 77: 143 identificatori de comenzi, în funcție de permisiuni, transport și consimțământ. Descrierile tehnice provin din registrul MCP în engleză. tools/list returnează catalogul activ.
+Catalog Build 84: 145 identificatori de comenzi, în funcție de permisiuni, transport și consimțământ. Descrierile tehnice provin din registrul MCP în engleză. tools/list returnează catalogul activ.
 
 | Instrument | Funcție și permisiuni |
 | --- | --- |
@@ -450,6 +450,8 @@ Catalog Build 77: 143 identificatori de comenzi, în funcție de permisiuni, tra
 | `neurolatch_read_csv_rows` | Read up to 64 rows starting at zero-based offset, original SHA-256 required. Bounded response; no header assumed. |
 | `neurolatch_read_file` | Read relative text (4 MiB on disk) with encoding and SHA-256 of original bytes. Unicode BOMs are detected; specify windows-1252 explicitly for legacy text. |
 | `neurolatch_read_file_lines` | Read up to 200 physical lines, with original line terminators, 64 KiB text budget, nextLine and full original SHA-256. Start line is one-based. |
+| `neurolatch_create_sha256_manifest` | Read up to 16 ordinary files within the bounded scan budget and return a sorted manifest compatible with verify_files. No file writes. |
+| `neurolatch_image_preview` | Return native MCP PNG preview and original SHA-256. Input PNG static non-interlaced up to 40 MP; JPEG, static WebP, GIF first frame up to 16 MP; all up to 64 MiB, edge 16384. Optional max_dimension 128-1536, default 768. Original unchanged. Clients may impose lower response limits. |
 | `neurolatch_read_file_range` | Read up to 16777216 raw bytes (use smaller chunks, e.g. 16384, with context-limited clients) from a relative ordinary file at a byte offset, with Base64 and chunk SHA-256. Not a full-file hash or immutable snapshot; chunks may split text encoding units. |
 | `neurolatch_read_ini_value` | Read literal trimmed value, with case-sensitive section and key selection, original SHA-256 required. Empty section means root. |
 | `neurolatch_read_json_pointer` | Read exact original JSON value text via RFC 6901 pointer, including numeric lexemes. Require original SHA-256. Maximum 64 KiB response value. |
@@ -661,3 +663,15 @@ Etapă intermediară înaintea publicării Build 50. Teste Rust Windows: 115 reu
 Recuperare OAuth opțională și separată: confirmare și revizie exactă, marcarea sarcinilor în curs ca întrerupte fără pornirea sau oprirea proceselor. Trei permisiuni revocabile; revocarea unei condiții elimină drepturile dependente.
 
 Windows x64: 117 teste Rust reușite, 6 ignorate, fără eșecuri. Motor testat pe Linux x64 WSL și Linux ARM64 QEMU; fără calificare ARM64 nativă sau desktop Unix. Furnizor OAuth extern și tunel găzduit necalificate. Se distribuie doar Windows x64.
+
+## Build 84
+
+Build 84 adaugă un profil deblocat local, cu autorizare explicită pentru maximum opt directoare suplimentare, prin STDIO și tunelul OpenAI gestionat de Desktop Windows/Linux. Protecția administrării web rămâne independentă. Importul web crește la 128 MiB conform limitei configurate; transferurile MCP păstrează 512 MiB. neurolatch_image_preview oferă o previzualizare PNG nativă MCP din PNG static neîntrețesut, JPEG, WebP static și primul cadru GIF. Permisiunile sunt limitate la directoarele aprobate, fără privilegii suplimentare de sistem. Testele clientului oficial folosesc bucla locală, nu serviciile OpenAI. Clienții pot impune limite mai mici.
+
+### `neurolatch_image_preview`
+
+Doar citire, Build 84. Returnează o previzualizare PNG nativă MCP și SHA-256 al fișierului original, fără a-l modifica. PNG static neîntrețesut: 40 megapixeli; JPEG, WebP static și primul cadru GIF: 16 megapixeli. Sursă: maximum 64 MiB și 16 384 pixeli pe latură. max_dimension: între 128 și 1536 pixeli (implicit 768), PNG rezultat de maximum 10 MiB. Permisiunile de citire și limitele clientului rămân valabile.
+
+```json
+{"jsonrpc":"2.0","id":1,"method":"tools/call","params":{"name":"neurolatch_image_preview","arguments":{"path":"example.png","max_dimension":768}}}
+```

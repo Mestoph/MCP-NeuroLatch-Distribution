@@ -362,7 +362,7 @@ Snelbeheer, meldingsmenu en webbeheer.
 Enginelimieten: tekst 4 MiB, binaire leesblokken 16 MiB, JSON-RPC 64 MiB, archieven 64 MiB (32 MiB per lid), zoeken 128 MiB. Clients kunnen lagere limieten hanteren.
 
 
-Build 77-catalogus: 143 opdrachtidentificaties, afhankelijk van machtigingen, transport en toestemming. De technische beschrijvingen komen uit het Engelstalige MCP-register. tools/list geeft de actieve catalogus.
+Build 84-catalogus: 145 opdrachtidentificaties, afhankelijk van machtigingen, transport en toestemming. De technische beschrijvingen komen uit het Engelstalige MCP-register. tools/list geeft de actieve catalogus.
 
 | Tool | Functie en rechten |
 | --- | --- |
@@ -450,6 +450,8 @@ Build 77-catalogus: 143 opdrachtidentificaties, afhankelijk van machtigingen, tr
 | `neurolatch_read_csv_rows` | Read up to 64 rows starting at zero-based offset, original SHA-256 required. Bounded response; no header assumed. |
 | `neurolatch_read_file` | Read relative text (4 MiB on disk) with encoding and SHA-256 of original bytes. Unicode BOMs are detected; specify windows-1252 explicitly for legacy text. |
 | `neurolatch_read_file_lines` | Read up to 200 physical lines, with original line terminators, 64 KiB text budget, nextLine and full original SHA-256. Start line is one-based. |
+| `neurolatch_create_sha256_manifest` | Read up to 16 ordinary files within the bounded scan budget and return a sorted manifest compatible with verify_files. No file writes. |
+| `neurolatch_image_preview` | Return native MCP PNG preview and original SHA-256. Input PNG static non-interlaced up to 40 MP; JPEG, static WebP, GIF first frame up to 16 MP; all up to 64 MiB, edge 16384. Optional max_dimension 128-1536, default 768. Original unchanged. Clients may impose lower response limits. |
 | `neurolatch_read_file_range` | Read up to 16777216 raw bytes (use smaller chunks, e.g. 16384, with context-limited clients) from a relative ordinary file at a byte offset, with Base64 and chunk SHA-256. Not a full-file hash or immutable snapshot; chunks may split text encoding units. |
 | `neurolatch_read_ini_value` | Read literal trimmed value, with case-sensitive section and key selection, original SHA-256 required. Empty section means root. |
 | `neurolatch_read_json_pointer` | Read exact original JSON value text via RFC 6901 pointer, including numeric lexemes. Require original SHA-256. Maximum 64 KiB response value. |
@@ -661,3 +663,15 @@ Tussenstap vóór publicatie van Build 50. Windows Rust-tests: 115 geslaagd, 6 o
 Optioneel afzonderlijk OAuth-herstel: bevestiging en exacte revisie, lopende taken als onderbroken markeren zonder processen te starten of stoppen. Drie rechten intrekbaar via beheer; intrekking van een voorwaarde verwijdert afhankelijke rechten.
 
 Windows x64: 117 Rust-tests geslaagd, 6 overgeslagen, geen fouten. Engine getest op Linux x64 WSL en Linux ARM64 QEMU; geen native ARM64- of Unix-desktopkwalificatie. Externe OAuth-provider en gehoste tunnel niet gekwalificeerd. Alleen Windows x64 wordt verspreid.
+
+## Build 84
+
+Build 84 voegt een lokaal ontgrendeld profiel toe met expliciete toestemming voor maximaal acht extra mappen, via STDIO en de beheerde OpenAI-tunnel in Windows/Linux Desktop. De beveiliging van webbeheer blijft onafhankelijk. Webimport stijgt tot 128 MiB afhankelijk van de ingestelde limiet; MCP-overdrachten blijven beperkt tot 512 MiB. neurolatch_image_preview levert een native MCP-PNG-voorbeeld van statische PNG zonder interlacing, JPEG, statische WebP en het eerste GIF-frame. Rechten blijven beperkt tot goedgekeurde mappen en geven geen extra systeemrechten. Tests met de officiële client gebruiken lokale loopback, niet de OpenAI-diensten. Clients kunnen lagere limieten hanteren.
+
+### `neurolatch_image_preview`
+
+Alleen lezen, Build 84. Geeft een native MCP-PNG-voorbeeld en de SHA-256 van het originele bestand terug, zonder het origineel te wijzigen. Statische PNG zonder interlacing: 40 megapixels; JPEG, statische WebP en eerste GIF-frame: 16 megapixels. Bron: maximaal 64 MiB en 16.384 pixels per zijde. max_dimension: 128 tot 1.536 pixels (standaard 768), PNG-uitvoer maximaal 10 MiB. Leesrechten en clientlimieten blijven gelden.
+
+```json
+{"jsonrpc":"2.0","id":1,"method":"tools/call","params":{"name":"neurolatch_image_preview","arguments":{"path":"example.png","max_dimension":768}}}
+```
