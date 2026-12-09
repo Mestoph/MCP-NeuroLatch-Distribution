@@ -675,3 +675,11 @@ Alleen lezen, Build 84. Geeft een native MCP-PNG-voorbeeld en de SHA-256 van het
 ```json
 {"jsonrpc":"2.0","id":1,"method":"tools/call","params":{"name":"neurolatch_image_preview","arguments":{"path":"example.png","max_dimension":768}}}
 ```
+
+## Build 85
+
+Sla bij AI-verbindingen de tunnel-ID en Runtime API-sleutel op in de systeemkluis (Windows Referentiebeheer of Linux Secret Service met D-Bus en secret-tool). Laat daarna het sleutelveld leeg. Zonder kluis geldt de sleutel alleen voor de sessie. Optioneel automatisch starten geeft geen bestandstoegang. Na het afsluiten van de client volgen maximaal drie pogingen (5, 15 en 45 seconden) met dezelfde opgeslagen verbinding en hetzelfde beleid. Handmatig stoppen annuleert herverbinding en automatisch starten. Bestandstoegang vereist sessietoestemming, onafhankelijk van het webwachtwoord; volledige ontgrendeling vereist native bevestiging. Geen anonieme HTTP-bestandstoegang.
+
+De Linux-kluis is getest op Debian x64 WSL met een echte Secret Service en geïsoleerde sleutelbos. De externe OpenAI-verbinding moet nog worden gekwalificeerd.
+
+Kwalificatie: Windows x64 portable en native toestemming getest; Windows ARM64 gecompileerd, niet native uitgevoerd. Linux x64 getest op Debian WSL; ARM64- en ARMv7-engine getest in gebruikersmodus-emulatie. Volledige installatiecycli en externe OpenAI-authenticatie zijn niet gekwalificeerd.

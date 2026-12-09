@@ -628,3 +628,11 @@ Sola lettura, Build 84. Restituisce un'anteprima PNG nativa MCP e lo SHA-256 del
 ```json
 {"jsonrpc":"2.0","id":1,"method":"tools/call","params":{"name":"neurolatch_image_preview","arguments":{"path":"example.png","max_dimension":768}}}
 ```
+
+## Build 85
+
+In Connessioni IA, salva ID del tunnel e chiave Runtime API nel portachiavi di sistema (Gestione credenziali Windows o Secret Service Linux con D-Bus e secret-tool). In seguito lascia vuoto il campo della chiave. Senza portachiavi, la chiave vale solo per la sessione. L’avvio automatico facoltativo non concede accesso ai file. Dopo l’uscita del client sono previsti al massimo tre tentativi (5, 15 e 45 secondi) con connessione salvata e politica invariata. L’arresto manuale annulla i tentativi e disattiva l’avvio automatico. L’accesso ai file richiede il consenso di sessione indipendentemente dalla password web; lo sblocco totale richiede conferma nativa. Nessun accesso anonimo ai file via HTTP.
+
+Il portachiavi Linux è stato validato su Debian x64 WSL con Secret Service reale e un portachiavi isolato. La connessione remota a OpenAI resta da qualificare.
+
+Qualifica: Windows x64 portatile e consenso nativo testati; Windows ARM64 compilato, non eseguito nativamente. Linux x64 testato su Debian WSL; motori ARM64 e ARMv7 testati in emulazione in modalità utente. I cicli completi di installazione e l’autenticazione remota OpenAI non sono qualificati.

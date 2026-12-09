@@ -675,3 +675,11 @@ Lecture seule, Build 84. Renvoie un aperçu PNG natif MCP et le SHA-256 du fichi
 ```json
 {"jsonrpc":"2.0","id":1,"method":"tools/call","params":{"name":"neurolatch_image_preview","arguments":{"path":"example.png","max_dimension":768}}}
 ```
+
+## Build 85
+
+Dans Connexions IA, enregistrez l’identifiant du tunnel et la clé Runtime API dans le coffre système (Gestionnaire d’identifiants Windows ou Secret Service Linux avec D-Bus et secret-tool). Laissez ensuite le champ de clé vide. Sans coffre disponible, la clé reste limitée à la session. Le démarrage automatique facultatif ne donne aucun droit fichier. Trois reprises au maximum (5, 15 et 45 secondes) sont prévues après la sortie du client, avec la connexion mémorisée et une politique inchangée. Un arrêt manuel annule la reprise et désactive le démarrage automatique. L’accès aux fichiers exige un consentement de session, indépendant du mot de passe web ; le déverrouillage total exige une confirmation native. Aucun accès anonyme aux fichiers par HTTP.
+
+Le coffre Linux a été validé sur Debian x64 WSL avec un véritable Secret Service et un trousseau isolé. La connexion distante à OpenAI reste à qualifier.
+
+Qualification : Windows x64 portable et consentement natif testés ; Windows ARM64 compilé, non exécuté nativement. Linux x64 testé sous Debian WSL ; moteurs ARM64 et ARMv7 testés en émulation utilisateur. Les cycles complets d’installation et l’authentification OpenAI distante ne sont pas qualifiés.

@@ -675,3 +675,11 @@ Tylko odczyt, Build 84. Zwraca natywny podgląd MCP w formacie PNG i SHA-256 pli
 ```json
 {"jsonrpc":"2.0","id":1,"method":"tools/call","params":{"name":"neurolatch_image_preview","arguments":{"path":"example.png","max_dimension":768}}}
 ```
+
+## Build 85
+
+W połączeniach AI zapisz ID tunelu i klucz Runtime API w systemowym magazynie poświadczeń (Menedżer poświadczeń Windows lub Secret Service Linux z D-Bus i secret-tool). Następnie pozostaw pole klucza puste. Bez magazynu klucz działa tylko w danej sesji. Opcjonalny autostart nie przyznaje dostępu do plików. Po zakończeniu klienta przewidziano maksymalnie trzy próby (5, 15 i 45 sekund) z zapisaną konfiguracją i niezmienioną polityką. Ręczne zatrzymanie anuluje próby i wyłącza autostart. Dostęp do plików wymaga zgody sesyjnej niezależnej od hasła WWW; pełne odblokowanie wymaga natywnego potwierdzenia. Brak anonimowego dostępu do plików przez HTTP.
+
+Magazyn Linux zweryfikowano w Debian x64 WSL z rzeczywistym Secret Service i izolowanym pękiem kluczy. Zdalne połączenie z OpenAI wymaga jeszcze kwalifikacji.
+
+Kwalifikacja: Windows x64 portable i natywna zgoda przetestowane; Windows ARM64 skompilowany, bez uruchomienia natywnego. Linux x64 przetestowany w Debian WSL; silniki ARM64 i ARMv7 przetestowane w emulacji trybu użytkownika. Pełne cykle instalacji i zdalne uwierzytelnianie OpenAI nie są zakwalifikowane.

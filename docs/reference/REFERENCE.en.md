@@ -675,3 +675,11 @@ Read-only, Build 84. Returns a native MCP PNG preview and the original file SHA-
 ```json
 {"jsonrpc":"2.0","id":1,"method":"tools/call","params":{"name":"neurolatch_image_preview","arguments":{"path":"example.png","max_dimension":768}}}
 ```
+
+## Build 85
+
+In AI Connections, save the tunnel ID and Runtime API key in the system vault (Windows Credential Manager or Linux Secret Service with D-Bus and secret-tool). Then leave the key field blank. Without a vault, the key is session-only. Optional automatic startup grants no file access. Following client exit, at most three retries (5, 15 and 45 seconds) use the saved connection and unchanged policy. Manual stop cancels retries and disables automatic startup. File access requires session consent, independently of the web password; full unlock requires native confirmation. No anonymous HTTP file access.
+
+The Linux vault passed on Debian x64 WSL with a real Secret Service and isolated keyring. Remote OpenAI connectivity still requires qualification.
+
+Qualification: Windows x64 portable and native consent tested; Windows ARM64 cross-compiled, not executed natively. Linux x64 tested on Debian WSL; ARM64 and ARMv7 engine tested in user-mode emulation. Full installer/package lifecycle and remote OpenAI authentication are not qualified.

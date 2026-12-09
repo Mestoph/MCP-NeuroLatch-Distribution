@@ -675,3 +675,11 @@ Apenas leitura, Build 84. Devolve uma pré-visualização PNG nativa MCP e o SHA
 ```json
 {"jsonrpc":"2.0","id":1,"method":"tools/call","params":{"name":"neurolatch_image_preview","arguments":{"path":"example.png","max_dimension":768}}}
 ```
+
+## Build 85
+
+Em Ligações IA, guarde o ID do túnel e a chave Runtime API no cofre do sistema (Gestor de Credenciais Windows ou Secret Service Linux com D-Bus e secret-tool). Depois deixe o campo da chave vazio. Sem cofre, a chave é utilizada apenas na sessão. O arranque automático opcional não concede acesso a ficheiros. Após a saída do cliente, são previstas até três tentativas (5, 15 e 45 segundos), com ligação guardada e política inalterada. A paragem manual cancela tentativas e desativa o arranque automático. O acesso a ficheiros exige consentimento de sessão independente da palavra-passe web; o desbloqueio total exige confirmação nativa. Sem acesso anónimo a ficheiros por HTTP.
+
+O cofre Linux foi validado em Debian x64 WSL com Secret Service real e um porta-chaves isolado. A ligação remota à OpenAI ainda requer qualificação.
+
+Qualificação: Windows x64 portátil e consentimento nativo testados; Windows ARM64 compilado, não executado nativamente. Linux x64 testado em Debian WSL; motores ARM64 e ARMv7 testados em emulação de modo de utilizador. Os ciclos completos de instalação e a autenticação remota OpenAI não estão qualificados.

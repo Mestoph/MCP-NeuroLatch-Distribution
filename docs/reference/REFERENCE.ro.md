@@ -675,3 +675,11 @@ Doar citire, Build 84. Returnează o previzualizare PNG nativă MCP și SHA-256 
 ```json
 {"jsonrpc":"2.0","id":1,"method":"tools/call","params":{"name":"neurolatch_image_preview","arguments":{"path":"example.png","max_dimension":768}}}
 ```
+
+## Build 85
+
+În Conexiuni AI, salvați ID-ul tunelului și cheia Runtime API în seiful sistemului (Managerul de acreditări Windows sau Secret Service Linux cu D-Bus și secret-tool). Apoi lăsați câmpul cheii gol. Fără seif, cheia este utilizată doar în sesiunea curentă. Pornirea automată opțională nu acordă acces la fișiere. După închiderea clientului sunt prevăzute maximum trei reîncercări (5, 15 și 45 de secunde), cu aceeași conexiune salvată și politică neschimbată. Oprirea manuală anulează reîncercările și dezactivează pornirea automată. Accesul la fișiere necesită acord de sesiune independent de parola web; deblocarea totală necesită confirmare nativă. Fără acces anonim la fișiere prin HTTP.
+
+Seiful Linux a fost validat pe Debian x64 WSL cu Secret Service real și un portchei izolat. Conexiunea la distanță cu OpenAI trebuie încă testată.
+
+Calificare: Windows x64 portabil și consimțământ nativ testate; Windows ARM64 compilat, neexecutat nativ. Linux x64 testat pe Debian WSL; motoarele ARM64 și ARMv7 testate în emulare în modul utilizator. Ciclurile complete de instalare și autentificarea OpenAI la distanță nu sunt calificate.

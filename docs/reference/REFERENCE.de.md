@@ -675,3 +675,11 @@ Nur Lesen, Build 84. Liefert eine native MCP-PNG-Vorschau und den SHA-256-Wert d
 ```json
 {"jsonrpc":"2.0","id":1,"method":"tools/call","params":{"name":"neurolatch_image_preview","arguments":{"path":"example.png","max_dimension":768}}}
 ```
+
+## Build 85
+
+Speichern Sie unter KI-Verbindungen Tunnel-ID und Runtime-API-Schlüssel im Systemtresor (Windows-Anmeldeinformationsverwaltung oder Linux Secret Service mit D-Bus und secret-tool). Danach bleibt das Schlüsselfeld leer. Ohne Tresor gilt der Schlüssel nur für die Sitzung. Der optionale Autostart gewährt keinen Dateizugriff. Nach Beendigung des Clients sind höchstens drei Wiederholungen (5, 15 und 45 Sekunden) mit unveränderter Verbindung und Richtlinie vorgesehen. Manuelles Stoppen beendet Wiederholungen und deaktiviert den Autostart. Dateizugriff erfordert Sitzungszustimmung unabhängig vom Webpasswort; vollständige Entsperrung erfordert native Bestätigung. Kein anonymer HTTP-Dateizugriff.
+
+Der Linux-Tresor wurde unter Debian x64 WSL mit echtem Secret Service und isoliertem Schlüsselbund erfolgreich getestet. Die OpenAI-Remote-Verbindung muss noch qualifiziert werden.
+
+Qualifikation: Windows x64 portable und native Zustimmung getestet; Windows ARM64 crosskompiliert, nicht nativ ausgeführt. Linux x64 unter Debian WSL getestet; ARM64- und ARMv7-Engine in User-Mode-Emulation getestet. Vollständige Installationszyklen und entfernte OpenAI-Authentifizierung sind nicht qualifiziert.

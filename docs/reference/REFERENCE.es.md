@@ -675,3 +675,11 @@ Solo lectura, Build 84. Devuelve una vista previa PNG nativa de MCP y el SHA-256
 ```json
 {"jsonrpc":"2.0","id":1,"method":"tools/call","params":{"name":"neurolatch_image_preview","arguments":{"path":"example.png","max_dimension":768}}}
 ```
+
+## Build 85
+
+En Conexiones IA, guarde el ID del túnel y la clave Runtime API en el almacén del sistema (Administrador de credenciales de Windows o Secret Service de Linux con D-Bus y secret-tool). Después deje vacío el campo de clave. Sin almacén, la clave solo se usa durante la sesión. El inicio automático opcional no concede acceso a archivos. Tras la salida del cliente se permiten hasta tres reintentos (5, 15 y 45 segundos) con la conexión guardada y la política sin cambios. Detener manualmente cancela los reintentos y desactiva el inicio automático. El acceso a archivos requiere consentimiento de sesión independiente de la contraseña web; el desbloqueo total requiere confirmación nativa. No hay acceso anónimo a archivos por HTTP.
+
+El almacén Linux se validó en Debian x64 WSL con Secret Service real y un llavero aislado. Falta cualificar la conexión remota a OpenAI.
+
+Cualificación: Windows x64 portátil y consentimiento nativo probados; Windows ARM64 compilado, no ejecutado de forma nativa. Linux x64 probado en Debian WSL; motores ARM64 y ARMv7 probados con emulación en modo usuario. Los ciclos completos de instalación y la autenticación remota de OpenAI no están cualificados.
