@@ -689,3 +689,11 @@ Qualification: Windows x64 portable and native consent tested; Windows ARM64 cro
 Build 86 simplifies the OpenAI tunnel: Save and start stores the Runtime API key in the system vault and enables automatic diagnostic startup without file access. Manual stop disables this preference. The native full-unlock confirmation no longer expires after 120 seconds; the resulting approval remains temporary and single-use. Administration clears stale errors on a new attempt. File access still requires explicit consent and is never restored automatically.
 
 Qualification: Windows x64 portable and native tests passed; Windows ARM64 compiled and audited, without native execution. Linux x64 tested on Debian WSL; ARM64 and ARMv7 executed under user-mode emulation. All 30 files were checked offline. Full installation lifecycles and a live OpenAI connection remain unverified.
+
+## Build 90
+
+Build 90 organizes the tool manager by module, distinguishes defined tools from effective permissions and adds a filter that preserves the complete selection. Continuity tools are listed separately, and the ambiguous Cloudflare message is replaced by a description of permissions.
+
+The manager and all nine languages were checked in a real browser across 432 layouts. Build 89 also passed a live OpenAI test of file creation, reading, modification, deletion and block transfer. Modules reserved for local consent are not automatically enabled.
+
+Build 90 was installed and tested on Windows x64, including a real OpenAI reconnection and test-file operations. The 26 definitions in other modules are not enabled by the file-access checkbox.

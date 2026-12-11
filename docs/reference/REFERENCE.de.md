@@ -689,3 +689,11 @@ Qualifikation: Windows x64 portable und native Zustimmung getestet; Windows ARM6
 Build 86 vereinfacht den OpenAI-Tunnel: Speichern und starten speichert den Runtime-API-Schlüssel im Systemtresor und aktiviert den automatischen Diagnosestart ohne Dateizugriff. Manuelles Stoppen deaktiviert diese Einstellung. Die native Bestätigung für die vollständige Entsperrung läuft nicht mehr nach 120 Sekunden ab; die erteilte Freigabe bleibt temporär und einmalig. Bei einem neuen Versuch werden alte Fehlermeldungen gelöscht. Dateizugriff erfordert weiterhin ausdrückliche Zustimmung und wird nie automatisch wiederhergestellt.
 
 Qualifikation: Windows x64 portable und native Tests bestanden; Windows ARM64 kompiliert und geprüft, ohne native Ausführung. Linux x64 unter Debian WSL getestet; ARM64 und ARMv7 in User-Mode-Emulation ausgeführt. Alle 30 Dateien wurden offline geprüft. Vollständige Installationszyklen und eine echte OpenAI-Verbindung sind noch nicht validiert.
+
+## Build 90
+
+Build 90 gliedert die Werkzeugverwaltung nach Modulen, unterscheidet den Katalog von wirksamen Berechtigungen und ergänzt einen Filter, der die vollständige Auswahl erhält. Kontinuitätswerkzeuge werden separat aufgeführt; der missverständliche Cloudflare-Hinweis wird durch eine Erklärung der Berechtigungen ersetzt.
+
+Die Verwaltung und alle neun Sprachen wurden in einem echten Browser mit 432 Layouts geprüft. Build 89 bestand außerdem einen echten OpenAI-Test für Erstellen, Lesen, Ändern, Löschen und Blockübertragung von Dateien. Module mit erforderlicher lokaler Zustimmung werden nicht automatisch aktiviert.
+
+Build 90 wurde unter Windows x64 installiert und getestet, einschließlich einer echten OpenAI-Wiederverbindung und Testdateioperationen. Die 26 Definitionen anderer Module werden nicht durch die Dateifreigabe aktiviert.

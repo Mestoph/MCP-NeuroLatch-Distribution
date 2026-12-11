@@ -689,3 +689,11 @@ Kwalifikacja: Windows x64 portable i natywna zgoda przetestowane; Windows ARM64 
 Build 86 upraszcza tunel OpenAI: Zapisz i uruchom zapisuje klucz Runtime API w systemowym magazynie poświadczeń i włącza automatyczny start diagnostyczny bez dostępu do plików. Ręczne zatrzymanie wyłącza tę preferencję. Natywne potwierdzenie pełnego odblokowania nie wygasa już po 120 sekundach; przyznana zgoda pozostaje tymczasowa i jednorazowa. Przy nowej próbie usuwane są stare komunikaty o błędach. Dostęp do plików nadal wymaga wyraźnej zgody i nigdy nie jest automatycznie przywracany.
 
 Kwalifikacja: testy przenośnej wersji Windows x64 i testy natywne zakończone powodzeniem; Windows ARM64 skompilowany i sprawdzony, bez natywnego uruchomienia. Linux x64 przetestowany na Debian WSL; ARM64 i ARMv7 uruchomione w emulacji trybu użytkownika. Wszystkie 30 plików sprawdzono offline. Pełne cykle instalacji i rzeczywiste połączenie z OpenAI pozostają niezweryfikowane.
+
+## Build 90
+
+Build 90 porządkuje menedżer narzędzi według modułów, rozróżnia katalog od rzeczywistych uprawnień i dodaje filtr zachowujący cały wybór. Narzędzia ciągłości są wyświetlane osobno, a niejasny komunikat Cloudflare zastąpiono wyjaśnieniem uprawnień.
+
+Menedżer i dziewięć języków sprawdzono w rzeczywistej przeglądarce w 432 układach. Build 89 przeszedł także rzeczywisty test OpenAI tworzenia, odczytu, modyfikacji, usuwania i transferu blokowego plików. Moduły wymagające lokalnej zgody nie są automatycznie aktywowane.
+
+Build 90 zainstalowano i przetestowano w Windows x64, w tym rzeczywiste ponowne połączenie z OpenAI oraz operacje na pliku testowym. Wybór dostępu do plików nie aktywuje 26 definicji innych modułów.

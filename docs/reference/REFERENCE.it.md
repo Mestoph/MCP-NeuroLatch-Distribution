@@ -642,3 +642,11 @@ Qualifica: Windows x64 portatile e consenso nativo testati; Windows ARM64 compil
 Build 86 semplifica il tunnel OpenAI: Salva e avvia conserva la chiave Runtime API nel portachiavi di sistema e abilita l’avvio automatico in modalità diagnostica senza accesso ai file. L’arresto manuale disabilita questa preferenza. La conferma nativa dello sblocco totale non scade più dopo 120 secondi; l’autorizzazione risultante rimane temporanea e monouso. I vecchi messaggi di errore vengono cancellati a ogni nuovo tentativo. L’accesso ai file richiede ancora consenso esplicito e non viene mai ripristinato automaticamente.
 
 Qualifica: Windows x64 portatile e test nativi superati; Windows ARM64 compilato e verificato, senza esecuzione nativa. Linux x64 testato su Debian WSL; ARM64 e ARMv7 eseguiti in emulazione in modalità utente. Tutti i 30 file sono stati controllati offline. I cicli completi di installazione e la connessione reale a OpenAI restano da verificare.
+
+## Build 90
+
+Build 90 organizza il gestore degli strumenti per modulo, distingue il catalogo dalle autorizzazioni effettive e aggiunge un filtro che conserva l'intera selezione. Gli strumenti di continuità sono elencati separatamente e il messaggio ambiguo su Cloudflare è sostituito da una spiegazione delle autorizzazioni.
+
+Il gestore e le nove lingue sono stati verificati in un browser reale con 432 layout. Build 89 ha inoltre superato una prova reale OpenAI di creazione, lettura, modifica, eliminazione e trasferimento a blocchi dei file. I moduli che richiedono consenso locale non vengono attivati automaticamente.
+
+Build 90 è stata installata e verificata su Windows x64, con riconnessione reale a OpenAI e operazioni su un file di prova. Le 26 definizioni degli altri moduli non sono abilitate dalla scelta di accesso ai file.

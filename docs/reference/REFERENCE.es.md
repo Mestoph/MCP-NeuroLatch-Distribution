@@ -689,3 +689,11 @@ Cualificación: Windows x64 portátil y consentimiento nativo probados; Windows 
 Build 86 simplifica el túnel OpenAI: Guardar e iniciar conserva la clave Runtime API en el almacén del sistema y activa el inicio automático en modo diagnóstico sin acceso a archivos. La detención manual desactiva esta preferencia. La confirmación nativa del desbloqueo total ya no caduca después de 120 segundos; la autorización resultante sigue siendo temporal y de un solo uso. Los errores anteriores se borran al iniciar un nuevo intento. El acceso a archivos sigue requiriendo consentimiento explícito y nunca se restaura automáticamente.
 
 Cualificación: Windows x64 portátil y pruebas nativas superadas; Windows ARM64 compilado y auditado, sin ejecución nativa. Linux x64 probado en Debian WSL; ARM64 y ARMv7 ejecutados mediante emulación en modo usuario. Los 30 archivos se verificaron sin conexión. Los ciclos completos de instalación y la conexión real a OpenAI siguen pendientes de validación.
+
+## Build 90
+
+Build 90 organiza el gestor de herramientas por módulos, distingue el catálogo de los permisos efectivos y añade un filtro que conserva toda la selección. Las herramientas de continuidad se muestran por separado y el mensaje ambiguo de Cloudflare se sustituye por una explicación de los permisos.
+
+El gestor y los nueve idiomas se comprobaron en un navegador real con 432 diseños. Build 89 también superó una prueba real de OpenAI de creación, lectura, modificación, eliminación y transferencia por bloques de archivos. Los módulos que requieren consentimiento local no se activan automáticamente.
+
+Build 90 se instaló y probó en Windows x64, con reconexión real a OpenAI y operaciones sobre un archivo de prueba. Las 26 definiciones de otros módulos no se activan con la casilla de acceso a archivos.

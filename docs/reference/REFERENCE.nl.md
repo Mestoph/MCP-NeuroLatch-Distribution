@@ -689,3 +689,11 @@ Kwalificatie: Windows x64 portable en native toestemming getest; Windows ARM64 g
 Build 86 vereenvoudigt de OpenAI-tunnel: Opslaan en starten bewaart de Runtime API-sleutel in de systeemkluis en schakelt automatisch starten in de diagnosemodus zonder bestandstoegang in. Handmatig stoppen schakelt deze voorkeur uit. De native bevestiging voor volledige ontgrendeling verloopt niet langer na 120 seconden; de verleende toestemming blijft tijdelijk en eenmalig. Bij een nieuwe poging worden oude foutmeldingen gewist. Bestandstoegang vereist uitdrukkelijke toestemming en wordt nooit automatisch hersteld.
 
 Kwalificatie: Windows x64 portable en native tests geslaagd; Windows ARM64 gecompileerd en gecontroleerd, zonder native uitvoering. Linux x64 getest op Debian WSL; ARM64 en ARMv7 uitgevoerd in gebruikersmodus-emulatie. Alle 30 bestanden zijn offline gecontroleerd. Volledige installatiecycli en een echte OpenAI-verbinding moeten nog worden gevalideerd.
+
+## Build 90
+
+Build 90 ordent het toolbeheer per module, onderscheidt de catalogus van de effectieve machtigingen en voegt een filter toe dat de volledige selectie behoudt. Continuïteitstools worden apart vermeld en de verwarrende Cloudflare-melding is vervangen door uitleg over machtigingen.
+
+Het beheer en alle negen talen zijn in een echte browser met 432 indelingen gecontroleerd. Build 89 slaagde ook voor een echte OpenAI-test van bestanden maken, lezen, wijzigen, verwijderen en blokoverdracht. Modules die lokale toestemming vereisen, worden niet automatisch ingeschakeld.
+
+Build 90 is geïnstalleerd en getest op Windows x64, met een echte OpenAI-herverbinding en bewerkingen op een testbestand. De 26 definities in andere modules worden niet ingeschakeld door de bestandstoegangskeuze.
