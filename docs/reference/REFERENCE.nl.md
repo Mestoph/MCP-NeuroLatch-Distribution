@@ -700,7 +700,7 @@ Build 90 is geïnstalleerd en getest op Windows x64, met een echte OpenAI-herver
 
 ## Build 91
 
-238 voorwaardelijke tools. Alle 20 distributievarianten en 30 releasebestanden zijn met SHA-256 gecontroleerd. Windows x64 is lokaal geïnstalleerd; de echte OpenAI-verbinding, native PNG/ZIP-ontvangst en alleen-lezen opname en inspectie van Visual Studio na lokale selectie zijn gevalideerd. De exacte Linux x64-binaries doorstonden GTK-, X11-, Wayland- en Chromium-tests onder Debian WSL. De MSI/Burn-levenscyclus, fysieke ARM-uitvoering en native directe export als ChatGPT-bijlage zijn nog niet gekwalificeerd. Andere gehoste aanbieders dan OpenAI zijn niet gekwalificeerd.
+238 voorwaardelijke tools. Alle 20 distributievarianten en 30 releasebestanden zijn met SHA-256 gecontroleerd. Windows x64 is lokaal geïnstalleerd; de echte OpenAI-verbinding, native PNG/ZIP-ontvangst en alleen-lezen opname en inspectie van Visual Studio na lokale selectie zijn gevalideerd. De exacte Linux x64-binaries doorstonden GTK-, X11-, Wayland- en Chromium-tests onder Debian WSL. De MSI/Burn-levenscyclus, fysieke ARM-uitvoering en native directe export als ChatGPT-bijlage zijn nog niet gekwalificeerd. Andere gehoste aanbieders dan OpenAI zijn niet gekwalificeerd. Build 91 is afgerond en aanvaard voor distributie; het project gaat over naar onderhoud. Raspberry Pi-compatibiliteit is aanvaard op basis van eerdere versies en Linux/ARM-emulatietests, niet van een nieuwe fysieke test. Resterende beperkingen van platform- en exporttests blokkeren de afsluiting niet. Kwalificatie van andere AI-aanbieders volgt later via tests en feedback van de gemeenschap.
 
 https://mcp.mestoph.net/docs/mcp-tools.php?lang=nl
 

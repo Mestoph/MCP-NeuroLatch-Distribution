@@ -700,7 +700,7 @@ Build 90 foi instalado e testado no Windows x64, incluindo reconexão real à Op
 
 ## Build 91
 
-238 ferramentas condicionais. As 20 variantes de distribuição e os 30 ficheiros da versão foram verificados por SHA-256. Windows x64 está instalado localmente; foram validadas a ligação real à OpenAI, a receção nativa de PNG/ZIP e a captura e inspeção apenas de leitura do Visual Studio após seleção local. Os binários Linux x64 exatos passaram nos testes GTK, X11, Wayland e Chromium em Debian WSL. O ciclo MSI/Burn, a execução física ARM e a exportação nativa direta como anexo do ChatGPT continuam sem qualificação. Os fornecedores alojados diferentes da OpenAI não estão qualificados.
+238 ferramentas condicionais. As 20 variantes de distribuição e os 30 ficheiros da versão foram verificados por SHA-256. Windows x64 está instalado localmente; foram validadas a ligação real à OpenAI, a receção nativa de PNG/ZIP e a captura e inspeção apenas de leitura do Visual Studio após seleção local. Os binários Linux x64 exatos passaram nos testes GTK, X11, Wayland e Chromium em Debian WSL. O ciclo MSI/Burn, a execução física ARM e a exportação nativa direta como anexo do ChatGPT continuam sem qualificação. Os fornecedores alojados diferentes da OpenAI não estão qualificados. O Build 91 está concluído e aceite para distribuição; o projeto entra em manutenção. A compatibilidade com Raspberry Pi é aceite com base nas versões anteriores e nos testes Linux/ARM em emulação, sem novo ensaio físico. As limitações restantes dos testes de plataforma e exportação não impedem o encerramento. A qualificação de outros fornecedores de IA fica para testes futuros e contributos da comunidade.
 
 https://mcp.mestoph.net/docs/mcp-tools.php?lang=pt
 
