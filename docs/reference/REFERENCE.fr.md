@@ -697,3 +697,107 @@ Le Build 90 organise le gestionnaire des outils par module, distingue le catalog
 Le gestionnaire et les neuf langues ont été vérifiés dans un navigateur réel sur 432 dispositions. Le Build 89 a également réussi un essai OpenAI distant de création, lecture, modification, suppression et transfert par blocs. Les modules réservés au consentement local ne sont pas activés automatiquement.
 
 Le Build 90 a été installé et testé sur Windows x64, avec reconnexion OpenAI réelle et opérations sur un fichier de test. Les 26 définitions des autres modules ne sont pas activées par la case d'accès aux fichiers.
+
+## Build 91
+
+238 outils conditionnels. Les 20 variantes de distribution et les 30 fichiers de publication ont été vérifiés par SHA-256. Windows x64 est installé localement ; la connexion OpenAI réelle, la réception native de PNG/ZIP et la capture et l'inspection en lecture seule de Visual Studio après sélection locale ont été validées. Les binaires Linux x64 exacts ont passé les tests GTK, X11, Wayland et Chromium sous Debian WSL. Le cycle MSI/Burn, l'exécution ARM physique et l'export natif direct en pièce jointe ChatGPT restent non qualifiés. Les fournisseurs hébergés autres qu’OpenAI ne sont pas qualifiés.
+
+https://mcp.mestoph.net/docs/mcp-tools.php?lang=fr
+
+<details><summary>Build 91 - 238 outils conditionnels.</summary>
+
+- **neurolatch_application_detect**
+- **neurolatch_artifact_manage**
+- **neurolatch_backup_compare**
+- **neurolatch_backup_delta**
+- **neurolatch_backup_history**
+- **neurolatch_backup_incremental**
+- **neurolatch_backup_inspect**
+- **neurolatch_backup_reconstruct**
+- **neurolatch_backup_restore**
+- **neurolatch_backup_snapshot**
+- **neurolatch_browser_act**
+- **neurolatch_browser_click**
+- **neurolatch_browser_close**
+- **neurolatch_browser_diagnostics**
+- **neurolatch_browser_dialog**
+- **neurolatch_browser_download**
+- **neurolatch_browser_fill**
+- **neurolatch_browser_history**
+- **neurolatch_browser_inspect**
+- **neurolatch_browser_list**
+- **neurolatch_browser_navigate**
+- **neurolatch_browser_observe**
+- **neurolatch_browser_read**
+- **neurolatch_browser_screenshot**
+- **neurolatch_browser_scroll**
+- **neurolatch_browser_select**
+- **neurolatch_browser_start**
+- **neurolatch_browser_tab_close**
+- **neurolatch_browser_tab_open**
+- **neurolatch_browser_tabs**
+- **neurolatch_browser_upload**
+- **neurolatch_browser_wait**
+- **neurolatch_chatgpt_import_status**
+- **neurolatch_continuity_create_project**
+- **neurolatch_continuity_export_checkpoint**
+- **neurolatch_continuity_import_checkpoint**
+- **neurolatch_continuity_projects**
+- **neurolatch_database_list**
+- **neurolatch_database_read**
+- **neurolatch_database_schema**
+- **neurolatch_development_build**
+- **neurolatch_development_check**
+- **neurolatch_development_detect**
+- **neurolatch_development_diagnostics**
+- **neurolatch_development_test**
+- **neurolatch_git_branch_create**
+- **neurolatch_git_branches**
+- **neurolatch_git_commit**
+- **neurolatch_git_conflicts**
+- **neurolatch_git_diff**
+- **neurolatch_git_diff_staged**
+- **neurolatch_git_history**
+- **neurolatch_git_stage**
+- **neurolatch_git_state**
+- **neurolatch_git_status**
+- **neurolatch_image_batch**
+- **neurolatch_image_convert**
+- **neurolatch_image_metadata**
+- **neurolatch_image_resize**
+- **neurolatch_process_execute**
+- **neurolatch_receive_chatgpt_file**
+- **neurolatch_selected_window**
+- **neurolatch_skill_list**
+- **neurolatch_skill_read**
+- **neurolatch_sqlite_query**
+- **neurolatch_sqlite_schema**
+- **neurolatch_terminal_close_input**
+- **neurolatch_terminal_pty_start**
+- **neurolatch_terminal_resize**
+- **neurolatch_terminal_start**
+- **neurolatch_terminal_status**
+- **neurolatch_terminal_write**
+- **neurolatch_transfer_submit_copy**
+- **neurolatch_upstream_call**
+- **neurolatch_upstream_describe**
+- **neurolatch_upstream_list**
+- **neurolatch_window_action**
+- **neurolatch_window_control**
+- **neurolatch_window_control_click**
+- **neurolatch_window_inspect**
+- **neurolatch_window_list**
+- **neurolatch_window_snapshot**
+- **neurolatch_window_type**
+- **neurolatch_window_uia_expand**
+- **neurolatch_window_uia_invoke**
+- **neurolatch_window_uia_observe**
+- **neurolatch_window_uia_observe_dropdown**
+- **neurolatch_window_uia_observe_scroll**
+- **neurolatch_window_uia_observe_selection**
+- **neurolatch_window_uia_scroll**
+- **neurolatch_window_uia_select**
+- **neurolatch_window_uia_toggle**
+- **neurolatch_window_uia_value**
+
+</details>
