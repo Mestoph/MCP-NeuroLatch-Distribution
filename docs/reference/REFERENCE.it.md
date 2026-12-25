@@ -754,3 +754,50 @@ https://mcp.mestoph.net/docs/mcp-tools.php?lang=it
 - **neurolatch_window_uia_value**
 
 </details>
+
+## Build 92
+
+La Build 92 consente all'IA di controllare le applicazioni in modo più completo: mouse, scorciatoie, testo Unicode, appunti e ricerca di pulsanti e campi. Riconosce localmente il testo e le immagini sullo schermo. Nel browser legge i frame, attende le pagine e può conservare profili riservati. In Windows e Linux un avviso indica i programmi in esecuzione sul desktop separato e il suo pulsante li arresta tutti.
+
+10 nuovi strumenti portano il totale a 248 strumenti condizionali. Permessi, sistema operativo e consenso locale determinano quali sono disponibili.
+
+### Nuovi strumenti
+
+| Strumento | Funzione |
+| --- | --- |
+| `neurolatch_artifact_present` | Mostra un file pubblicato come scheda, con pulsanti per aggiungerlo a ChatGPT o salvarlo. Nulla viene trasferito prima di premere un pulsante. |
+| `neurolatch_browser_accessibility_tree` | Descrive la pagina: ruoli, nomi e stati, fino a 500 elementi. Il testo digitato nei campi è omesso. |
+| `neurolatch_browser_frames` | Elenca i frame di una pagina, compresi quelli di altri siti. I frame noti di verifica umana non possono essere usati. |
+| `neurolatch_browser_profiles` | Elenca o elimina i profili riservati a NeuroLatch. L'eliminazione è definitiva. |
+| `neurolatch_browser_wait_page` | Attende fino a 15 secondi che la pagina sia caricata, che la rete sia calma o che compaia un indirizzo o un testo. `include_frames` segue anche i frame di altri siti. |
+| `neurolatch_image_ocr` | Riconosce il testo di un'immagine PNG, JPEG o WebP dell'area di lavoro, fino a 16 megapixel, e indica la posizione delle parole. In Linux richiede il pacchetto di sistema `tesseract-ocr`. |
+| `neurolatch_process_extend` | Concede da 60 a 3600 secondi in più a un programma in esecuzione, entro 12 ore in totale. |
+| `neurolatch_window_clipboard` | Incolla o copia testo. In Windows il contenuto precedente viene ripristinato. In Linux lo schermo privato ha i propri appunti. |
+| `neurolatch_window_uia_act` | Windows: esegue un'azione su un solo controllo. I campi password vengono rifiutati. |
+| `neurolatch_window_uia_find` | Windows: trova controlli per nome, tipo o stato, tra 5000 elementi al massimo. |
+
+### Strumenti estesi
+
+| Strumento | Funzione |
+| --- | --- |
+| `neurolatch_artifact_manage` | I file pubblicati sono conservati fino all'eliminazione, 200 file e 1 GiB al massimo. `retention_seconds` fornisce una copia temporanea. |
+| `neurolatch_browser_start` | `profile` conserva i cookie e i dati dei siti in un profilo riservato a NeuroLatch. |
+| `neurolatch_process_execute` | Con `isolated_desktop`, `ownerNotice` indica in Linux se l'avviso è visualizzato. In Windows, `elevated` chiede l'avvio come amministratore, da accettare ogni volta. |
+| `neurolatch_selected_window` | Windows: mouse, tastiera e appunti sono utilizzabili nella finestra scelta. |
+| `neurolatch_window_action` | Doppio clic, clic destro, passaggio del puntatore, trascinamento, scorrimento, scorciatoie con Ctrl, Alt e Shift, sequenze di 32 passaggi e testi di 2048 caratteri al massimo. |
+| `neurolatch_window_snapshot` | Area, riconoscimento del testo, ricerca di immagini, confronto con la cattura precedente e attese di 10 secondi al massimo. |
+
+### Esempio: attendere un testo
+
+```json
+{"jsonrpc":"2.0","id":1,"method":"tools/call","params":{"name":"neurolatch_browser_wait_page","arguments":{"session_id":"<sessionId>","tab_id":"<tabId>","condition":"text_contains","text":"OK","timeout_ms":10000}}}
+```
+
+### Limiti
+
+- Alcune applicazioni ignorano le azioni in background. Controllare sempre il risultato.
+- Il desktop separato non è una sandbox: i programmi vengono eseguiti con l'account dell'utente.
+- Un programma avviato come amministratore può modificare tutto il computer. NeuroLatch non può usare la sua finestra.
+- Tutti i programmi si arrestano al termine della connessione.
+- L'avvio di un programma come amministratore non è ancora stato provato con veri diritti di amministratore.
+- Il tasto Windows e le verifiche umane vengono rifiutati.

@@ -801,3 +801,50 @@ https://mcp.mestoph.net/docs/mcp-tools.php?lang=fr
 - **neurolatch_window_uia_value**
 
 </details>
+
+## Build 92
+
+Le Build 92 permet à l'IA de contrôler plus complètement les applications : souris, raccourcis, texte Unicode, presse-papiers et recherche de boutons et de champs. Il reconnaît localement le texte et les images à l'écran. Dans le navigateur, il lit les cadres, attend les pages et peut conserver des profils réservés. Sous Windows et Linux, un avis nomme les programmes qui tournent sur le bureau séparé, et son bouton les arrête tous.
+
+10 nouveaux outils portent le total à 248 outils conditionnels. Les autorisations, le système et l'accord local déterminent ceux qui sont disponibles.
+
+### Nouveaux outils
+
+| Outil | Fonction |
+| --- | --- |
+| `neurolatch_artifact_present` | Présente un fichier publié sous forme de carte, avec des boutons pour l'ajouter à ChatGPT ou l'enregistrer. Rien n'est transféré avant l'appui sur un bouton. |
+| `neurolatch_browser_accessibility_tree` | Décrit la page : rôles, noms et états, jusqu'à 500 éléments. Le texte saisi dans les champs est omis. |
+| `neurolatch_browser_frames` | Liste les cadres d'une page, y compris ceux d'autres sites. Les cadres connus de vérification humaine ne peuvent pas être utilisés. |
+| `neurolatch_browser_profiles` | Liste ou supprime les profils réservés à NeuroLatch. La suppression est définitive. |
+| `neurolatch_browser_wait_page` | Attend jusqu'à 15 secondes le chargement de la page, le calme du réseau, une adresse ou un texte. `include_frames` suit aussi les cadres d'autres sites. |
+| `neurolatch_image_ocr` | Reconnaît le texte d'une image PNG, JPEG ou WebP de l'espace de travail, jusqu'à 16 mégapixels, et donne la position des mots. Sous Linux, le paquet système `tesseract-ocr` est nécessaire. |
+| `neurolatch_process_extend` | Accorde 60 à 3600 secondes de plus à un programme en cours, dans la limite de 12 heures au total. |
+| `neurolatch_window_clipboard` | Colle ou copie du texte. Sous Windows, le contenu précédent est remis en place. Sous Linux, l'écran privé a son propre presse-papiers. |
+| `neurolatch_window_uia_act` | Windows : effectue une action sur un seul contrôle. Les champs de mot de passe sont refusés. |
+| `neurolatch_window_uia_find` | Windows : trouve des contrôles par nom, type ou état, parmi 5000 éléments au plus. |
+
+### Outils étendus
+
+| Outil | Fonction |
+| --- | --- |
+| `neurolatch_artifact_manage` | Les fichiers publiés sont conservés jusqu'à leur suppression, 200 fichiers et 1 Gio au plus. `retention_seconds` donne une copie temporaire. |
+| `neurolatch_browser_start` | `profile` conserve les cookies et les données de sites dans un profil réservé à NeuroLatch. |
+| `neurolatch_process_execute` | Avec `isolated_desktop`, `ownerNotice` indique sous Linux si l'avis est affiché. Sous Windows, `elevated` demande un lancement en administrateur, que vous acceptez à chaque fois. |
+| `neurolatch_selected_window` | Windows : la souris, le clavier et le presse-papiers sont utilisables dans la fenêtre choisie. |
+| `neurolatch_window_action` | Double clic, clic droit, survol, glisser, défilement, raccourcis avec Ctrl, Alt et Shift, séquences de 32 étapes et textes de 2048 caractères au plus. |
+| `neurolatch_window_snapshot` | Région, reconnaissance de texte, recherche d'image, comparaison avec la capture précédente et attentes de 10 secondes au plus. |
+
+### Exemple : attendre un texte
+
+```json
+{"jsonrpc":"2.0","id":1,"method":"tools/call","params":{"name":"neurolatch_browser_wait_page","arguments":{"session_id":"<sessionId>","tab_id":"<tabId>","condition":"text_contains","text":"OK","timeout_ms":10000}}}
+```
+
+### Limites
+
+- Certaines applications ignorent les actions en arrière-plan. Vérifiez toujours le résultat.
+- Le bureau séparé n'est pas un bac à sable : les programmes utilisent votre compte.
+- Un programme en administrateur peut modifier tout l'ordinateur. NeuroLatch ne peut pas utiliser sa fenêtre.
+- Tous les programmes s'arrêtent à la fin de la connexion.
+- Le lancement d'un programme en administrateur n'a pas encore été essayé avec de vrais droits d'administrateur.
+- La touche Windows et les vérifications humaines sont refusées.

@@ -801,3 +801,50 @@ https://mcp.mestoph.net/docs/mcp-tools.php?lang=es
 - **neurolatch_window_uia_value**
 
 </details>
+
+## Build 92
+
+Build 92 permite a la IA controlar las aplicaciones de forma más completa: ratón, atajos, texto Unicode, portapapeles y búsqueda de botones y campos. Reconoce localmente el texto y las imágenes de la pantalla. En el navegador, lee los marcos, espera a las páginas y puede conservar perfiles reservados. En Windows y Linux, un aviso nombra los programas que se ejecutan en el escritorio separado, y su botón los detiene todos.
+
+10 herramientas nuevas elevan el total a 248 herramientas condicionales. Los permisos, el sistema operativo y el consentimiento local determinan cuáles están disponibles.
+
+### Herramientas nuevas
+
+| Herramienta | Función |
+| --- | --- |
+| `neurolatch_artifact_present` | Muestra un archivo publicado como tarjeta, con botones para añadirlo a ChatGPT o guardarlo. No se transfiere nada antes de pulsar un botón. |
+| `neurolatch_browser_accessibility_tree` | Describe la página: funciones, nombres y estados, hasta 500 elementos. Se omite el texto escrito en los campos. |
+| `neurolatch_browser_frames` | Enumera los marcos de una página, incluidos los de otros sitios. Los marcos conocidos de verificación humana no se pueden usar. |
+| `neurolatch_browser_profiles` | Enumera o elimina los perfiles reservados a NeuroLatch. La eliminación es definitiva. |
+| `neurolatch_browser_wait_page` | Espera hasta 15 segundos a que la página se cargue, la red quede en calma o aparezca una dirección o un texto. `include_frames` también sigue los marcos de otros sitios. |
+| `neurolatch_image_ocr` | Reconoce el texto de una imagen PNG, JPEG o WebP del espacio de trabajo, de hasta 16 megapíxeles, e indica la posición de las palabras. En Linux requiere el paquete del sistema `tesseract-ocr`. |
+| `neurolatch_process_extend` | Concede de 60 a 3600 segundos más a un programa en ejecución, con un máximo de 12 horas en total. |
+| `neurolatch_window_clipboard` | Pega o copia texto. En Windows, se restaura el contenido anterior. En Linux, la pantalla privada tiene su propio portapapeles. |
+| `neurolatch_window_uia_act` | Windows: realiza una acción en un solo control. Los campos de contraseña se rechazan. |
+| `neurolatch_window_uia_find` | Windows: encuentra controles por nombre, tipo o estado, entre 5000 elementos como máximo. |
+
+### Herramientas ampliadas
+
+| Herramienta | Función |
+| --- | --- |
+| `neurolatch_artifact_manage` | Los archivos publicados se conservan hasta que se eliminan, 200 archivos y 1 GiB como máximo. `retention_seconds` da una copia temporal. |
+| `neurolatch_browser_start` | `profile` conserva las cookies y los datos de los sitios en un perfil reservado a NeuroLatch. |
+| `neurolatch_process_execute` | Con `isolated_desktop`, `ownerNotice` indica en Linux si se muestra el aviso. En Windows, `elevated` pide ejecutar como administrador, lo que usted acepta cada vez. |
+| `neurolatch_selected_window` | Windows: el ratón, el teclado y el portapapeles se pueden usar en la ventana elegida. |
+| `neurolatch_window_action` | Doble clic, clic derecho, paso del puntero, arrastre, desplazamiento, atajos con Ctrl, Alt y Shift, secuencias de 32 pasos y textos de 2048 caracteres como máximo. |
+| `neurolatch_window_snapshot` | Región, reconocimiento de texto, búsqueda de imágenes, comparación con la captura anterior y esperas de 10 segundos como máximo. |
+
+### Ejemplo: esperar un texto
+
+```json
+{"jsonrpc":"2.0","id":1,"method":"tools/call","params":{"name":"neurolatch_browser_wait_page","arguments":{"session_id":"<sessionId>","tab_id":"<tabId>","condition":"text_contains","text":"OK","timeout_ms":10000}}}
+```
+
+### Límites
+
+- Algunas aplicaciones ignoran las acciones en segundo plano. Compruebe siempre el resultado.
+- El escritorio separado no es un entorno aislado de seguridad: los programas se ejecutan con su cuenta de usuario.
+- Un programa ejecutado como administrador puede modificar todo el equipo. NeuroLatch no puede usar su ventana.
+- Todos los programas se detienen al terminar la conexión.
+- El inicio de un programa como administrador aún no se ha probado con derechos de administrador reales.
+- La tecla Windows y las verificaciones humanas se rechazan.

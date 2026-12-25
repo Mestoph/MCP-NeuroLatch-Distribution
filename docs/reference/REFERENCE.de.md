@@ -801,3 +801,50 @@ https://mcp.mestoph.net/docs/mcp-tools.php?lang=de
 - **neurolatch_window_uia_value**
 
 </details>
+
+## Build 92
+
+Mit Build 92 kann die KI Anwendungen umfassender steuern: Maus, Tastenkombinationen, Unicode-Text, Zwischenablage und Suche nach Schaltflächen und Feldern. Text und Bilder auf dem Bildschirm werden lokal erkannt. Im Browser liest sie Frames, wartet auf Seiten und kann eigene Profile behalten. Unter Windows und Linux nennt ein Hinweis die Programme auf dem getrennten Desktop; seine Schaltfläche beendet sie alle.
+
+10 neue Werkzeuge erhöhen die Gesamtzahl auf 248 bedingt verfügbare Werkzeuge. Berechtigungen, Betriebssystem und lokale Zustimmung bestimmen, welche verfügbar sind.
+
+### Neue Werkzeuge
+
+| Werkzeug | Funktion |
+| --- | --- |
+| `neurolatch_artifact_present` | Zeigt eine veröffentlichte Datei als Karte mit Schaltflächen, um sie zu ChatGPT hinzuzufügen oder zu speichern. Vor dem Drücken einer Schaltfläche wird nichts übertragen. |
+| `neurolatch_browser_accessibility_tree` | Beschreibt die Seite: Rollen, Namen und Zustände, bis zu 500 Elemente. In Felder eingegebener Text wird ausgelassen. |
+| `neurolatch_browser_frames` | Listet die Frames einer Seite auf, auch die anderer Websites. Bekannte Frames zur Prüfung, ob ein Mensch handelt, können nicht verwendet werden. |
+| `neurolatch_browser_profiles` | Listet die für NeuroLatch reservierten Profile auf oder löscht sie. Das Löschen ist endgültig. |
+| `neurolatch_browser_wait_page` | Wartet bis zu 15 Sekunden, bis die Seite geladen oder das Netzwerk ruhig ist oder eine Adresse oder ein Text erscheint. `include_frames` berücksichtigt auch Frames anderer Websites. |
+| `neurolatch_image_ocr` | Erkennt Text in einem PNG-, JPEG- oder WebP-Bild des Arbeitsbereichs, bis zu 16 Megapixel, und gibt die Position der Wörter an. Unter Linux ist das Systempaket `tesseract-ocr` erforderlich. |
+| `neurolatch_process_extend` | Gibt einem laufenden Programm 60 bis 3600 weitere Sekunden, höchstens 12 Stunden insgesamt. |
+| `neurolatch_window_clipboard` | Fügt Text ein oder kopiert ihn. Unter Windows wird der vorherige Inhalt wiederhergestellt. Unter Linux hat der private Bildschirm eine eigene Zwischenablage. |
+| `neurolatch_window_uia_act` | Windows: führt eine Aktion an einem einzigen Steuerelement aus. Passwortfelder werden abgelehnt. |
+| `neurolatch_window_uia_find` | Windows: findet Steuerelemente nach Name, Typ oder Zustand unter höchstens 5000 Elementen. |
+
+### Erweiterte Werkzeuge
+
+| Werkzeug | Funktion |
+| --- | --- |
+| `neurolatch_artifact_manage` | Veröffentlichte Dateien bleiben erhalten, bis sie gelöscht werden, höchstens 200 Dateien und 1 GiB. `retention_seconds` ergibt eine vorübergehende Kopie. |
+| `neurolatch_browser_start` | `profile` behält Cookies und Websitedaten in einem für NeuroLatch reservierten Profil. |
+| `neurolatch_process_execute` | Mit `isolated_desktop` gibt `ownerNotice` unter Linux an, ob der Hinweis angezeigt wird. Unter Windows fragt `elevated` einen Start als Administrator an, den Sie jedes Mal bestätigen. |
+| `neurolatch_selected_window` | Windows: Maus, Tastatur und Zwischenablage sind im ausgewählten Fenster nutzbar. |
+| `neurolatch_window_action` | Doppelklick, Rechtsklick, Zeigen, Ziehen, Scrollen, Tastenkombinationen mit Ctrl, Alt und Shift, Folgen von höchstens 32 Schritten und Texte von höchstens 2048 Zeichen. |
+| `neurolatch_window_snapshot` | Bereich, Texterkennung, Bildsuche, Vergleich mit der vorherigen Aufnahme und Wartezeiten von höchstens 10 Sekunden. |
+
+### Beispiel: auf einen Text warten
+
+```json
+{"jsonrpc":"2.0","id":1,"method":"tools/call","params":{"name":"neurolatch_browser_wait_page","arguments":{"session_id":"<sessionId>","tab_id":"<tabId>","condition":"text_contains","text":"OK","timeout_ms":10000}}}
+```
+
+### Grenzen
+
+- Manche Anwendungen ignorieren Eingaben im Hintergrund. Prüfen Sie immer das Ergebnis.
+- Der getrennte Desktop ist keine Sandbox: Programme laufen unter Ihrem Benutzerkonto.
+- Ein als Administrator gestartetes Programm kann den gesamten Computer verändern. NeuroLatch kann sein Fenster nicht bedienen.
+- Alle Programme enden, wenn die Verbindung endet.
+- Der Start eines Programms als Administrator wurde noch nicht mit echten Administratorrechten erprobt.
+- Die Windows-Taste und Prüfungen, ob ein Mensch handelt, werden abgelehnt.

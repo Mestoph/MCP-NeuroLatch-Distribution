@@ -801,3 +801,50 @@ https://mcp.mestoph.net/docs/mcp-tools.php?lang=nl
 - **neurolatch_window_uia_value**
 
 </details>
+
+## Build 92
+
+Met Build 92 kan de AI toepassingen vollediger bedienen: muis, sneltoetsen, Unicode-tekst, klembord en het zoeken van knoppen en velden. Tekst en afbeeldingen op het scherm worden lokaal herkend. In de browser leest de AI frames, wacht op pagina's en kan speciale profielen bewaren. Onder Windows en Linux noemt een melding de programma's op het aparte bureaublad; de knop stopt ze allemaal.
+
+10 nieuwe tools brengen het totaal op 248 voorwaardelijke tools. Rechten, besturingssysteem en lokale toestemming bepalen welke beschikbaar zijn.
+
+### Nieuwe tools
+
+| Tool | Functie |
+| --- | --- |
+| `neurolatch_artifact_present` | Toont een gepubliceerd bestand als kaart, met knoppen om het aan ChatGPT toe te voegen of op te slaan. Er wordt niets overgedragen voordat een knop wordt ingedrukt. |
+| `neurolatch_browser_accessibility_tree` | Beschrijft de pagina: rollen, namen en statussen, tot 500 elementen. In velden getypte tekst wordt weggelaten. |
+| `neurolatch_browser_frames` | Geeft de frames van een pagina weer, ook die van andere sites. Bekende frames voor menselijke verificatie kunnen niet worden gebruikt. |
+| `neurolatch_browser_profiles` | Toont of verwijdert de profielen die voor NeuroLatch zijn gereserveerd. Verwijderen is definitief. |
+| `neurolatch_browser_wait_page` | Wacht maximaal 15 seconden tot de pagina is geladen, het netwerk rustig is, of een adres of tekst verschijnt. `include_frames` volgt ook de frames van andere sites. |
+| `neurolatch_image_ocr` | Herkent tekst in een PNG-, JPEG- of WebP-afbeelding in de werkruimte, tot 16 megapixels, en geeft de positie van de woorden. Onder Linux is het systeempakket `tesseract-ocr` nodig. |
+| `neurolatch_process_extend` | Geeft een lopend programma 60 tot 3600 seconden extra, binnen 12 uur in totaal. |
+| `neurolatch_window_clipboard` | Plakt of kopieert tekst. Onder Windows wordt de vorige inhoud teruggezet. Onder Linux heeft het privéscherm een eigen klembord. |
+| `neurolatch_window_uia_act` | Windows: voert één actie uit op één besturingselement. Wachtwoordvelden worden geweigerd. |
+| `neurolatch_window_uia_find` | Windows: zoekt besturingselementen op naam, type of status, onder maximaal 5000 elementen. |
+
+### Uitgebreide tools
+
+| Tool | Functie |
+| --- | --- |
+| `neurolatch_artifact_manage` | Gepubliceerde bestanden blijven bewaard tot ze worden verwijderd, hoogstens 200 bestanden en 1 GiB. `retention_seconds` geeft een tijdelijke kopie. |
+| `neurolatch_browser_start` | `profile` bewaart cookies en sitegegevens in een profiel dat voor NeuroLatch is gereserveerd. |
+| `neurolatch_process_execute` | Met `isolated_desktop` geeft `ownerNotice` onder Linux aan of de melding wordt getoond. Onder Windows vraagt `elevated` om als beheerder te starten, wat u telkens accepteert. |
+| `neurolatch_selected_window` | Windows: muis, toetsenbord en klembord zijn bruikbaar in het gekozen venster. |
+| `neurolatch_window_action` | Dubbelklikken, rechtsklikken, aanwijzen, slepen, scrollen, sneltoetsen met Ctrl, Alt en Shift, reeksen van maximaal 32 stappen en teksten van maximaal 2048 tekens. |
+| `neurolatch_window_snapshot` | Gebied, tekstherkenning, zoeken naar afbeeldingen, vergelijking met de vorige opname en wachttijden van maximaal 10 seconden. |
+
+### Voorbeeld: op een tekst wachten
+
+```json
+{"jsonrpc":"2.0","id":1,"method":"tools/call","params":{"name":"neurolatch_browser_wait_page","arguments":{"session_id":"<sessionId>","tab_id":"<tabId>","condition":"text_contains","text":"OK","timeout_ms":10000}}}
+```
+
+### Beperkingen
+
+- Sommige toepassingen negeren invoer op de achtergrond. Controleer altijd het resultaat.
+- Het aparte bureaublad is geen sandbox: programma's draaien onder uw gebruikersaccount.
+- Een programma dat als beheerder draait, kan de hele computer wijzigen. NeuroLatch kan het venster ervan niet bedienen.
+- Elk programma stopt wanneer de verbinding eindigt.
+- Een programma als beheerder starten is nog niet geprobeerd met echte beheerdersrechten.
+- De Windows-toets en menselijke verificaties worden geweigerd.

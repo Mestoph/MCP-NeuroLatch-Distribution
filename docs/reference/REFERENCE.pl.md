@@ -801,3 +801,50 @@ https://mcp.mestoph.net/docs/mcp-tools.php?lang=pl
 - **neurolatch_window_uia_value**
 
 </details>
+
+## Build 92
+
+Build 92 pozwala AI pełniej sterować aplikacjami: myszą, skrótami, tekstem Unicode, schowkiem oraz wyszukiwaniem przycisków i pól. Lokalnie rozpoznaje tekst i obrazy na ekranie. W przeglądarce odczytuje ramki, czeka na strony i może zachowywać wydzielone profile. W systemach Windows i Linux powiadomienie wymienia programy działające na osobnym pulpicie, a jego przycisk zatrzymuje je wszystkie.
+
+10 nowych narzędzi zwiększa ich liczbę do 248 narzędzi warunkowych. O ich dostępności decydują uprawnienia, system operacyjny i lokalna zgoda.
+
+### Nowe narzędzia
+
+| Narzędzie | Funkcja |
+| --- | --- |
+| `neurolatch_artifact_present` | Pokazuje opublikowany plik jako kartę z przyciskami dodania go do ChatGPT lub zapisania. Nic nie jest przesyłane przed naciśnięciem przycisku. |
+| `neurolatch_browser_accessibility_tree` | Opisuje stronę: role, nazwy i stany, do 500 elementów. Tekst wpisany w pola jest pomijany. |
+| `neurolatch_browser_frames` | Wyświetla ramki strony, także z innych witryn. Znanych ramek weryfikacji człowieka nie można używać. |
+| `neurolatch_browser_profiles` | Wyświetla lub usuwa profile zarezerwowane dla NeuroLatch. Usunięcie jest nieodwracalne. |
+| `neurolatch_browser_wait_page` | Czeka do 15 sekund na wczytanie strony, spokój w sieci albo pojawienie się adresu lub tekstu. `include_frames` uwzględnia też ramki z innych witryn. |
+| `neurolatch_image_ocr` | Rozpoznaje tekst na obrazie PNG, JPEG lub WebP z obszaru roboczego, do 16 megapikseli, i podaje położenie słów. W systemie Linux wymaga pakietu systemowego `tesseract-ocr`. |
+| `neurolatch_process_extend` | Daje działającemu programowi od 60 do 3600 dodatkowych sekund, łącznie najwyżej 12 godzin. |
+| `neurolatch_window_clipboard` | Wkleja lub kopiuje tekst. W Windows poprzednia zawartość jest przywracana. W systemie Linux prywatny ekran ma własny schowek. |
+| `neurolatch_window_uia_act` | Windows: wykonuje jedno działanie na jednej kontrolce. Pola haseł są odrzucane. |
+| `neurolatch_window_uia_find` | Windows: znajduje kontrolki według nazwy, typu lub stanu, wśród najwyżej 5000 elementów. |
+
+### Rozszerzone narzędzia
+
+| Narzędzie | Funkcja |
+| --- | --- |
+| `neurolatch_artifact_manage` | Opublikowane pliki są przechowywane do usunięcia, najwyżej 200 plików i 1 GiB. `retention_seconds` daje kopię tymczasową. |
+| `neurolatch_browser_start` | `profile` zachowuje pliki cookie i dane witryn w profilu zarezerwowanym dla NeuroLatch. |
+| `neurolatch_process_execute` | Z `isolated_desktop` pole `ownerNotice` informuje w systemie Linux, czy powiadomienie jest widoczne. W Windows `elevated` prosi o uruchomienie jako administrator, co zatwierdzasz za każdym razem. |
+| `neurolatch_selected_window` | Windows: w wybranym oknie można używać myszy, klawiatury i schowka. |
+| `neurolatch_window_action` | Podwójne kliknięcie, kliknięcie prawym przyciskiem, najechanie, przeciąganie, przewijanie, skróty z Ctrl, Alt i Shift, sekwencje do 32 kroków i teksty do 2048 znaków. |
+| `neurolatch_window_snapshot` | Obszar, rozpoznawanie tekstu, wyszukiwanie obrazu, porównanie z poprzednim zrzutem i oczekiwanie do 10 sekund. |
+
+### Przykład: oczekiwanie na tekst
+
+```json
+{"jsonrpc":"2.0","id":1,"method":"tools/call","params":{"name":"neurolatch_browser_wait_page","arguments":{"session_id":"<sessionId>","tab_id":"<tabId>","condition":"text_contains","text":"OK","timeout_ms":10000}}}
+```
+
+### Ograniczenia
+
+- Niektóre aplikacje ignorują działania w tle. Zawsze sprawdzaj wynik.
+- Osobny pulpit nie jest piaskownicą: programy działają na Twoim koncie użytkownika.
+- Program uruchomiony jako administrator może zmienić cały komputer. NeuroLatch nie może używać jego okna.
+- Wszystkie programy zatrzymują się po zakończeniu połączenia.
+- Uruchamianie programu jako administrator nie zostało jeszcze wypróbowane z prawdziwymi uprawnieniami administratora.
+- Klawisz Windows i weryfikacje człowieka są odrzucane.

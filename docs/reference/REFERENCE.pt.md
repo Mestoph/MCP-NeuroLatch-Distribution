@@ -801,3 +801,50 @@ https://mcp.mestoph.net/docs/mcp-tools.php?lang=pt
 - **neurolatch_window_uia_value**
 
 </details>
+
+## Build 92
+
+O Build 92 permite à IA controlar as aplicações de forma mais completa: rato, atalhos, texto Unicode, área de transferência e procura de botões e campos. Reconhece localmente o texto e as imagens no ecrã. No navegador, lê as molduras, espera pelas páginas e pode conservar perfis reservados. No Windows e no Linux, um aviso indica os programas em execução no ambiente de trabalho separado, e o seu botão para-os todos.
+
+10 ferramentas novas elevam o total para 248 ferramentas condicionais. As permissões, o sistema operativo e o consentimento local determinam quais estão disponíveis.
+
+### Ferramentas novas
+
+| Ferramenta | Função |
+| --- | --- |
+| `neurolatch_artifact_present` | Mostra um ficheiro publicado num cartão, com botões para o adicionar ao ChatGPT ou o guardar. Nada é transferido antes de premir um botão. |
+| `neurolatch_browser_accessibility_tree` | Descreve a página: funções, nomes e estados, até 500 elementos. O texto escrito nos campos é omitido. |
+| `neurolatch_browser_frames` | Lista as molduras de uma página, incluindo as de outros sites. As molduras conhecidas de verificação humana não podem ser usadas. |
+| `neurolatch_browser_profiles` | Lista ou elimina os perfis reservados ao NeuroLatch. A eliminação é definitiva. |
+| `neurolatch_browser_wait_page` | Espera até 15 segundos que a página carregue, que a rede fique calma ou que surja um endereço ou um texto. `include_frames` também acompanha as molduras de outros sites. |
+| `neurolatch_image_ocr` | Reconhece o texto de uma imagem PNG, JPEG ou WebP da área de trabalho autorizada, até 16 megapíxeis, e indica a posição das palavras. No Linux, requer o pacote de sistema `tesseract-ocr`. |
+| `neurolatch_process_extend` | Concede mais 60 a 3600 segundos a um programa em execução, até 12 horas no total. |
+| `neurolatch_window_clipboard` | Cola ou copia texto. No Windows, o conteúdo anterior é reposto. No Linux, o ecrã privado tem a sua própria área de transferência. |
+| `neurolatch_window_uia_act` | Windows: executa uma ação num único controlo. Os campos de palavra-passe são recusados. |
+| `neurolatch_window_uia_find` | Windows: encontra controlos por nome, tipo ou estado, entre 5000 elementos no máximo. |
+
+### Ferramentas alargadas
+
+| Ferramenta | Função |
+| --- | --- |
+| `neurolatch_artifact_manage` | Os ficheiros publicados são conservados até serem eliminados, 200 ficheiros e 1 GiB no máximo. `retention_seconds` dá uma cópia temporária. |
+| `neurolatch_browser_start` | `profile` conserva os cookies e os dados dos sites num perfil reservado ao NeuroLatch. |
+| `neurolatch_process_execute` | Com `isolated_desktop`, `ownerNotice` indica no Linux se o aviso é mostrado. No Windows, `elevated` pede para executar como administrador, o que aceita de cada vez. |
+| `neurolatch_selected_window` | Windows: o rato, o teclado e a área de transferência podem ser usados na janela escolhida. |
+| `neurolatch_window_action` | Duplo clique, clique direito, passagem do ponteiro, arrastar, deslocar, atalhos com Ctrl, Alt e Shift, sequências de 32 passos e textos de 2048 caracteres no máximo. |
+| `neurolatch_window_snapshot` | Região, reconhecimento de texto, procura de imagens, comparação com a captura anterior e esperas de 10 segundos no máximo. |
+
+### Exemplo: esperar por um texto
+
+```json
+{"jsonrpc":"2.0","id":1,"method":"tools/call","params":{"name":"neurolatch_browser_wait_page","arguments":{"session_id":"<sessionId>","tab_id":"<tabId>","condition":"text_contains","text":"OK","timeout_ms":10000}}}
+```
+
+### Limites
+
+- Algumas aplicações ignoram as ações em segundo plano. Verifique sempre o resultado.
+- O ambiente de trabalho separado não é uma sandbox: os programas são executados com a sua conta de utilizador.
+- Um programa executado como administrador pode alterar todo o computador. O NeuroLatch não pode usar a janela dele.
+- Todos os programas param quando a ligação termina.
+- O arranque de um programa como administrador ainda não foi experimentado com direitos de administrador reais.
+- A tecla Windows e as verificações humanas são recusadas.

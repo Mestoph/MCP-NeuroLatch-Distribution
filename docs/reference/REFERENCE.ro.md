@@ -801,3 +801,50 @@ https://mcp.mestoph.net/docs/mcp-tools.php?lang=ro
 - **neurolatch_window_uia_value**
 
 </details>
+
+## Build 92
+
+Build 92 permite IA să controleze mai complet aplicațiile: mouse, scurtături, text Unicode, clipboard și căutarea butoanelor și a câmpurilor. Recunoaște local textul și imaginile de pe ecran. În browser, citește cadrele, așteaptă paginile și poate păstra profiluri rezervate. În Windows și Linux, un aviz numește programele care rulează pe desktopul separat, iar butonul său le oprește pe toate.
+
+10 instrumente noi ridică totalul la 248 de instrumente condiționale. Permisiunile, sistemul de operare și acordul local stabilesc care sunt disponibile.
+
+### Instrumente noi
+
+| Instrument | Funcție |
+| --- | --- |
+| `neurolatch_artifact_present` | Arată un fișier publicat sub formă de card, cu butoane pentru a-l adăuga în ChatGPT sau a-l salva. Nimic nu este transferat înainte de apăsarea unui buton. |
+| `neurolatch_browser_accessibility_tree` | Descrie pagina: roluri, nume și stări, până la 500 de elemente. Textul introdus în câmpuri este omis. |
+| `neurolatch_browser_frames` | Listează cadrele unei pagini, inclusiv pe cele ale altor site-uri. Cadrele cunoscute de verificare umană nu pot fi folosite. |
+| `neurolatch_browser_profiles` | Listează sau șterge profilurile rezervate pentru NeuroLatch. Ștergerea este definitivă. |
+| `neurolatch_browser_wait_page` | Așteaptă până la 15 secunde ca pagina să se încarce, rețeaua să fie liniștită sau să apară o adresă ori un text. `include_frames` urmărește și cadrele altor site-uri. |
+| `neurolatch_image_ocr` | Recunoaște textul dintr-o imagine PNG, JPEG sau WebP din spațiul de lucru, de până la 16 megapixeli, și indică poziția cuvintelor. În Linux necesită pachetul de sistem `tesseract-ocr`. |
+| `neurolatch_process_extend` | Acordă unui program în execuție între 60 și 3600 de secunde în plus, în limita a 12 ore în total. |
+| `neurolatch_window_clipboard` | Lipește sau copiază text. În Windows, conținutul anterior este restaurat. În Linux, ecranul privat are propriul clipboard. |
+| `neurolatch_window_uia_act` | Windows: efectuează o acțiune asupra unui singur control. Câmpurile de parolă sunt refuzate. |
+| `neurolatch_window_uia_find` | Windows: găsește controale după nume, tip sau stare, între cel mult 5000 de elemente. |
+
+### Instrumente extinse
+
+| Instrument | Funcție |
+| --- | --- |
+| `neurolatch_artifact_manage` | Fișierele publicate sunt păstrate până la ștergere, cel mult 200 de fișiere și 1 GiB. `retention_seconds` oferă o copie temporară. |
+| `neurolatch_browser_start` | `profile` păstrează cookie-urile și datele site-urilor într-un profil rezervat pentru NeuroLatch. |
+| `neurolatch_process_execute` | Cu `isolated_desktop`, `ownerNotice` indică în Linux dacă avizul este afișat. În Windows, `elevated` cere pornirea ca administrator, pe care o acceptați de fiecare dată. |
+| `neurolatch_selected_window` | Windows: mouse-ul, tastatura și clipboardul pot fi folosite în fereastra aleasă. |
+| `neurolatch_window_action` | Dublu clic, clic dreapta, trecerea cu mouse-ul, glisare, derulare, scurtături cu Ctrl, Alt și Shift, secvențe de cel mult 32 de pași și texte de cel mult 2048 de caractere. |
+| `neurolatch_window_snapshot` | Regiune, recunoașterea textului, căutarea imaginilor, compararea cu captura anterioară și așteptări de cel mult 10 secunde. |
+
+### Exemplu: așteptarea unui text
+
+```json
+{"jsonrpc":"2.0","id":1,"method":"tools/call","params":{"name":"neurolatch_browser_wait_page","arguments":{"session_id":"<sessionId>","tab_id":"<tabId>","condition":"text_contains","text":"OK","timeout_ms":10000}}}
+```
+
+### Limite
+
+- Unele aplicații ignoră acțiunile în fundal. Verificați întotdeauna rezultatul.
+- Desktopul separat nu este un sandbox: programele rulează cu contul dumneavoastră de utilizator.
+- Un program pornit ca administrator poate modifica întregul computer. NeuroLatch nu îi poate folosi fereastra.
+- Toate programele se opresc la încheierea conexiunii.
+- Pornirea unui program ca administrator nu a fost încă încercată cu drepturi reale de administrator.
+- Tasta Windows și verificările umane sunt refuzate.
