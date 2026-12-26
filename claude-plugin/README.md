@@ -22,7 +22,7 @@ You need Windows x64, and Claude Code or a Cowork session that runs on your comp
 ## What it runs and what it sends
 
 - **Launcher:** `start-neurolatch.cmd`, in this plugin. It checks that NeuroLatch is installed and starts it. It downloads nothing, installs nothing and changes no file.
-- **Program started:** `%LOCALAPPDATA%\Programs\MCP-NeuroLatch-x64\mcp-neurolatch.exe`, with your NeuroLatch settings file `%LOCALAPPDATA%\MCP-NeuroLatch\settings.json`. The option `--files-only` keeps this run limited to files in your chosen folder. The plugin sets `NEUROLATCH_ENABLE_FILES=1`, which opens the folder you chose. Without a chosen folder, only two diagnostic tools are available.
+- **Program started:** `%LOCALAPPDATA%\Programs\MCP-NeuroLatch-x64\mcp-neurolatch.exe`, with your NeuroLatch settings file `%LOCALAPPDATA%\MCP-NeuroLatch\settings.json`. The option `--files-only` keeps this run limited to files in your chosen folder. The launcher sets `NEUROLATCH_ENABLE_FILES=1`, which opens the folder you chose. Without a chosen folder, only two diagnostic tools are available.
 - **Data sent:** what Claude reads through a tool, such as file names and contents, becomes part of your conversation and is handled by Anthropic under its own terms. The plugin sends nothing to the publisher of NeuroLatch and contains no telemetry.
 - **Data stored:** the files you ask Claude to create or change stay in your folder. An unfinished file transfer can leave temporary data there. Activity logs and usage counters are off by default and stay on your PC.
 

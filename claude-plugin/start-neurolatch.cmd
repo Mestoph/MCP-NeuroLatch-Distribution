@@ -16,6 +16,9 @@ rem Engine missing: message on stderr, because stdout is reserved for MCP
 if not exist "%ENGINE%" echo NeuroLatch is not installed in its default location. Get it from https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases 1>&2
 if not exist "%ENGINE%" exit /b 3
 
+rem Ouvre les outils de fichiers / Enables the file tools
+set "NEUROLATCH_ENABLE_FILES=1"
+
 rem Reglages choisis dans l'application ; --files-only limite ce lancement aux
 rem fichiers du dossier choisi, quel que soit le profil (Build 97 ou plus)
 rem Settings chosen in the application; --files-only limits this run to files
