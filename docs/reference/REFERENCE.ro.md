@@ -902,3 +902,19 @@ Build 96 reunește tot ce s-a făcut de la Build 92. În Windows, IA poate folos
 - Unele aplicații de IA nu pot afișa imaginile primite.
 - Arhivele 7z și RAR necesită 7-Zip, instalat separat.
 - Desktopul separat nu este un sandbox: programele folosesc contul dumneavoastră.
+
+## Build 97
+
+Build 97 adaugă o conexiune locală limitată la fișiere. Un client MCP de pe computer are acces numai la folderul ales de dvs., chiar și cu un profil complet deblocat. Cu un profil doar pentru citire, citește fără să modifice nimic. Această conexiune nu poate porni programe și nu vă poate vedea ecranul, iar setările nu se schimbă. Pornește cu opțiunea --files-only. După o înregistrare, IA primește și calea Windows completă a videoclipului.
+
+Totalul rămâne de 283 de instrumente condiționale. Conexiunea limitată la fișiere oferă cel mult 122.
+
+### Conexiune limitată la fișiere
+
+În configurația clientului MCP, setați variabila NEUROLATCH_ENABLE_FILES la 1 și folosiți această comandă, cu calea absolută a setărilor:
+
+```text
+mcp-neurolatch.exe --stdio --config "C:\...\settings.json" --files-only
+```
+
+Nicio altă opțiune nu este acceptată împreună cu ea. Dacă schimbați profilul sau folderul, reporniți clientul.

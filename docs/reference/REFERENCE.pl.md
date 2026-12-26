@@ -902,3 +902,19 @@ Build 96 łączy wszystko, co powstało od Build 92. W systemie Windows AI może
 - Niektóre aplikacje AI nie potrafią wyświetlić otrzymanych obrazów.
 - Archiwa 7z i RAR wymagają osobno zainstalowanego 7-Zip.
 - Osobny pulpit nie jest piaskownicą: programy działają na Twoim koncie.
+
+## Build 97
+
+Build 97 dodaje połączenie lokalne ograniczone do plików. Klient MCP na komputerze ma dostęp tylko do wybranego przez Ciebie folderu, nawet przy w pełni odblokowanym profilu. Z profilem tylko do odczytu czyta, niczego nie zmieniając. To połączenie nie może uruchamiać programów ani widzieć ekranu, a ustawienia się nie zmieniają. Uruchamia się je opcją --files-only. Po nagraniu AI otrzymuje także pełną ścieżkę Windows do wideo.
+
+Łącznie nadal jest 283 narzędzi warunkowych. Połączenie ograniczone do plików oferuje ich najwyżej 122.
+
+### Połączenie ograniczone do plików
+
+W konfiguracji klienta MCP ustaw zmienną NEUROLATCH_ENABLE_FILES na 1 i użyj tego polecenia z bezwzględną ścieżką do ustawień:
+
+```text
+mcp-neurolatch.exe --stdio --config "C:\...\settings.json" --files-only
+```
+
+Żadna inna opcja nie jest z nią przyjmowana. Po zmianie profilu lub folderu uruchom klienta ponownie.

@@ -902,3 +902,19 @@ Build 96 bundelt alles wat sinds Build 92 is gedaan. Onder Windows kan de AI nu 
 - Sommige AI-toepassingen kunnen ontvangen afbeeldingen niet tonen.
 - Voor 7z- en RAR-archieven is het apart geïnstalleerde 7-Zip nodig.
 - Het aparte bureaublad is geen sandbox: programma's draaien met uw gebruikersaccount.
+
+## Build 97
+
+Build 97 voegt een lokale verbinding toe die tot bestanden beperkt is. Een MCP-client op uw computer heeft alleen toegang tot de map die u hebt gekozen, zelfs met een volledig ontgrendeld profiel. Met een alleen-lezenprofiel leest hij zonder iets te wijzigen. Deze verbinding kan geen programma's starten en uw scherm niet zien, en uw instellingen veranderen niet. Ze start met de optie --files-only. Na een opname ontvangt de AI ook het volledige Windows-pad van de video.
+
+Het totaal blijft 283 voorwaardelijke tools. De tot bestanden beperkte verbinding biedt er hoogstens 122.
+
+### Tot bestanden beperkte verbinding
+
+Stel in de configuratie van uw MCP-client de variabele NEUROLATCH_ENABLE_FILES in op 1 en gebruik deze opdracht, met het absolute pad van uw instellingen:
+
+```text
+mcp-neurolatch.exe --stdio --config "C:\...\settings.json" --files-only
+```
+
+Geen enkele andere optie wordt ermee aanvaard. Herstart de client als u het profiel of de map wijzigt.

@@ -902,3 +902,19 @@ Build 96 brings together everything done since Build 92. On Windows, the AI can 
 - Some AI applications cannot display the images they receive.
 - 7z and RAR archives require 7-Zip, installed separately.
 - The separate desktop is not a sandbox: programs run with your user account.
+
+## Build 97
+
+Build 97 adds a local connection limited to files. An MCP client on your computer can only reach the folder you chose, even with the "Full unlocked" profile. With the "Read only" profile, it reads without changing anything. This connection cannot start programs or see your screen, and your settings do not change. It starts with the --files-only option. After a recording, the AI also receives the complete Windows path of the video.
+
+The total remains 283 conditional tools. The connection limited to files offers at most 122 of them.
+
+### Connection limited to files
+
+In your MCP client's configuration, set the NEUROLATCH_ENABLE_FILES variable to 1 and use this command, with the absolute path of your settings:
+
+```text
+mcp-neurolatch.exe --stdio --config "C:\...\settings.json" --files-only
+```
+
+No other option is accepted with it. If you change the profile or the folder, restart the client.

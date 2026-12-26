@@ -8,11 +8,11 @@
 
 Un gateway MCP local în Rust, pentru conectarea asistenților IA la un spațiu de lucru controlat.
 
-**v1.0.15 · Build 96** &nbsp; | &nbsp; Rust · MCP · Local-first
+**v1.0.16 · Build 97** &nbsp; | &nbsp; Rust · MCP · Local-first
 
-[![Release](https://img.shields.io/badge/Build-96-9d2434?style=for-the-badge)](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/tag/v1.0.15-build.96)
-[![Windows x64](https://img.shields.io/badge/Windows-x64-454b55?style=for-the-badge)](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/tag/v1.0.15-build.96)
-[![SHA--256](https://img.shields.io/badge/SHA--256-verified-2b7351?style=for-the-badge)](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/tag/v1.0.15-build.96)
+[![Release](https://img.shields.io/badge/Build-97-9d2434?style=for-the-badge)](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/tag/v1.0.16-build.97)
+[![Windows x64](https://img.shields.io/badge/Windows-x64-454b55?style=for-the-badge)](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/tag/v1.0.16-build.97)
+[![SHA--256](https://img.shields.io/badge/SHA--256-verified-2b7351?style=for-the-badge)](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/tag/v1.0.16-build.97)
 
 [**Site oficial**](https://mcp.mestoph.net/?lang=ro) &nbsp; · &nbsp; [Documentație](https://mcp.mestoph.net/docs/?lang=ro) &nbsp; · &nbsp; [Comenzi și instrumente MCP](https://mcp.mestoph.net/docs/mcp-tools.php?lang=ro) &nbsp; · &nbsp; [Foaie de parcurs](https://mcp.mestoph.net/docs/roadmap.php?lang=ro) &nbsp; · &nbsp; [Manager de instrumente](https://mcp.mestoph.net/docs/tools-manager.php?lang=ro) &nbsp; · &nbsp; [Istoric](https://mcp.mestoph.net/docs/changelog.php?lang=ro) &nbsp; · &nbsp; [Harta site-ului](https://mcp.mestoph.net/sitemap.php?lang=ro)
 
@@ -20,7 +20,7 @@ Un gateway MCP local în Rust, pentru conectarea asistenților IA la un spațiu 
 
 **Distribuție oficială de binare**
 
-[**⬇ Descarcă pentru Windows x64**](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.15-build.96/MCP-NeuroLatch-1.0.15%2Bbuild.96-windows-x64-portable.zip) &nbsp; · &nbsp; [Note de versiune și sume de control](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/tag/v1.0.15-build.96)
+[**⬇ Descarcă pentru Windows x64**](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.16-build.97/MCP-NeuroLatch-1.0.16%2Bbuild.97-windows-x64-portable.zip) &nbsp; · &nbsp; [Note de versiune și sume de control](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/tag/v1.0.16-build.97)
 
 <a href="https://ko-fi.com/mestoph"><img src="assets/kofi-ro.png" width="220" alt="Ko-fi - Susține MCP-NeuroLatch"></a>
 
@@ -36,13 +36,21 @@ MCP-NeuroLatch este un proiect personal independent, dezvoltat cu pasiune în ti
 
 <!-- project-status:start -->
 
+## Build 97
+
+Build 97 adaugă o conexiune locală limitată la fișiere. Un client MCP de pe computer are acces numai la folderul ales de dvs., chiar și cu un profil complet deblocat. Cu un profil doar pentru citire, citește fără să modifice nimic. Această conexiune nu poate porni programe și nu vă poate vedea ecranul, iar setările nu se schimbă. Pornește cu opțiunea --files-only. După o înregistrare, IA primește și calea Windows completă a videoclipului.
+
+Totalul rămâne de 283 de instrumente condiționale. Conexiunea limitată la fișiere oferă cel mult 122.
+
+Această conexiune a fost încercată cu succes în aplicația Claude pe Windows, la citire și scriere. Accesul la toate instrumentele nu a fost încă încercat acolo. Din ChatGPT, o înregistrare a ecranului și a microfonului a reușit cu Build 96. Pachetele Build 97 pentru Windows x64 și Linux x64 au fost rulate și testate. Pachetele Linux ARM au fost rulate în emulare, iar Windows ARM64 a fost compilat, dar nu rulat. Ciclul complet al programelor de instalare, camera și arhivele RAR nu au fost testate.
+
 ## Build 96
 
 Build 96 reunește tot ce s-a făcut de la Build 92. În Windows, IA poate folosi acum ecranul, mouse-ul și tastatura computerului, poate înregistra un videoclip, poate gestiona serviciile și registrul și poate porni programe lungi care continuă după deconectare. Pentru aceste acțiuni sensibile apare o întrebare pe ecran: acceptați o dată, întotdeauna sau refuzați. Puteți retrage acest acord în NeuroLatch. În Windows și Linux, IA citește și creează fișiere PDF, Word, Excel și PowerPoint, extrage arhive întregi, accesează site-uri publice și face schimb de date cu depozite Git la distanță. Jurnalele arată ce a făcut fiecare acțiune, cu o vedere detaliată. Clienții MCP instalați pe computer, precum Claude Desktop sau Claude Code, pot folosi aceleași instrumente după acordul dumneavoastră.
 
 35 de instrumente noi ridică totalul la 283 de instrumente condiționale. Permisiunile, sistemul de operare și acordul local stabilesc care sunt disponibile.
 
-NeuroLatch funcționează cu ChatGPT prin tunelul OpenAI. Conexiunea, întrebarea de acord, pornirea unui program ca administrator și o randare Blender au fost încercate cu succes din ChatGPT cu Build-urile de test 94 și 95, încă nu cu Build 96. Pachetele pentru Windows x64 și Linux x64 au fost rulate și testate. Pachetele pentru Linux ARM au fost rulate în emulare, iar Windows ARM64 a fost compilat, dar nu rulat. Ciclul complet al programelor de instalare, camera și arhivele RAR nu au fost testate. Claude Desktop și Claude Code nu au fost încă încercate cu aplicațiile reale.
+NeuroLatch funcționează cu ChatGPT prin tunelul OpenAI. Conexiunea, întrebarea de acord, pornirea unui program ca administrator și o randare Blender au fost încercate cu succes din ChatGPT cu Build-urile de test 94 și 95. Pachetele pentru Windows x64 și Linux x64 au fost rulate și testate. Pachetele pentru Linux ARM au fost rulate în emulare, iar Windows ARM64 a fost compilat, dar nu rulat. Ciclul complet al programelor de instalare, camera și arhivele RAR nu au fost testate.
 
 ## Build 92
 
@@ -108,9 +116,9 @@ Istoric: disponibilitatea build-urilor anterioare descrie starea lor de atunci, 
 
 <!-- project-status:end -->
 
-Windows x64: [EXE](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.15-build.96/MCP-NeuroLatch-1.0.15%2Bbuild.96-windows-x64-setup.exe) · [MSI](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.15-build.96/MCP-NeuroLatch-1.0.15%2Bbuild.96-windows-x64.msi) · [SHA-256](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.15-build.96/SHA256SUMS-WINDOWS-INSTALLERS.txt) · [Surse și licență WiX (MS-RL)](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.15-build.96/MCP-NeuroLatch-1.0.15%2Bbuild.96-windows-x64-wix-source-companion.zip)
+Windows x64: [EXE](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.16-build.97/MCP-NeuroLatch-1.0.16%2Bbuild.97-windows-x64-setup.exe) · [MSI](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.16-build.97/MCP-NeuroLatch-1.0.16%2Bbuild.97-windows-x64.msi) · [SHA-256](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.16-build.97/SHA256SUMS-WINDOWS-INSTALLERS.txt) · [Surse și licență WiX (MS-RL)](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.16-build.97/MCP-NeuroLatch-1.0.16%2Bbuild.97-windows-x64-wix-source-companion.zip)
 
-[MCP-NeuroLatch-1.0.15+build.96-third-party-notices.zip](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.15-build.96/MCP-NeuroLatch-1.0.15%2Bbuild.96-third-party-notices.zip) ? [SHA256SUMS.txt](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.15-build.96/SHA256SUMS.txt) ? [version.json](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.15-build.96/version.json)
+[MCP-NeuroLatch-1.0.16+build.97-third-party-notices.zip](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.16-build.97/MCP-NeuroLatch-1.0.16%2Bbuild.97-third-party-notices.zip) ? [SHA256SUMS.txt](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.16-build.97/SHA256SUMS.txt) ? [version.json](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.16-build.97/version.json)
 
 <!-- linux-build75:start -->
 
@@ -120,11 +128,11 @@ Verificați SHA-256. RPM: glibc minimum 2.39. pachete nesemnate. Desktop portabi
 
 | Architecture | Motor | Desktop |
 | --- | --- | --- |
-| x64 (amd64) | [DEB](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.15-build.96/MCP-NeuroLatch-1.0.15%2Bbuild.96-linux-amd64-engine.deb) · [RPM](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.15-build.96/MCP-NeuroLatch-1.0.15%2Bbuild.96-linux-x86_64-engine.rpm) · [TAR.GZ](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.15-build.96/MCP-NeuroLatch-1.0.15%2Bbuild.96-linux-amd64-engine-portable.tar.gz) | [DEB](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.15-build.96/MCP-NeuroLatch-1.0.15%2Bbuild.96-linux-amd64-desktop.deb) · [RPM](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.15-build.96/MCP-NeuroLatch-1.0.15%2Bbuild.96-linux-x86_64-desktop.rpm) · [TAR.GZ](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.15-build.96/MCP-NeuroLatch-1.0.15%2Bbuild.96-linux-amd64-desktop-portable.tar.gz) |
-| ARM64 (aarch64) | [DEB](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.15-build.96/MCP-NeuroLatch-1.0.15%2Bbuild.96-linux-arm64-engine.deb) · [RPM](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.15-build.96/MCP-NeuroLatch-1.0.15%2Bbuild.96-linux-aarch64-engine.rpm) · [TAR.GZ](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.15-build.96/MCP-NeuroLatch-1.0.15%2Bbuild.96-linux-arm64-engine-portable.tar.gz) | [DEB](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.15-build.96/MCP-NeuroLatch-1.0.15%2Bbuild.96-linux-arm64-desktop.deb) · [RPM](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.15-build.96/MCP-NeuroLatch-1.0.15%2Bbuild.96-linux-aarch64-desktop.rpm) · [TAR.GZ](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.15-build.96/MCP-NeuroLatch-1.0.15%2Bbuild.96-linux-arm64-desktop-portable.tar.gz) |
-| Raspberry Pi ARMv7 (armhf) | [DEB](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.15-build.96/MCP-NeuroLatch-1.0.15%2Bbuild.96-linux-armhf-engine.deb) · [TAR.GZ](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.15-build.96/MCP-NeuroLatch-1.0.15%2Bbuild.96-linux-armhf-engine-portable.tar.gz) | — |
+| x64 (amd64) | [DEB](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.16-build.97/MCP-NeuroLatch-1.0.16%2Bbuild.97-linux-amd64-engine.deb) · [RPM](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.16-build.97/MCP-NeuroLatch-1.0.16%2Bbuild.97-linux-x86_64-engine.rpm) · [TAR.GZ](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.16-build.97/MCP-NeuroLatch-1.0.16%2Bbuild.97-linux-amd64-engine-portable.tar.gz) | [DEB](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.16-build.97/MCP-NeuroLatch-1.0.16%2Bbuild.97-linux-amd64-desktop.deb) · [RPM](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.16-build.97/MCP-NeuroLatch-1.0.16%2Bbuild.97-linux-x86_64-desktop.rpm) · [TAR.GZ](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.16-build.97/MCP-NeuroLatch-1.0.16%2Bbuild.97-linux-amd64-desktop-portable.tar.gz) |
+| ARM64 (aarch64) | [DEB](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.16-build.97/MCP-NeuroLatch-1.0.16%2Bbuild.97-linux-arm64-engine.deb) · [RPM](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.16-build.97/MCP-NeuroLatch-1.0.16%2Bbuild.97-linux-aarch64-engine.rpm) · [TAR.GZ](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.16-build.97/MCP-NeuroLatch-1.0.16%2Bbuild.97-linux-arm64-engine-portable.tar.gz) | [DEB](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.16-build.97/MCP-NeuroLatch-1.0.16%2Bbuild.97-linux-arm64-desktop.deb) · [RPM](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.16-build.97/MCP-NeuroLatch-1.0.16%2Bbuild.97-linux-aarch64-desktop.rpm) · [TAR.GZ](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.16-build.97/MCP-NeuroLatch-1.0.16%2Bbuild.97-linux-arm64-desktop-portable.tar.gz) |
+| Raspberry Pi ARMv7 (armhf) | [DEB](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.16-build.97/MCP-NeuroLatch-1.0.16%2Bbuild.97-linux-armhf-engine.deb) · [TAR.GZ](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.16-build.97/MCP-NeuroLatch-1.0.16%2Bbuild.97-linux-armhf-engine-portable.tar.gz) | — |
 
-[SHA-256 (Linux)](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.15-build.96/SHA256SUMS-LINUX.txt) · [JSON](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.15-build.96/linux-distributions.json)
+[SHA-256 (Linux)](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.16-build.97/SHA256SUMS-LINUX.txt) · [JSON](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.16-build.97/linux-distributions.json)
 
 <!-- linux-build75:end -->
 
@@ -205,15 +213,15 @@ Măsurat pe Windows x64, Build 77, fără instrumente dezactivate manual. HTTP l
 
 Windows ARM64 este disponibil în formatele ZIP, MSI și EXE pentru feedbackul utilizatorilor. Nu au fost efectuate teste de execuție nativă.
 
-Windows ARM64: [ZIP](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.15-build.96/MCP-NeuroLatch-1.0.15%2Bbuild.96-windows-arm64-portable.zip) · [EXE](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.15-build.96/MCP-NeuroLatch-1.0.15%2Bbuild.96-windows-arm64-setup.exe) · [Notices](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.15-build.96/MCP-NeuroLatch-1.0.15%2Bbuild.96-windows-arm64-third-party-notices.zip) · [WiX (MS-RL)](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.15-build.96/MCP-NeuroLatch-1.0.15%2Bbuild.96-windows-arm64-wix-source-companion.zip) · [MSI](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.15-build.96/MCP-NeuroLatch-1.0.15%2Bbuild.96-windows-arm64.msi) · [SHA-256](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.15-build.96/SHA256SUMS-WINDOWS-ARM64.txt)
+Windows ARM64: [ZIP](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.16-build.97/MCP-NeuroLatch-1.0.16%2Bbuild.97-windows-arm64-portable.zip) · [EXE](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.16-build.97/MCP-NeuroLatch-1.0.16%2Bbuild.97-windows-arm64-setup.exe) · [Notices](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.16-build.97/MCP-NeuroLatch-1.0.16%2Bbuild.97-windows-arm64-third-party-notices.zip) · [WiX (MS-RL)](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.16-build.97/MCP-NeuroLatch-1.0.16%2Bbuild.97-windows-arm64-wix-source-companion.zip) · [MSI](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.16-build.97/MCP-NeuroLatch-1.0.16%2Bbuild.97-windows-arm64.msi) · [SHA-256](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.16-build.97/SHA256SUMS-WINDOWS-ARM64.txt)
 
 
 MCP-NeuroLatch este un proiect independent. Compatibilitatea poate varia în funcție de hardware și sistemul de operare. Raportați problemele pe GitHub cu versiunea, sistemul și pașii de reproducere, fără date personale sau secrete. [Raportează o problemă](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/issues).
 
 ## Pornire rapidă
 
-1. [**Descarcă pentru Windows x64**](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.15-build.96/MCP-NeuroLatch-1.0.15%2Bbuild.96-windows-x64-portable.zip)
-2. [Note de versiune și sume de control](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/tag/v1.0.15-build.96)
+1. [**Descarcă pentru Windows x64**](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/download/v1.0.16-build.97/MCP-NeuroLatch-1.0.16%2Bbuild.97-windows-x64-portable.zip)
+2. [Note de versiune și sume de control](https://github.com/Mestoph/MCP-NeuroLatch-Distribution/releases/tag/v1.0.16-build.97)
 3. Descarcă ZIP-ul portabil, verifică SHA-256, extrage, pornește Start NeuroLatch.cmd și selectează un spațiu autorizat. Activează accesul la fișiere numai când este necesar.
 
 ```text

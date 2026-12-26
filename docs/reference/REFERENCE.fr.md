@@ -902,3 +902,19 @@ Le Build 96 réunit tout ce qui a été fait depuis le Build 92. Sous Windows, l
 - Certaines applications d'IA ne savent pas afficher les images qu'elles reçoivent.
 - Les archives 7z et RAR nécessitent 7-Zip, installé séparément.
 - Le bureau séparé n'est pas un bac à sable : les programmes utilisent votre compte.
+
+## Build 97
+
+Le Build 97 ajoute une connexion locale limitée aux fichiers. Un client MCP de votre ordinateur n'accède qu'au dossier que vous avez choisi, même avec le profil « Total déverrouillé ». Avec le profil « Lecture seule », il lit sans modifier. Cette connexion ne peut ni lancer de programmes ni voir votre écran, et vos réglages ne changent pas. Elle démarre avec l'option --files-only. Après un enregistrement, l'IA reçoit aussi le chemin Windows complet de la vidéo.
+
+Le total reste de 283 outils conditionnels. La connexion limitée aux fichiers en propose au plus 122.
+
+### Connexion limitée aux fichiers
+
+Dans la configuration de votre client MCP, définissez la variable NEUROLATCH_ENABLE_FILES à 1 et utilisez cette commande, avec le chemin absolu de vos réglages :
+
+```text
+mcp-neurolatch.exe --stdio --config "C:\...\settings.json" --files-only
+```
+
+Aucune autre option n'est acceptée avec elle. Si vous changez de profil ou de dossier, relancez le client.

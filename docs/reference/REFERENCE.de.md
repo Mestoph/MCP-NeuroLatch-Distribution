@@ -902,3 +902,19 @@ Build 96 fasst alles zusammen, was seit Build 92 entstanden ist. Unter Windows k
 - Manche KI-Anwendungen können empfangene Bilder nicht anzeigen.
 - 7z- und RAR-Archive erfordern das separat installierte 7-Zip.
 - Der getrennte Desktop ist keine Sandbox: Programme laufen mit Ihrem Benutzerkonto.
+
+## Build 97
+
+Build 97 ergänzt eine lokale Verbindung, die auf Dateien beschränkt ist. Ein MCP-Client auf Ihrem Computer erreicht nur den von Ihnen gewählten Ordner, selbst mit einem vollständig entsperrten Profil. Mit einem Nur-Lese-Profil liest er, ohne etwas zu ändern. Diese Verbindung kann weder Programme starten noch Ihren Bildschirm sehen, und Ihre Einstellungen bleiben unverändert. Sie startet mit der Option --files-only. Nach einer Aufnahme erhält die KI außerdem den vollständigen Windows-Pfad des Videos.
+
+Insgesamt bleiben es 283 bedingt verfügbare Werkzeuge. Die auf Dateien beschränkte Verbindung bietet höchstens 122 davon.
+
+### Auf Dateien beschränkte Verbindung
+
+Setzen Sie in der Konfiguration Ihres MCP-Clients die Variable NEUROLATCH_ENABLE_FILES auf 1 und verwenden Sie diesen Befehl mit dem absoluten Pfad Ihrer Einstellungen:
+
+```text
+mcp-neurolatch.exe --stdio --config "C:\...\settings.json" --files-only
+```
+
+Keine andere Option wird damit akzeptiert. Starten Sie den Client neu, wenn Sie das Profil oder den Ordner ändern.
