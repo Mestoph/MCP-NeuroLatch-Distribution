@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "neurolatch": {
+      "command": "${CLAUDE_PLUGIN_ROOT}/start-neurolatch.cmd",
+      "args": [],
+      "env": {
+        "NEUROLATCH_ENABLE_FILES": "1"
+      }
+    }
+  }
+}
