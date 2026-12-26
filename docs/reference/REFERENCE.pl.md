@@ -848,3 +848,57 @@ Build 92 pozwala AI pełniej sterować aplikacjami: myszą, skrótami, tekstem U
 - Wszystkie programy zatrzymują się po zakończeniu połączenia.
 - Uruchamianie programu jako administrator nie zostało jeszcze wypróbowane z prawdziwymi uprawnieniami administratora.
 - Klawisz Windows i weryfikacje człowieka są odrzucane.
+
+## Build 96
+
+Build 96 łączy wszystko, co powstało od Build 92. W systemie Windows AI może teraz używać ekranu, myszy i klawiatury komputera, nagrywać wideo, zarządzać usługami i rejestrem oraz uruchamiać długie programy, które działają po rozłączeniu. Przy tych wrażliwych działaniach na ekranie pojawia się pytanie: zgadzasz się raz, zawsze albo odmawiasz. Zgodę możesz cofnąć w NeuroLatch. W systemach Windows i Linux AI odczytuje i tworzy pliki PDF, Word, Excel i PowerPoint, wypakowuje całe archiwa, łączy się z publicznymi witrynami i wymienia dane ze zdalnymi repozytoriami Git. Dzienniki pokazują, co zrobiło każde działanie, wraz z widokiem szczegółów. Klienci MCP zainstalowani na komputerze, tacy jak Claude Desktop lub Claude Code, mogą po Twojej zgodzie używać tych samych narzędzi.
+
+35 nowych narzędzi zwiększa ich liczbę do 283 narzędzi warunkowych. O ich dostępności decydują uprawnienia, system operacyjny i lokalna zgoda.
+
+### Nowe narzędzia
+
+| Narzędzie | Funkcja |
+| --- | --- |
+| `neurolatch_archive_extract` | Wypakowuje całe archiwum: ZIP, TAR oraz 7z lub RAR, jeśli jest 7-Zip. |
+| `neurolatch_browser_drag` | Przeciąga element strony na inny. |
+| `neurolatch_browser_keys` | Wpisuje tekst i naciska klawisze na stronie. |
+| `neurolatch_browser_save_page` | Zapisuje całą stronę jako obraz PNG lub PDF. |
+| `neurolatch_computer_status` | Podaje stan dysków, pamięci, baterii i sieci. |
+| `neurolatch_copy_directory` | Kopiuje folder z całą zawartością. |
+| `neurolatch_document_create` | Tworzy plik PDF, Word, Excel lub PowerPoint. |
+| `neurolatch_document_read` | Odczytuje tekst pliku PDF, Word, Excel lub PowerPoint. |
+| `neurolatch_folder_wait` | Czeka na zmianę pliku w folderze. |
+| `neurolatch_git_clone` | Kopiuje zdalne repozytorium Git do nowego folderu. |
+| `neurolatch_git_fetch` | Pobiera nowości ze zdalnego repozytorium bez zmiany plików. |
+| `neurolatch_git_pull` | Pobiera nowości do bieżącej gałęzi bez scalania. |
+| `neurolatch_git_push` | Wysyła gałąź do zdalnego repozytorium. |
+| `neurolatch_git_switch` | Przełącza na inną gałąź. |
+| `neurolatch_http_request` | Łączy się z publiczną witryną przez HTTPS lub pobiera plik. |
+| `neurolatch_kept_program_list` | Windows: wyświetla programy działające po rozłączeniu. |
+| `neurolatch_kept_program_output` | Windows: odczytuje wyjście jednego z tych programów. |
+| `neurolatch_kept_program_start` | Windows: uruchamia za Twoją zgodą program działający po rozłączeniu. |
+| `neurolatch_kept_program_stop` | Windows: zatrzymuje jeden z tych programów. |
+| `neurolatch_move_directory` | Przenosi lub zmienia nazwę całego folderu. |
+| `neurolatch_move_to_trash` | Przenosi plik lub folder do kosza. |
+| `neurolatch_owner_message` | Windows: pokazuje wiadomość lub pytanie na Twoim ekranie. |
+| `neurolatch_program_list` | Wyświetla otwarte programy bez tytułów okien. |
+| `neurolatch_program_stop` | Zamyka otwarty program. |
+| `neurolatch_record_start` | Windows: nagrywa za Twoją zgodą ekran, kamerę lub dźwięk. |
+| `neurolatch_record_status` | Windows: podaje stan nagrania. |
+| `neurolatch_record_stop` | Windows: zatrzymuje nagranie i zachowuje je lub odrzuca. |
+| `neurolatch_registry_read` | Windows: odczytuje klucz rejestru. |
+| `neurolatch_registry_write` | Windows: zmienia za Twoją zgodą wartość rejestru. |
+| `neurolatch_screen_capture` | Windows: przechwytuje za Twoją zgodą Twój ekran. |
+| `neurolatch_screen_input` | Windows: używa za Twoją zgodą Twojej myszy i klawiatury. |
+| `neurolatch_screen_list` | Windows: wyświetla Twoje ekrany i ich rozmiar. |
+| `neurolatch_service_control` | Windows: uruchamia lub zatrzymuje za Twoją zgodą usługę. |
+| `neurolatch_sqlite_modify` | Windows: zmienia za Twoją zgodą bazę SQLite. |
+| `neurolatch_system_list` | Windows: wyświetla usługi lub zainstalowane programy. |
+
+### Ograniczenia
+
+- Ekran, mysz, klawiatura, nagrywanie, usługi, rejestr i programy działające po rozłączeniu są dostępne tylko w Windows.
+- Zgoda „zawsze” obowiązuje, dopóki nie cofniesz jej w NeuroLatch.
+- Niektóre aplikacje AI nie potrafią wyświetlić otrzymanych obrazów.
+- Archiwa 7z i RAR wymagają osobno zainstalowanego 7-Zip.
+- Osobny pulpit nie jest piaskownicą: programy działają na Twoim koncie.

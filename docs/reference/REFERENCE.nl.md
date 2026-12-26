@@ -848,3 +848,57 @@ Met Build 92 kan de AI toepassingen vollediger bedienen: muis, sneltoetsen, Unic
 - Elk programma stopt wanneer de verbinding eindigt.
 - Een programma als beheerder starten is nog niet geprobeerd met echte beheerdersrechten.
 - De Windows-toets en menselijke verificaties worden geweigerd.
+
+## Build 96
+
+Build 96 bundelt alles wat sinds Build 92 is gedaan. Onder Windows kan de AI nu het scherm, de muis en het toetsenbord van de computer gebruiken, een video opnemen, services en het register beheren en lange programma's starten die na het verbreken doorlopen. Voor deze gevoelige acties verschijnt een vraag op uw scherm: u aanvaardt één keer, altijd, of u weigert. U kunt die toestemming in NeuroLatch intrekken. Onder Windows en Linux leest en maakt de AI PDF-, Word-, Excel- en PowerPoint-bestanden, pakt hele archieven uit, roept openbare websites aan en wisselt uit met externe Git-repository's. De logboeken tonen wat elke actie heeft gedaan, met een detailweergave. MCP-clients op uw computer, zoals Claude Desktop of Claude Code, kunnen na uw toestemming dezelfde tools gebruiken.
+
+35 nieuwe tools brengen het totaal op 283 voorwaardelijke tools. Rechten, besturingssysteem en lokale toestemming bepalen welke beschikbaar zijn.
+
+### Nieuwe tools
+
+| Tool | Functie |
+| --- | --- |
+| `neurolatch_archive_extract` | Pakt een heel archief uit: ZIP, TAR, en 7z of RAR als 7-Zip is geïnstalleerd. |
+| `neurolatch_browser_drag` | Sleept een element van de pagina naar een ander. |
+| `neurolatch_browser_keys` | Typt tekst en toetsen in de pagina. |
+| `neurolatch_browser_save_page` | Slaat de hele pagina op als PNG-afbeelding of PDF. |
+| `neurolatch_computer_status` | Geeft de status van schijven, geheugen, batterij en netwerk. |
+| `neurolatch_copy_directory` | Kopieert een map met de volledige inhoud. |
+| `neurolatch_document_create` | Maakt een PDF-, Word-, Excel- of PowerPoint-bestand. |
+| `neurolatch_document_read` | Leest de tekst van een PDF-, Word-, Excel- of PowerPoint-bestand. |
+| `neurolatch_folder_wait` | Wacht tot een bestand in een map verandert. |
+| `neurolatch_git_clone` | Kopieert een externe Git-repository naar een nieuwe map. |
+| `neurolatch_git_fetch` | Haalt nieuwigheden van een remote op zonder bestanden te wijzigen. |
+| `neurolatch_git_pull` | Haalt nieuwigheden binnen in de huidige branch, zonder merge. |
+| `neurolatch_git_push` | Stuurt een branch naar de externe repository. |
+| `neurolatch_git_switch` | Schakelt over naar een andere branch. |
+| `neurolatch_http_request` | Roept een openbare site aan via HTTPS of downloadt een bestand. |
+| `neurolatch_kept_program_list` | Windows: toont programma's die na het verbreken doorlopen. |
+| `neurolatch_kept_program_output` | Windows: leest de uitvoer van zo'n programma. |
+| `neurolatch_kept_program_start` | Windows: start met uw toestemming een programma dat na het verbreken doorloopt. |
+| `neurolatch_kept_program_stop` | Windows: stopt zo'n programma. |
+| `neurolatch_move_directory` | Verplaatst of hernoemt een hele map. |
+| `neurolatch_move_to_trash` | Verplaatst een bestand of map naar de prullenbak. |
+| `neurolatch_owner_message` | Windows: toont een bericht of vraag op uw scherm. |
+| `neurolatch_program_list` | Toont de geopende programma's, zonder venstertitels. |
+| `neurolatch_program_stop` | Sluit een geopend programma. |
+| `neurolatch_record_start` | Windows: neemt met uw toestemming scherm, camera of geluid op. |
+| `neurolatch_record_status` | Windows: geeft de status van de opname. |
+| `neurolatch_record_stop` | Windows: stopt de opname en bewaart of verwijdert ze. |
+| `neurolatch_registry_read` | Windows: leest een registersleutel. |
+| `neurolatch_registry_write` | Windows: wijzigt met uw toestemming een registerwaarde. |
+| `neurolatch_screen_capture` | Windows: legt met uw toestemming uw scherm vast. |
+| `neurolatch_screen_input` | Windows: gebruikt met uw toestemming uw muis en toetsenbord. |
+| `neurolatch_screen_list` | Windows: toont uw schermen en hun grootte. |
+| `neurolatch_service_control` | Windows: start of stopt met uw toestemming een service. |
+| `neurolatch_sqlite_modify` | Windows: wijzigt met uw toestemming een SQLite-database. |
+| `neurolatch_system_list` | Windows: toont services of geïnstalleerde software. |
+
+### Beperkingen
+
+- Scherm, muis, toetsenbord, opname, services, register en doorlopende programma's bestaan alleen onder Windows.
+- Een toestemming "altijd" blijft geldig tot u ze in NeuroLatch intrekt.
+- Sommige AI-toepassingen kunnen ontvangen afbeeldingen niet tonen.
+- Voor 7z- en RAR-archieven is het apart geïnstalleerde 7-Zip nodig.
+- Het aparte bureaublad is geen sandbox: programma's draaien met uw gebruikersaccount.

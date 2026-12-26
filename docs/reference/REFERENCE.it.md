@@ -801,3 +801,57 @@ La Build 92 consente all'IA di controllare le applicazioni in modo più completo
 - Tutti i programmi si arrestano al termine della connessione.
 - L'avvio di un programma come amministratore non è ancora stato provato con veri diritti di amministratore.
 - Il tasto Windows e le verifiche umane vengono rifiutati.
+
+## Build 96
+
+La Build 96 riunisce tutto ciò che è stato fatto dalla Build 92. In Windows l'IA può ora usare lo schermo, il mouse e la tastiera del computer, registrare un video, gestire i servizi e il registro e avviare programmi lunghi che proseguono dopo la disconnessione. Per queste azioni sensibili compare una domanda sullo schermo: si accetta una volta, sempre, oppure si rifiuta. Il consenso si può ritirare in NeuroLatch. In Windows e Linux l'IA legge e crea file PDF, Word, Excel e PowerPoint, estrae interi archivi, interroga siti pubblici e scambia dati con repository Git remoti. I registri mostrano che cosa ha fatto ogni azione, con una vista dettagliata. I client MCP installati sul computer, come Claude Desktop o Claude Code, possono usare gli stessi strumenti dopo il consenso.
+
+35 nuovi strumenti portano il totale a 283 strumenti condizionali. Permessi, sistema operativo e consenso locale determinano quali sono disponibili.
+
+### Nuovi strumenti
+
+| Strumento | Funzione |
+| --- | --- |
+| `neurolatch_archive_extract` | Estrae un intero archivio: ZIP, TAR, e 7z o RAR se 7-Zip è installato. |
+| `neurolatch_browser_drag` | Trascina un elemento della pagina su un altro. |
+| `neurolatch_browser_keys` | Digita testo e tasti nella pagina. |
+| `neurolatch_browser_save_page` | Salva l'intera pagina come immagine PNG o PDF. |
+| `neurolatch_computer_status` | Indica lo stato di dischi, memoria, batteria e rete. |
+| `neurolatch_copy_directory` | Copia una cartella e tutto il suo contenuto. |
+| `neurolatch_document_create` | Crea un file PDF, Word, Excel o PowerPoint. |
+| `neurolatch_document_read` | Legge il testo di un file PDF, Word, Excel o PowerPoint. |
+| `neurolatch_folder_wait` | Attende che un file cambi in una cartella. |
+| `neurolatch_git_clone` | Copia un repository Git remoto in una nuova cartella. |
+| `neurolatch_git_fetch` | Scarica le novità di un remoto senza toccare i file. |
+| `neurolatch_git_pull` | Riceve le novità nel ramo attuale, senza merge. |
+| `neurolatch_git_push` | Invia un ramo al repository remoto. |
+| `neurolatch_git_switch` | Passa a un altro ramo. |
+| `neurolatch_http_request` | Interroga un sito pubblico via HTTPS o scarica un file. |
+| `neurolatch_kept_program_list` | Windows: elenca i programmi che proseguono dopo la disconnessione. |
+| `neurolatch_kept_program_output` | Windows: legge l'output di uno di questi programmi. |
+| `neurolatch_kept_program_start` | Windows: avvia un programma che prosegue dopo la disconnessione, con il consenso dell'utente. |
+| `neurolatch_kept_program_stop` | Windows: arresta uno di questi programmi. |
+| `neurolatch_move_directory` | Sposta o rinomina un'intera cartella. |
+| `neurolatch_move_to_trash` | Sposta un file o una cartella nel cestino. |
+| `neurolatch_owner_message` | Windows: mostra un messaggio o una domanda sullo schermo. |
+| `neurolatch_program_list` | Elenca i programmi aperti, senza i titoli delle finestre. |
+| `neurolatch_program_stop` | Chiude un programma aperto. |
+| `neurolatch_record_start` | Windows: registra schermo, videocamera o audio, con il consenso dell'utente. |
+| `neurolatch_record_status` | Windows: indica lo stato della registrazione. |
+| `neurolatch_record_stop` | Windows: ferma la registrazione e la conserva o la scarta. |
+| `neurolatch_registry_read` | Windows: legge una chiave del registro. |
+| `neurolatch_registry_write` | Windows: modifica un valore del registro, con il consenso dell'utente. |
+| `neurolatch_screen_capture` | Windows: cattura lo schermo, con il consenso dell'utente. |
+| `neurolatch_screen_input` | Windows: usa mouse e tastiera, con il consenso dell'utente. |
+| `neurolatch_screen_list` | Windows: elenca gli schermi e le loro dimensioni. |
+| `neurolatch_service_control` | Windows: avvia o arresta un servizio, con il consenso dell'utente. |
+| `neurolatch_sqlite_modify` | Windows: modifica un database SQLite, con il consenso dell'utente. |
+| `neurolatch_system_list` | Windows: elenca i servizi o il software installato. |
+
+### Limiti
+
+- Schermo, mouse, tastiera, registrazione, servizi, registro e programmi mantenuti esistono solo in Windows.
+- Un consenso «sempre» resta valido finché non viene ritirato in NeuroLatch.
+- Alcune applicazioni di IA non sanno mostrare le immagini ricevute.
+- Gli archivi 7z e RAR richiedono 7-Zip, installato a parte.
+- Il desktop separato non è una sandbox: i programmi usano l'account dell'utente.

@@ -848,3 +848,57 @@ Mit Build 92 kann die KI Anwendungen umfassender steuern: Maus, Tastenkombinatio
 - Alle Programme enden, wenn die Verbindung endet.
 - Der Start eines Programms als Administrator wurde noch nicht mit echten Administratorrechten erprobt.
 - Die Windows-Taste und Prüfungen, ob ein Mensch handelt, werden abgelehnt.
+
+## Build 96
+
+Build 96 fasst alles zusammen, was seit Build 92 entstanden ist. Unter Windows kann die KI jetzt Bildschirm, Maus und Tastatur des Computers nutzen, ein Video aufnehmen, Dienste und die Registrierung verwalten und lange Programme starten, die nach der Trennung weiterlaufen. Bei diesen sensiblen Aktionen erscheint eine Frage auf Ihrem Bildschirm: Sie stimmen einmal oder immer zu oder lehnen ab. Diese Zustimmung können Sie in NeuroLatch zurücknehmen. Unter Windows und Linux liest und erstellt die KI PDF-, Word-, Excel- und PowerPoint-Dateien, entpackt ganze Archive, ruft öffentliche Websites auf und tauscht sich mit entfernten Git-Repositorys aus. Die Protokolle zeigen in einer Detailansicht, was jede Aktion getan hat. MCP-Clients auf Ihrem Computer wie Claude Desktop oder Claude Code können nach Ihrer Zustimmung dieselben Werkzeuge nutzen.
+
+35 neue Werkzeuge erhöhen die Gesamtzahl auf 283 bedingt verfügbare Werkzeuge. Berechtigungen, Betriebssystem und lokale Zustimmung bestimmen, welche verfügbar sind.
+
+### Neue Werkzeuge
+
+| Werkzeug | Funktion |
+| --- | --- |
+| `neurolatch_archive_extract` | Entpackt ein ganzes Archiv: ZIP, TAR sowie 7z oder RAR mit installiertem 7-Zip. |
+| `neurolatch_browser_drag` | Zieht ein Element der Seite auf ein anderes. |
+| `neurolatch_browser_keys` | Gibt Text und Tasten auf der Seite ein. |
+| `neurolatch_browser_save_page` | Speichert die ganze Seite als PNG-Bild oder PDF. |
+| `neurolatch_computer_status` | Nennt den Zustand von Laufwerken, Speicher, Akku und Netzwerk. |
+| `neurolatch_copy_directory` | Kopiert einen Ordner mit seinem gesamten Inhalt. |
+| `neurolatch_document_create` | Erstellt eine PDF-, Word-, Excel- oder PowerPoint-Datei. |
+| `neurolatch_document_read` | Liest den Text einer PDF-, Word-, Excel- oder PowerPoint-Datei. |
+| `neurolatch_folder_wait` | Wartet, bis sich eine Datei in einem Ordner ändert. |
+| `neurolatch_git_clone` | Kopiert ein entferntes Git-Repository in einen neuen Ordner. |
+| `neurolatch_git_fetch` | Lädt Neues aus einem Remote, ohne Dateien zu ändern. |
+| `neurolatch_git_pull` | Übernimmt Neues in den aktuellen Branch, ohne Merge. |
+| `neurolatch_git_push` | Sendet einen Branch an das entfernte Repository. |
+| `neurolatch_git_switch` | Wechselt zu einem anderen Branch. |
+| `neurolatch_http_request` | Ruft eine öffentliche Website über HTTPS auf oder lädt eine Datei. |
+| `neurolatch_kept_program_list` | Windows: listet Programme auf, die nach der Trennung weiterlaufen. |
+| `neurolatch_kept_program_output` | Windows: liest die Ausgabe eines dieser Programme. |
+| `neurolatch_kept_program_start` | Windows: startet mit Ihrer Zustimmung ein Programm, das nach der Trennung weiterläuft. |
+| `neurolatch_kept_program_stop` | Windows: beendet eines dieser Programme. |
+| `neurolatch_move_directory` | Verschiebt oder benennt einen ganzen Ordner um. |
+| `neurolatch_move_to_trash` | Verschiebt eine Datei oder einen Ordner in den Papierkorb. |
+| `neurolatch_owner_message` | Windows: zeigt eine Nachricht oder Frage auf Ihrem Bildschirm. |
+| `neurolatch_program_list` | Listet die geöffneten Programme ohne Fenstertitel auf. |
+| `neurolatch_program_stop` | Schließt ein geöffnetes Programm. |
+| `neurolatch_record_start` | Windows: nimmt mit Ihrer Zustimmung Bildschirm, Kamera oder Ton auf. |
+| `neurolatch_record_status` | Windows: nennt den Stand der Aufnahme. |
+| `neurolatch_record_stop` | Windows: beendet die Aufnahme und behält oder verwirft sie. |
+| `neurolatch_registry_read` | Windows: liest einen Registrierungsschlüssel. |
+| `neurolatch_registry_write` | Windows: ändert mit Ihrer Zustimmung einen Registrierungswert. |
+| `neurolatch_screen_capture` | Windows: nimmt mit Ihrer Zustimmung Ihren Bildschirm auf. |
+| `neurolatch_screen_input` | Windows: nutzt mit Ihrer Zustimmung Ihre Maus und Tastatur. |
+| `neurolatch_screen_list` | Windows: listet Ihre Bildschirme und deren Größe auf. |
+| `neurolatch_service_control` | Windows: startet oder beendet mit Ihrer Zustimmung einen Dienst. |
+| `neurolatch_sqlite_modify` | Windows: ändert mit Ihrer Zustimmung eine SQLite-Datenbank. |
+| `neurolatch_system_list` | Windows: listet Dienste oder installierte Software auf. |
+
+### Grenzen
+
+- Bildschirm, Maus, Tastatur, Aufnahme, Dienste, Registrierung und weiterlaufende Programme gibt es nur unter Windows.
+- Eine Zustimmung „immer“ gilt, bis Sie sie in NeuroLatch zurücknehmen.
+- Manche KI-Anwendungen können empfangene Bilder nicht anzeigen.
+- 7z- und RAR-Archive erfordern das separat installierte 7-Zip.
+- Der getrennte Desktop ist keine Sandbox: Programme laufen mit Ihrem Benutzerkonto.

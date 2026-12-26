@@ -848,3 +848,57 @@ Build 92 permite IA să controleze mai complet aplicațiile: mouse, scurtături,
 - Toate programele se opresc la încheierea conexiunii.
 - Pornirea unui program ca administrator nu a fost încă încercată cu drepturi reale de administrator.
 - Tasta Windows și verificările umane sunt refuzate.
+
+## Build 96
+
+Build 96 reunește tot ce s-a făcut de la Build 92. În Windows, IA poate folosi acum ecranul, mouse-ul și tastatura computerului, poate înregistra un videoclip, poate gestiona serviciile și registrul și poate porni programe lungi care continuă după deconectare. Pentru aceste acțiuni sensibile apare o întrebare pe ecran: acceptați o dată, întotdeauna sau refuzați. Puteți retrage acest acord în NeuroLatch. În Windows și Linux, IA citește și creează fișiere PDF, Word, Excel și PowerPoint, extrage arhive întregi, accesează site-uri publice și face schimb de date cu depozite Git la distanță. Jurnalele arată ce a făcut fiecare acțiune, cu o vedere detaliată. Clienții MCP instalați pe computer, precum Claude Desktop sau Claude Code, pot folosi aceleași instrumente după acordul dumneavoastră.
+
+35 de instrumente noi ridică totalul la 283 de instrumente condiționale. Permisiunile, sistemul de operare și acordul local stabilesc care sunt disponibile.
+
+### Instrumente noi
+
+| Instrument | Funcție |
+| --- | --- |
+| `neurolatch_archive_extract` | Extrage o arhivă întreagă: ZIP, TAR, și 7z sau RAR dacă 7-Zip este instalat. |
+| `neurolatch_browser_drag` | Trage un element al paginii peste altul. |
+| `neurolatch_browser_keys` | Introduce text și apasă taste în pagină. |
+| `neurolatch_browser_save_page` | Salvează pagina întreagă ca imagine PNG sau PDF. |
+| `neurolatch_computer_status` | Indică starea discurilor, memoriei, bateriei și rețelei. |
+| `neurolatch_copy_directory` | Copiază un dosar și tot conținutul său. |
+| `neurolatch_document_create` | Creează un fișier PDF, Word, Excel sau PowerPoint. |
+| `neurolatch_document_read` | Citește textul unui fișier PDF, Word, Excel sau PowerPoint. |
+| `neurolatch_folder_wait` | Așteaptă modificarea unui fișier dintr-un dosar. |
+| `neurolatch_git_clone` | Copiază un depozit Git de la distanță într-un dosar nou. |
+| `neurolatch_git_fetch` | Descarcă noutățile unui depozit la distanță fără a atinge fișierele. |
+| `neurolatch_git_pull` | Primește noutățile în ramura curentă, fără îmbinare. |
+| `neurolatch_git_push` | Trimite o ramură către depozitul la distanță. |
+| `neurolatch_git_switch` | Trece la altă ramură. |
+| `neurolatch_http_request` | Accesează un site public prin HTTPS sau descarcă un fișier. |
+| `neurolatch_kept_program_list` | Windows: listează programele care continuă după deconectare. |
+| `neurolatch_kept_program_output` | Windows: citește ieșirea unuia dintre aceste programe. |
+| `neurolatch_kept_program_start` | Windows: pornește un program care continuă după deconectare, cu acordul dumneavoastră. |
+| `neurolatch_kept_program_stop` | Windows: oprește unul dintre aceste programe. |
+| `neurolatch_move_directory` | Mută sau redenumește un dosar întreg. |
+| `neurolatch_move_to_trash` | Trimite un fișier sau un dosar la coșul de reciclare. |
+| `neurolatch_owner_message` | Windows: afișează un mesaj sau o întrebare pe ecranul dumneavoastră. |
+| `neurolatch_program_list` | Listează programele deschise, fără titlurile ferestrelor. |
+| `neurolatch_program_stop` | Închide un program deschis. |
+| `neurolatch_record_start` | Windows: înregistrează ecranul, camera sau sunetul, cu acordul dumneavoastră. |
+| `neurolatch_record_status` | Windows: indică starea înregistrării. |
+| `neurolatch_record_stop` | Windows: oprește înregistrarea și o păstrează sau o șterge. |
+| `neurolatch_registry_read` | Windows: citește o cheie de registru. |
+| `neurolatch_registry_write` | Windows: modifică o valoare de registru, cu acordul dumneavoastră. |
+| `neurolatch_screen_capture` | Windows: capturează ecranul, cu acordul dumneavoastră. |
+| `neurolatch_screen_input` | Windows: folosește mouse-ul și tastatura, cu acordul dumneavoastră. |
+| `neurolatch_screen_list` | Windows: listează ecranele și dimensiunea lor. |
+| `neurolatch_service_control` | Windows: pornește sau oprește un serviciu, cu acordul dumneavoastră. |
+| `neurolatch_sqlite_modify` | Windows: modifică o bază SQLite, cu acordul dumneavoastră. |
+| `neurolatch_system_list` | Windows: listează serviciile sau programele instalate. |
+
+### Limite
+
+- Ecranul, mouse-ul, tastatura, înregistrarea, serviciile, registrul și programele păstrate există doar în Windows.
+- Un acord „întotdeauna” rămâne valabil până când îl retrageți în NeuroLatch.
+- Unele aplicații de IA nu pot afișa imaginile primite.
+- Arhivele 7z și RAR necesită 7-Zip, instalat separat.
+- Desktopul separat nu este un sandbox: programele folosesc contul dumneavoastră.

@@ -848,3 +848,57 @@ Build 92 lets the AI control applications more completely: mouse, shortcuts, Uni
 - Every program stops when the connection ends.
 - Launching a program as administrator has not yet been tried with real administrator rights.
 - The Windows key and human verifications are refused.
+
+## Build 96
+
+Build 96 brings together everything done since Build 92. On Windows, the AI can now use the computer's screen, mouse and keyboard, record a video, manage services and the registry, and start long programs that keep running after disconnection. For these sensitive actions, a question appears on your screen: you accept once, always, or refuse. You can take that consent back in NeuroLatch. On Windows and Linux, the AI reads and creates PDF, Word, Excel and PowerPoint files, extracts whole archives, calls public websites and exchanges with remote Git repositories. The logs show what each action did, with a detail view. MCP clients installed on your computer, such as Claude Desktop or Claude Code, can use the same tools after your consent.
+
+35 new tools bring the total to 283 conditional tools. Permissions, operating system and local consent decide which ones are available.
+
+### New tools
+
+| Tool | Function |
+| --- | --- |
+| `neurolatch_archive_extract` | Extracts a whole archive: ZIP, TAR, and 7z or RAR if 7-Zip is installed. |
+| `neurolatch_browser_drag` | Drags one element of the page onto another. |
+| `neurolatch_browser_keys` | Types text and presses keys in the page. |
+| `neurolatch_browser_save_page` | Saves the whole page as a PNG image or a PDF. |
+| `neurolatch_computer_status` | Gives the state of disks, memory, battery and network. |
+| `neurolatch_copy_directory` | Copies a folder and everything in it. |
+| `neurolatch_document_create` | Creates a PDF, Word, Excel or PowerPoint file. |
+| `neurolatch_document_read` | Reads the text of a PDF, Word, Excel or PowerPoint file. |
+| `neurolatch_folder_wait` | Waits for a file to change in a folder. |
+| `neurolatch_git_clone` | Copies a remote Git repository into a new folder. |
+| `neurolatch_git_fetch` | Downloads what is new in a remote, without touching files. |
+| `neurolatch_git_pull` | Receives what is new into the current branch, without merging. |
+| `neurolatch_git_push` | Sends a branch to the remote repository. |
+| `neurolatch_git_switch` | Switches to another branch. |
+| `neurolatch_http_request` | Calls a public site over HTTPS or downloads a file. |
+| `neurolatch_kept_program_list` | Windows: lists the programs that keep running after disconnection. |
+| `neurolatch_kept_program_output` | Windows: reads the output of one of these programs. |
+| `neurolatch_kept_program_start` | Windows: starts a program that keeps running after disconnection, with your consent. |
+| `neurolatch_kept_program_stop` | Windows: stops one of these programs. |
+| `neurolatch_move_directory` | Moves or renames a whole folder. |
+| `neurolatch_move_to_trash` | Sends a file or folder to the recycle bin. |
+| `neurolatch_owner_message` | Windows: shows a message or question on your screen. |
+| `neurolatch_program_list` | Lists the open programs, without their window titles. |
+| `neurolatch_program_stop` | Closes an open program. |
+| `neurolatch_record_start` | Windows: records the screen, camera or sound, with your consent. |
+| `neurolatch_record_status` | Windows: gives the state of the recording. |
+| `neurolatch_record_stop` | Windows: stops the recording and keeps or discards it. |
+| `neurolatch_registry_read` | Windows: reads a registry key. |
+| `neurolatch_registry_write` | Windows: changes a registry value, with your consent. |
+| `neurolatch_screen_capture` | Windows: captures your screen, with your consent. |
+| `neurolatch_screen_input` | Windows: uses your mouse and keyboard, with your consent. |
+| `neurolatch_screen_list` | Windows: lists your screens and their size. |
+| `neurolatch_service_control` | Windows: starts or stops a service, with your consent. |
+| `neurolatch_sqlite_modify` | Windows: changes a SQLite database, with your consent. |
+| `neurolatch_system_list` | Windows: lists the services or installed software. |
+
+### Limits
+
+- The screen, mouse, keyboard, recording, services, registry and kept programs exist only on Windows.
+- An "always" consent stays valid until you take it back in NeuroLatch.
+- Some AI applications cannot display the images they receive.
+- 7z and RAR archives require 7-Zip, installed separately.
+- The separate desktop is not a sandbox: programs run with your user account.
